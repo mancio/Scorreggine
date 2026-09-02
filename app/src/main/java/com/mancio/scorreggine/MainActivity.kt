@@ -8,14 +8,17 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.grid.GridCells
-import androidx.compose.foundation.lazy.grid.GridItemSpan
-import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
-import androidx.compose.foundation.lazy.grid.itemsIndexed
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -39,8 +42,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+
+private const val COLUMNS = 3
 
 private val buttonPalette = listOf(
     Color(0xFFE53935), Color(0xFFD81B60), Color(0xFF8E24AA), Color(0xFF5E35B1),
@@ -49,6 +55,8 @@ private val buttonPalette = listOf(
     Color(0xFFFDD835), Color(0xFFFFB300), Color(0xFFFB8C00), Color(0xFFF4511E),
     Color(0xFF6D4C41), Color(0xFF546E7A)
 )
+
+private class FartAction(val label: String, val onClick: () -> Unit)
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -70,9 +78,8 @@ fun FartScreen() {
     val scope = rememberCoroutineScope()
     var showStopDialog by remember { mutableStateOf(false) }
     var showExitDialog by remember { mutableStateOf(false) }
-    val activity = LocalContext.current as? Activity
+    val activity = context as? Activity
 
-    // Hoisted so colors survive the lazy grid recycling items while scrolling.
     val colorIndices = remember { mutableStateMapOf<String, Int>() }
 
     DisposableEffect(Unit) {
@@ -89,92 +96,88 @@ fun FartScreen() {
         colorIndices[label] = next
     }
 
-    LazyVerticalGrid(
-        columns = GridCells.Adaptive(minSize = 160.dp),
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(16.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
+    val actions = buildList {
+        add(FartAction("Random Fart") { player.playRandom() })
+        farts.forEach { fart -> add(FartAction(fart.name) { player.play(fart) }) }
+        add(FartAction("Armageddon") {
+            scope.launch {
+                repeat(50) {
+                    player.playRandom()
+                    delay(500)
+                }
+            }
+        })
+        add(FartAction("Stop farting") { showStopDialog = true })
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .windowInsetsPadding(WindowInsets.safeDrawing)
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        item(span = { GridItemSpan(maxLineSpan) }) {
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                Text(
-                    text = "Fart for fun",
-                    style = MaterialTheme.typography.headlineMedium,
-                    textAlign = TextAlign.Center
-                )
-                Text(
-                    text = "\uD83D\uDCA9 Click a button and listen a fart \uD83D\uDCA9",
-                    style = MaterialTheme.typography.titleMedium,
-                    textAlign = TextAlign.Center
-                )
-                Image(
-                    painter = painterResource(R.drawable.poop),
-                    contentDescription = "Poop",
-                    modifier = Modifier.size(140.dp)
-                )
-                androidx.compose.foundation.layout.Spacer(Modifier.height(8.dp))
-            }
-        }
+        Text(
+            text = "Fart for fun",
+            style = MaterialTheme.typography.titleLarge,
+            textAlign = TextAlign.Center
+        )
+        Text(
+            text = "\uD83D\uDCA9 Click a button and listen a fart \uD83D\uDCA9",
+            style = MaterialTheme.typography.bodyMedium,
+            textAlign = TextAlign.Center
+        )
+        Image(
+            painter = painterResource(R.drawable.poop),
+            contentDescription = "Poop",
+            modifier = Modifier
+                .padding(vertical = 4.dp)
+                .size(72.dp)
+        )
 
-        item {
-            FartButton("Random Fart", colorOf("Random Fart", 0)) {
-                shuffleColor("Random Fart", 0)
-                player.playRandom()
-            }
-        }
-
-        itemsIndexed(farts, key = { _, fart -> fart.name }) { index, fart ->
-            FartButton(fart.name, colorOf(fart.name, index + 1)) {
-                shuffleColor(fart.name, index + 1)
-                player.play(fart)
-            }
-        }
-
-        item {
-            val position = farts.size + 1
-            FartButton("Armageddon", colorOf("Armageddon", position)) {
-                shuffleColor("Armageddon", position)
-                scope.launch {
-                    repeat(50) {
-                        player.playRandom()
-                        delay(500)
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            actions.chunked(COLUMNS).forEachIndexed { rowIndex, rowActions ->
+                Row(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                ) {
+                    rowActions.forEachIndexed { columnIndex, action ->
+                        val position = rowIndex * COLUMNS + columnIndex
+                        FartButton(
+                            text = action.label,
+                            color = colorOf(action.label, position),
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxHeight()
+                        ) {
+                            shuffleColor(action.label, position)
+                            action.onClick()
+                        }
+                    }
+                    repeat(COLUMNS - rowActions.size) {
+                        Spacer(Modifier.weight(1f))
                     }
                 }
             }
         }
 
-        item {
-            val position = farts.size + 2
-            FartButton("Stop farting", colorOf("Stop farting", position)) {
-                shuffleColor("Stop farting", position)
-                showStopDialog = true
-            }
-        }
+        Spacer(Modifier.height(8.dp))
 
-        item(span = { GridItemSpan(maxLineSpan) }) {
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                androidx.compose.foundation.layout.Spacer(Modifier.height(16.dp))
-                val position = farts.size + 3
-                Button(
-                    onClick = {
-                        shuffleColor("EXIT", position)
-                        showExitDialog = true
-                    },
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = colorOf("EXIT", position),
-                        contentColor = contentColorFor(colorOf("EXIT", position))
-                    )
-                ) {
-                    Text(text = "EXIT")
-                }
-            }
+        val exitPosition = actions.size
+        FartButton(
+            text = "EXIT",
+            color = colorOf("EXIT", exitPosition),
+            modifier = Modifier.fillMaxWidth(0.5f)
+        ) {
+            shuffleColor("EXIT", exitPosition)
+            showExitDialog = true
         }
     }
 
@@ -209,15 +212,26 @@ private fun contentColorFor(background: Color): Color =
     if (background.luminance() > 0.5f) Color.Black else Color.White
 
 @Composable
-private fun FartButton(text: String, color: Color, onClick: () -> Unit) {
+private fun FartButton(
+    text: String,
+    color: Color,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit
+) {
     Button(
         onClick = onClick,
-        modifier = Modifier.fillMaxWidth(),
+        modifier = modifier,
+        contentPadding = PaddingValues(horizontal = 4.dp, vertical = 2.dp),
         colors = ButtonDefaults.buttonColors(
             containerColor = color,
             contentColor = contentColorFor(color)
         )
     ) {
-        Text(text = text, textAlign = TextAlign.Center)
+        Text(
+            text = text,
+            textAlign = TextAlign.Center,
+            fontSize = 12.sp,
+            lineHeight = 14.sp
+        )
     }
 }
