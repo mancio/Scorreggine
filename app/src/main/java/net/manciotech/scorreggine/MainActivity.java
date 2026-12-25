@@ -50,8 +50,8 @@ public final class MainActivity extends Activity {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
-        player = new FartPlayer(this);
         monetization = new Monetization(this);
+        player = new FartPlayer(this, monetization::fartsEnded);
         boolean landscape = getResources().getDisplayMetrics().widthPixels > getResources().getDisplayMetrics().heightPixels;
         columns = landscape ? 6 : 3;
 

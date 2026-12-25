@@ -4,8 +4,10 @@ plugins {
 
 def sampleAppId = 'ca-app-pub-3940256099942544~3347511713'
 def sampleBannerId = 'ca-app-pub-3940256099942544/9214589741'
+def sampleInterstitialId = 'ca-app-pub-3940256099942544/1033173712'
 def admobAppId = providers.gradleProperty('scorreggineAdmobAppId').orElse('').get().trim()
 def admobBannerId = providers.gradleProperty('scorreggineAdmobBannerId').orElse('').get().trim()
+def admobInterstitialId = providers.gradleProperty('scorreggineAdmobInterstitialId').orElse('').get().trim()
 def useTestAds = providers.gradleProperty('scorreggineTestAds').map { it.toBoolean() }.orElse(false).get()
 def playPublicKey = providers.gradleProperty('scorregginePlayPublicKey').orElse('').get().trim()
 
@@ -13,6 +15,10 @@ if (admobAppId.isEmpty() != admobBannerId.isEmpty() ||
         (!admobAppId.isEmpty() && (!(admobAppId ==~ /ca-app-pub-\d{16}~\d{10}/) ||
         !(admobBannerId ==~ /ca-app-pub-\d{16}\/\d{10}/)))) {
     throw new GradleException('Configura insieme un App ID e un banner AdMob validi.')
+}
+if (!admobInterstitialId.isEmpty() && (admobAppId.isEmpty() ||
+        !(admobInterstitialId ==~ /ca-app-pub-\d{16}\/\d{10}/))) {
+    throw new GradleException('Configura un annuncio a schermo intero AdMob valido insieme all\'App ID e al banner.')
 }
 if (useTestAds && playPublicKey.isEmpty()) {
     throw new GradleException('Configura scorregginePlayPublicKey per testare gli acquisti con i banner di prova.')
@@ -57,12 +63,14 @@ android {
             manifestPlaceholders.admobAppId = sampleAppId
             buildConfigField 'String', 'ADMOB_APP_ID', '"' + sampleAppId + '"'
             buildConfigField 'String', 'ADMOB_BANNER_ID', '"' + sampleBannerId + '"'
+            buildConfigField 'String', 'ADMOB_INTERSTITIAL_ID', '"' + sampleInterstitialId + '"'
         }
         release {
             def releaseAppId = useTestAds ? sampleAppId : (admobAppId ?: sampleAppId)
             manifestPlaceholders.admobAppId = releaseAppId
             buildConfigField 'String', 'ADMOB_APP_ID', '"' + releaseAppId + '"'
             buildConfigField 'String', 'ADMOB_BANNER_ID', '"' + (useTestAds ? sampleBannerId : (playPublicKey ? admobBannerId : '')) + '"'
+            buildConfigField 'String', 'ADMOB_INTERSTITIAL_ID', '"' + (useTestAds ? sampleInterstitialId : (playPublicKey ? admobInterstitialId : '')) + '"'
         }
     }
 
