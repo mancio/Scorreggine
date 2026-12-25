@@ -141,9 +141,9 @@
       "monthly": "7"
     },
     "IS": {
-      "currency": "ISK",
-      "forever": "449",
-      "monthly": "149"
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
     },
     "AU": {
       "currency": "AUD",

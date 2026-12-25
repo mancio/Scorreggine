@@ -85,7 +85,7 @@ def apply(data):
                 {"regionCode": c, "price": p, "availability": "AVAILABLE"} for c, p in sorted(prices.items())],
         }],
     })
-    request("POST", f"{API}/onetimeproducts/{FOREVER}/purchaseOptions:batchUpdateStates", {"requests": [
+    request("POST", f"{API}/oneTimeProducts/{FOREVER}/purchaseOptions:batchUpdateStates", {"requests": [
         {"activatePurchaseOptionRequest": {"packageName": PACKAGE, "productId": FOREVER, "purchaseOptionId": OPTION}}]})
     print(f"{FOREVER}: {len(prices)} regions")
 
