@@ -29,7 +29,7 @@ Il tag deve puntare a un commit di `main`. PR, push e tag eseguono test Python, 
 4. Invia il tag `v1.0.0-alpha.1`. Con `PLAY_FIRST_RELEASE=true` il workflow non contatta Google e lascia l'AAB firmato nell'artefatto `scorreggine-first-release`: caricalo a mano nel test interno, perché Play vuole il primo bundle dalla Console.
 5. Elimina `PLAY_FIRST_RELEASE`. Finché l'app è in bozza, imposta `PLAY_RELEASE_STATUS=draft`: i rilasci arrivano come bozza da confermare in Console. Dopo la prima pubblicazione elimina anche questa.
 6. In Utenti e autorizzazioni invita i tre service account, solo per Scorreggine: `test` può pubblicare nelle tracce di test, `production` in produzione, `store` può gestire la presenza nello store.
-7. Crea e attiva il prodotto `remove_ads_forever` (acquisto permanente) e l'abbonamento `remove_ads_monthly` con piano base `monthly` mensile a rinnovo automatico.
+7. Avvia **Google Play store listing** in modalità `prices`: crea e attiva `remove_ads_forever` e `remove_ads_monthly` (piano base `monthly`) con i prezzi per paese di `store/prices.json`. Rilancialo dopo ogni modifica ai prezzi.
 
 Variabili facoltative: `PLAY_VERSION_CODE_FLOOR`, `PLAY_CLOSED_TRACK`, `PLAY_OPEN_TRACK`, `PLAY_INTERNAL_TRACK`.
 

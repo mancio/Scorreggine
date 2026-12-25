@@ -4,13 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'preview: offline artifact; inspect: read existing listing; publish: commit and hold; publish-and-submit: send ALL pending Play changes for review'
+        description: 'preview: offline artifact; inspect: read existing listing; publish: commit and hold; publish-and-submit: send ALL pending Play changes for review; prices: create or update the two products'
         type: choice
         options:
           - preview
           - inspect
           - publish
           - publish-and-submit
+          - prices
         default: preview
         required: true
 
@@ -89,7 +90,11 @@ jobs:
           MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
-          case "$MODE" in inspect|publish|publish-and-submit) ;; *) exit 1 ;; esac
+          case "$MODE" in
+            prices) python3 scripts/play_prices.py apply; exit 0 ;;
+            inspect|publish|publish-and-submit) ;;
+            *) exit 1 ;;
+          esac
           python3 scripts/store_listing.py "$MODE" --assets build/store-listing
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: inputs.mode == 'inspect'

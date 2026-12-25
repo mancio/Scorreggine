@@ -1,0 +1,320 @@
+{
+  "prices": {
+    "IE": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "DE": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "FR": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "NL": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "BE": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "AT": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "LU": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "FI": {
+      "currency": "EUR",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "IT": {
+      "currency": "EUR",
+      "forever": "2.49",
+      "monthly": "0.79"
+    },
+    "ES": {
+      "currency": "EUR",
+      "forever": "2.49",
+      "monthly": "0.79"
+    },
+    "SI": {
+      "currency": "EUR",
+      "forever": "2.49",
+      "monthly": "0.79"
+    },
+    "CY": {
+      "currency": "EUR",
+      "forever": "2.49",
+      "monthly": "0.79"
+    },
+    "MT": {
+      "currency": "EUR",
+      "forever": "2.49",
+      "monthly": "0.79"
+    },
+    "EE": {
+      "currency": "EUR",
+      "forever": "2.49",
+      "monthly": "0.79"
+    },
+    "PT": {
+      "currency": "EUR",
+      "forever": "1.99",
+      "monthly": "0.69"
+    },
+    "GR": {
+      "currency": "EUR",
+      "forever": "1.99",
+      "monthly": "0.69"
+    },
+    "HR": {
+      "currency": "EUR",
+      "forever": "1.99",
+      "monthly": "0.69"
+    },
+    "SK": {
+      "currency": "EUR",
+      "forever": "1.99",
+      "monthly": "0.69"
+    },
+    "LV": {
+      "currency": "EUR",
+      "forever": "1.99",
+      "monthly": "0.69"
+    },
+    "LT": {
+      "currency": "EUR",
+      "forever": "1.99",
+      "monthly": "0.69"
+    },
+    "BG": {
+      "currency": "EUR",
+      "forever": "1.79",
+      "monthly": "0.59"
+    },
+    "US": {
+      "currency": "USD",
+      "forever": "2.99",
+      "monthly": "0.99"
+    },
+    "CA": {
+      "currency": "CAD",
+      "forever": "3.99",
+      "monthly": "1.29"
+    },
+    "GB": {
+      "currency": "GBP",
+      "forever": "2.49",
+      "monthly": "0.89"
+    },
+    "CH": {
+      "currency": "CHF",
+      "forever": "3.50",
+      "monthly": "1.00"
+    },
+    "SE": {
+      "currency": "SEK",
+      "forever": "35",
+      "monthly": "12"
+    },
+    "NO": {
+      "currency": "NOK",
+      "forever": "35",
+      "monthly": "12"
+    },
+    "DK": {
+      "currency": "DKK",
+      "forever": "22",
+      "monthly": "7"
+    },
+    "IS": {
+      "currency": "ISK",
+      "forever": "449",
+      "monthly": "149"
+    },
+    "AU": {
+      "currency": "AUD",
+      "forever": "4.49",
+      "monthly": "1.49"
+    },
+    "NZ": {
+      "currency": "NZD",
+      "forever": "4.99",
+      "monthly": "1.69"
+    },
+    "JP": {
+      "currency": "JPY",
+      "forever": "400",
+      "monthly": "130"
+    },
+    "KR": {
+      "currency": "KRW",
+      "forever": "3500",
+      "monthly": "1100"
+    },
+    "HK": {
+      "currency": "HKD",
+      "forever": "20",
+      "monthly": "7"
+    },
+    "SG": {
+      "currency": "SGD",
+      "forever": "3.98",
+      "monthly": "1.28"
+    },
+    "IL": {
+      "currency": "ILS",
+      "forever": "9.90",
+      "monthly": "3.50"
+    },
+    "PL": {
+      "currency": "PLN",
+      "forever": "8.99",
+      "monthly": "2.99"
+    },
+    "CZ": {
+      "currency": "CZK",
+      "forever": "49",
+      "monthly": "15"
+    },
+    "HU": {
+      "currency": "HUF",
+      "forever": "749",
+      "monthly": "249"
+    },
+    "RO": {
+      "currency": "RON",
+      "forever": "9.99",
+      "monthly": "2.99"
+    },
+    "MY": {
+      "currency": "MYR",
+      "forever": "7.90",
+      "monthly": "2.50"
+    },
+    "MX": {
+      "currency": "MXN",
+      "forever": "39",
+      "monthly": "12"
+    },
+    "TH": {
+      "currency": "THB",
+      "forever": "59",
+      "monthly": "19"
+    },
+    "ZA": {
+      "currency": "ZAR",
+      "forever": "29.99",
+      "monthly": "9.99"
+    },
+    "BR": {
+      "currency": "BRL",
+      "forever": "8.90",
+      "monthly": "2.90"
+    },
+    "PH": {
+      "currency": "PHP",
+      "forever": "89",
+      "monthly": "29"
+    },
+    "TR": {
+      "currency": "TRY",
+      "forever": "59.99",
+      "monthly": "19.99"
+    },
+    "ID": {
+      "currency": "IDR",
+      "forever": "19000",
+      "monthly": "6000"
+    },
+    "IN": {
+      "currency": "INR",
+      "forever": "89",
+      "monthly": "29"
+    }
+  },
+  "otherCountries": {
+    "high": {
+      "forever": "2.49",
+      "monthly": "0.79",
+      "countries": [
+        "AE",
+        "BH",
+        "KW",
+        "QA",
+        "SA",
+        "TW",
+        "MO",
+        "LI",
+        "MC",
+        "SM",
+        "VA",
+        "BM",
+        "KY"
+      ]
+    },
+    "middle": {
+      "forever": "1.69",
+      "monthly": "0.55",
+      "countries": [
+        "AG",
+        "AR",
+        "AW",
+        "BS",
+        "BZ",
+        "CL",
+        "CR",
+        "DO",
+        "GT",
+        "JM",
+        "KZ",
+        "LB",
+        "MU",
+        "MV",
+        "OM",
+        "PA",
+        "PE",
+        "RS",
+        "RU",
+        "TT",
+        "UY",
+        "EC",
+        "AL",
+        "AM",
+        "AZ",
+        "BA",
+        "BY",
+        "GE",
+        "JO",
+        "MD",
+        "ME",
+        "MK",
+        "TM",
+        "BW",
+        "FJ",
+        "GA",
+        "NA",
+        "SC",
+        "SR"
+      ]
+    },
+    "low": {
+      "forever": "0.99",
+      "monthly": "0.35",
+      "countries": []
+    }
+  }
+}
