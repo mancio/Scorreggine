@@ -46,8 +46,8 @@ jobs:
       - name: Commit the captures
         run: |
           set -euo pipefail
-          cp screenshots/{main,languages,exit}.png store/source/
+          mkdir -p check && cp screenshots/*.png check/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add store/source
+          git add check
           git diff --cached --quiet || { git commit -m "Update store screenshots"; git push; }
