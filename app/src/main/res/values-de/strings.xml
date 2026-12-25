@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Sprache"</string>
+    <string name="system_language">"Systemsprache"</string>
+    <string name="cancel">"Abbrechen"</string>
+    <string name="remove_ads">"Werbung entfernen"</string>
+    <string name="ad_privacy">"Anzeigen-Datenschutz"</string>
+    <string name="ads_removed">"Werbung entfernt"</string>
+    <string name="privacy_error">"Datenschutzoptionen konnten nicht geöffnet werden. Versuche es erneut."</string>
+    <string name="monthly_offer">"Monatsabo · %1$s/Monat (automatische Verlängerung)"</string>
+    <string name="one_time_offer">"Einmalkauf · %1$s"</string>
+    <string name="manage_subscription">"Abo in Google Play verwalten"</string>
+    <string name="restore_purchases">"Käufe wiederherstellen"</string>
+    <string name="purchases_unavailable">"Käufe derzeit nicht verfügbar"</string>
+    <string name="monthly_subscription">"Monatsabo"</string>
+    <string name="one_time_purchase">"Einmalkauf"</string>
+    <string name="monthly_terms">"%1$s pro Monat, automatisch verlängert."</string>
+    <string name="one_time_terms">"%1$s als einmalige Zahlung."</string>
+    <string name="verify_payment">"Öffne Google Play, um die Zahlung zu prüfen und zu bestätigen."</string>
+    <string name="close">"Schließen"</string>
+    <string name="continue_play">"Weiter zu Google Play"</string>
+    <string name="open_play_manage">"Öffne Google Play, um dein Abo zu verwalten."</string>
+    <string name="purchase_restored">"Kauf wiederhergestellt. Werbung entfernt."</string>
+    <string name="payment_pending">"Google Play wartet auf die Zahlungsbestätigung."</string>
+    <string name="no_purchases">"Keine aktiven Käufe für dieses Google-Play-Konto."</string>
+    <string name="billing_unavailable">"Google-Play-Käufe nicht verfügbar. Versuche es später erneut."</string>
+    <string name="random_fart">"Zufälliger Furz"</string>
+    <string name="stop_farting">"Furzen stoppen"</string>
+    <string name="stop_reply">"Hehe, das hättest du wohl gern…"</string>
+    <string name="exit">"Beenden"</string>
+    <string name="exit_question">"Keine Fürze mehr?"</string>
+    <string name="tap_hint">"Tippe auf einen Namen und hör dir den Furz an"</string>
+    <string name="privacy_policy">"Datenschutzerklärung"</string>
+</resources>

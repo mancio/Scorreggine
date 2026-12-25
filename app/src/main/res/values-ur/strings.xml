@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"زبان"</string>
+    <string name="system_language">"سسٹم کی زبان"</string>
+    <string name="cancel">"منسوخ کریں"</string>
+    <string name="remove_ads">"اشتہارات ہٹائیں"</string>
+    <string name="ad_privacy">"اشتہارات کی رازداری"</string>
+    <string name="ads_removed">"اشتہارات ہٹا دیے گئے"</string>
+    <string name="privacy_error">"رازداری کے اختیارات نہیں کھل سکے۔ دوبارہ کوشش کریں۔"</string>
+    <string name="monthly_offer">"ماہانہ رکنیت · %1$s/ماہ (خودکار تجدید)"</string>
+    <string name="one_time_offer">"ایک بار کی خریداری · %1$s"</string>
+    <string name="manage_subscription">"Google Play میں رکنیت منظم کریں"</string>
+    <string name="restore_purchases">"خریداری بحال کریں"</string>
+    <string name="purchases_unavailable">"خریداری فی الحال دستیاب نہیں"</string>
+    <string name="monthly_subscription">"ماہانہ رکنیت"</string>
+    <string name="one_time_purchase">"ایک بار کی خریداری"</string>
+    <string name="monthly_terms">"%1$s فی ماہ، خودکار تجدید۔"</string>
+    <string name="one_time_terms">"ایک ادائیگی میں %1$s۔"</string>
+    <string name="verify_payment">"ادائیگی کا جائزہ اور تصدیق کرنے کے لیے Google Play کھولیں۔"</string>
+    <string name="close">"بند کریں"</string>
+    <string name="continue_play">"Google Play پر جاری رکھیں"</string>
+    <string name="open_play_manage">"رکنیت منظم کرنے کے لیے Google Play کھولیں۔"</string>
+    <string name="purchase_restored">"خرید بحال ہوگئی۔ اشتہارات ہٹا دیے گئے۔"</string>
+    <string name="payment_pending">"Google Play ادائیگی کی تصدیق کا منتظر ہے۔"</string>
+    <string name="no_purchases">"اس Google Play اکاؤنٹ میں کوئی فعال خریداری نہیں۔"</string>
+    <string name="billing_unavailable">"Google Play خریداری دستیاب نہیں۔ بعد میں کوشش کریں۔"</string>
+    <string name="random_fart">"کوئی بھی پاد"</string>
+    <string name="stop_farting">"پادنا بند کرو"</string>
+    <string name="stop_reply">"ہی ہی، خواب دیکھو…"</string>
+    <string name="exit">"باہر نکلیں"</string>
+    <string name="exit_question">"اب اور پاد نہیں؟"</string>
+    <string name="tap_hint">"کسی نام پر ٹیپ کریں اور پاد سنیں"</string>
+    <string name="privacy_policy">"رازداری کی پالیسی"</string>
+</resources>

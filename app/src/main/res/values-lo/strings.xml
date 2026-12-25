@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ພາສາ"</string>
+    <string name="system_language">"ພາສາລະບົບ"</string>
+    <string name="cancel">"ຍົກເລີກ"</string>
+    <string name="remove_ads">"ເອົາໂຄສະນາອອກ"</string>
+    <string name="ad_privacy">"ຄວາມລັບໂຄສະນາ"</string>
+    <string name="ads_removed">"ເອົາໂຄສະນາອອກແລ້ວ"</string>
+    <string name="privacy_error">"ເປີດຕົວເລືອກຄວາມລັບບໍ່ໄດ້. ລອງອີກຄັ້ງ."</string>
+    <string name="monthly_offer">"ສະໝັກລາຍເດືອນ · %1$s/ເດືອນ (ຕໍ່ອາຍຸອັດຕະໂນມັດ)"</string>
+    <string name="one_time_offer">"ຊື້ຄັ້ງດຽວ · %1$s"</string>
+    <string name="manage_subscription">"ຈັດການການສະໝັກໃນ Google Play"</string>
+    <string name="restore_purchases">"ກູ້ຄືນການຊື້"</string>
+    <string name="purchases_unavailable">"ການຊື້ບໍ່ພ້ອມໃນຂະນະນີ້"</string>
+    <string name="monthly_subscription">"ສະໝັກລາຍເດືອນ"</string>
+    <string name="one_time_purchase">"ຊື້ຄັ້ງດຽວ"</string>
+    <string name="monthly_terms">"%1$s ຕໍ່ເດືອນ, ຕໍ່ອາຍຸອັດຕະໂນມັດ."</string>
+    <string name="one_time_terms">"%1$s ໃນການຈ່າຍຄັ້ງດຽວ."</string>
+    <string name="verify_payment">"ເປີດ Google Play ເພື່ອກວດແລະຢືນຢັນການຈ່າຍເງິນ."</string>
+    <string name="close">"ປິດ"</string>
+    <string name="continue_play">"ສືບຕໍ່ໃນ Google Play"</string>
+    <string name="open_play_manage">"ເປີດ Google Play ເພື່ອຈັດການການສະໝັກ."</string>
+    <string name="purchase_restored">"ກູ້ຄືນການຊື້ແລະເອົາໂຄສະນາອອກແລ້ວ."</string>
+    <string name="payment_pending">"Google Play ກຳລັງລໍຖ້າການຢືນຢັນການຈ່າຍເງິນ."</string>
+    <string name="no_purchases">"ບໍ່ມີການຊື້ທີ່ໃຊ້ງານໃນບັນຊີ Google Play ນີ້."</string>
+    <string name="billing_unavailable">"ການຊື້ໃນ Google Play ບໍ່ພ້ອມ. ລອງໃໝ່ພາຍຫຼັງ."</string>
+    <string name="random_fart">"ຕົດແບບສຸ່ມ"</string>
+    <string name="stop_farting">"ເຊົາຕົດ"</string>
+    <string name="stop_reply">"ເຮີເຮີ, ຝັນໄປເທາະ…"</string>
+    <string name="exit">"ອອກ"</string>
+    <string name="exit_question">"ບໍ່ຕົດອີກແລ້ວບໍ?"</string>
+    <string name="tap_hint">"ແຕະຊື່ ແລ້ວຟັງສຽງຕົດ"</string>
+    <string name="privacy_policy">"ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ"</string>
+</resources>

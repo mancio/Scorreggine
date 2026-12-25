@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"언어"</string>
+    <string name="system_language">"시스템 언어"</string>
+    <string name="cancel">"취소"</string>
+    <string name="remove_ads">"광고 제거"</string>
+    <string name="ad_privacy">"광고 개인정보 보호"</string>
+    <string name="ads_removed">"광고가 제거되었습니다"</string>
+    <string name="privacy_error">"개인정보 보호 설정을 열 수 없습니다. 다시 시도하세요."</string>
+    <string name="monthly_offer">"월간 구독 · 월 %1$s (자동 갱신)"</string>
+    <string name="one_time_offer">"일회성 구매 · %1$s"</string>
+    <string name="manage_subscription">"Google Play에서 구독 관리"</string>
+    <string name="restore_purchases">"구매 복원"</string>
+    <string name="purchases_unavailable">"현재 구매할 수 없음"</string>
+    <string name="monthly_subscription">"월간 구독"</string>
+    <string name="one_time_purchase">"일회성 구매"</string>
+    <string name="monthly_terms">"월 %1$s, 자동 갱신."</string>
+    <string name="one_time_terms">"%1$s 일회성 결제."</string>
+    <string name="verify_payment">"Google Play에서 결제를 검토하고 확인하세요."</string>
+    <string name="close">"닫기"</string>
+    <string name="continue_play">"Google Play에서 계속"</string>
+    <string name="open_play_manage">"Google Play에서 구독을 관리하세요."</string>
+    <string name="purchase_restored">"구매가 복원되고 광고가 제거되었습니다."</string>
+    <string name="payment_pending">"Google Play에서 결제 확인 중입니다."</string>
+    <string name="no_purchases">"이 Google Play 계정에 활성 구매가 없습니다."</string>
+    <string name="billing_unavailable">"Google Play 구매를 사용할 수 없습니다. 나중에 다시 시도하세요."</string>
+    <string name="random_fart">"무작위 방귀"</string>
+    <string name="stop_farting">"방귀 그만"</string>
+    <string name="stop_reply">"헤헤, 꿈 깨세요…"</string>
+    <string name="exit">"종료"</string>
+    <string name="exit_question">"이제 방귀는 그만?"</string>
+    <string name="tap_hint">"이름을 누르고 방귀 소리를 들어 보세요"</string>
+    <string name="privacy_policy">"개인정보처리방침"</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Nyelv"</string>
+    <string name="system_language">"Rendszernyelv"</string>
+    <string name="cancel">"Mégse"</string>
+    <string name="remove_ads">"Hirdetések eltávolítása"</string>
+    <string name="ad_privacy">"Hirdetési adatvédelem"</string>
+    <string name="ads_removed">"Hirdetések eltávolítva"</string>
+    <string name="privacy_error">"Az adatvédelmi lehetőségek nem nyithatók meg. Próbáld újra."</string>
+    <string name="monthly_offer">"Havi előfizetés · %1$s/hó (automatikus megújítás)"</string>
+    <string name="one_time_offer">"Egyszeri vásárlás · %1$s"</string>
+    <string name="manage_subscription">"Előfizetés kezelése a Google Playen"</string>
+    <string name="restore_purchases">"Vásárlások visszaállítása"</string>
+    <string name="purchases_unavailable">"A vásárlás jelenleg nem elérhető"</string>
+    <string name="monthly_subscription">"Havi előfizetés"</string>
+    <string name="one_time_purchase">"Egyszeri vásárlás"</string>
+    <string name="monthly_terms">"%1$s havonta, automatikus megújítás."</string>
+    <string name="one_time_terms">"%1$s egyetlen fizetéssel."</string>
+    <string name="verify_payment">"Nyisd meg a Google Playt a fizetés ellenőrzéséhez és megerősítéséhez."</string>
+    <string name="close">"Bezárás"</string>
+    <string name="continue_play">"Folytatás a Google Playen"</string>
+    <string name="open_play_manage">"Nyisd meg a Google Playt az előfizetés kezeléséhez."</string>
+    <string name="purchase_restored">"Vásárlás visszaállítva. Hirdetések eltávolítva."</string>
+    <string name="payment_pending">"A Google Play a fizetés megerősítésére vár."</string>
+    <string name="no_purchases">"Nincs aktív vásárlás ehhez a Google Play-fiókhoz."</string>
+    <string name="billing_unavailable">"A Google Play-vásárlások nem érhetők el. Próbáld később."</string>
+    <string name="random_fart">"Véletlen fing"</string>
+    <string name="stop_farting">"Fingás leállítása"</string>
+    <string name="stop_reply">"Hehe, azt szeretnéd…"</string>
+    <string name="exit">"Kilépés"</string>
+    <string name="exit_question">"Nincs több fing?"</string>
+    <string name="tap_hint">"Koppints egy névre, és hallgasd meg a fingot"</string>
+    <string name="privacy_policy">"Adatvédelmi irányelvek"</string>
+</resources>

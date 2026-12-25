@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Јазик"</string>
+    <string name="system_language">"Системски јазик"</string>
+    <string name="cancel">"Откажи"</string>
+    <string name="remove_ads">"Отстрани реклами"</string>
+    <string name="ad_privacy">"Приватност на реклами"</string>
+    <string name="ads_removed">"Рекламите се отстранети"</string>
+    <string name="privacy_error">"Не може да се отворат опциите за приватност. Обидете се повторно."</string>
+    <string name="monthly_offer">"Месечна претплата · %1$s/месец (автоматско обновување)"</string>
+    <string name="one_time_offer">"Еднократно купување · %1$s"</string>
+    <string name="manage_subscription">"Управувај со претплата на Google Play"</string>
+    <string name="restore_purchases">"Врати купувања"</string>
+    <string name="purchases_unavailable">"Купувањата моментално не се достапни"</string>
+    <string name="monthly_subscription">"Месечна претплата"</string>
+    <string name="one_time_purchase">"Еднократно купување"</string>
+    <string name="monthly_terms">"%1$s месечно со автоматско обновување."</string>
+    <string name="one_time_terms">"%1$s со едно плаќање."</string>
+    <string name="verify_payment">"Отворете Google Play за преглед и потврда на плаќањето."</string>
+    <string name="close">"Затвори"</string>
+    <string name="continue_play">"Продолжи на Google Play"</string>
+    <string name="open_play_manage">"Отворете Google Play за управување со претплатата."</string>
+    <string name="purchase_restored">"Купувањето е вратено. Рекламите се отстранети."</string>
+    <string name="payment_pending">"Google Play чека потврда на плаќањето."</string>
+    <string name="no_purchases">"Нема активни купувања за оваа сметка на Google Play."</string>
+    <string name="billing_unavailable">"Купувањата на Google Play не се достапни. Обидете се подоцна."</string>
+    <string name="random_fart">"Случаен прдеж"</string>
+    <string name="stop_farting">"Престани да прдиш"</string>
+    <string name="stop_reply">"Хехе, сонувај…"</string>
+    <string name="exit">"Излез"</string>
+    <string name="exit_question">"Нема повеќе прдежи?"</string>
+    <string name="tap_hint">"Допрете име и слушнете го прдежот"</string>
+    <string name="privacy_policy">"Политика за приватност"</string>
+</resources>

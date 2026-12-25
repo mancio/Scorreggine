@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"اللغة"</string>
+    <string name="system_language">"لغة النظام"</string>
+    <string name="cancel">"إلغاء"</string>
+    <string name="remove_ads">"إزالة الإعلانات"</string>
+    <string name="ad_privacy">"خصوصية الإعلانات"</string>
+    <string name="ads_removed">"تمت إزالة الإعلانات"</string>
+    <string name="privacy_error">"تعذر فتح خيارات الخصوصية. حاول مرة أخرى."</string>
+    <string name="monthly_offer">"اشتراك شهري · %1$s شهريًا (تجديد تلقائي)"</string>
+    <string name="one_time_offer">"شراء لمرة واحدة · %1$s"</string>
+    <string name="manage_subscription">"إدارة الاشتراك في Google Play"</string>
+    <string name="restore_purchases">"استعادة المشتريات"</string>
+    <string name="purchases_unavailable">"الشراء غير متاح حاليًا"</string>
+    <string name="monthly_subscription">"اشتراك شهري"</string>
+    <string name="one_time_purchase">"شراء لمرة واحدة"</string>
+    <string name="monthly_terms">"%1$s شهريًا، يُجدد تلقائيًا."</string>
+    <string name="one_time_terms">"%1$s بدفعة واحدة."</string>
+    <string name="verify_payment">"افتح Google Play لمراجعة الدفع وتأكيده."</string>
+    <string name="close">"إغلاق"</string>
+    <string name="continue_play">"المتابعة على Google Play"</string>
+    <string name="open_play_manage">"افتح Google Play لإدارة اشتراكك."</string>
+    <string name="purchase_restored">"تمت استعادة الشراء وإزالة الإعلانات."</string>
+    <string name="payment_pending">"ينتظر Google Play تأكيد الدفع."</string>
+    <string name="no_purchases">"لا توجد مشتريات نشطة لهذا الحساب في Google Play."</string>
+    <string name="billing_unavailable">"مشتريات Google Play غير متاحة. حاول لاحقًا."</string>
+    <string name="random_fart">"ضرطة عشوائية"</string>
+    <string name="stop_farting">"أوقف الضراط"</string>
+    <string name="stop_reply">"هههه، في أحلامك…"</string>
+    <string name="exit">"خروج"</string>
+    <string name="exit_question">"لا مزيد من الضراط؟"</string>
+    <string name="tap_hint">"اضغط على اسم واستمع إلى الضرطة"</string>
+    <string name="privacy_policy">"سياسة الخصوصية"</string>
+</resources>

@@ -1,9 +1,8 @@
-.gradle/
-build/
-captures/
-local.properties
-.idea/
+/.gradle/
+/.idea/
+/local.properties
+/build/
+**/build/
 *.iml
-.externalNativeBuild/
-.cxx/
-.DS_Store
+__pycache__/
+*.p12

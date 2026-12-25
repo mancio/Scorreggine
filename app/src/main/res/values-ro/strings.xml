@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Limbă"</string>
+    <string name="system_language">"Limba sistemului"</string>
+    <string name="cancel">"Anulează"</string>
+    <string name="remove_ads">"Elimină reclamele"</string>
+    <string name="ad_privacy">"Confidențialitatea reclamelor"</string>
+    <string name="ads_removed">"Reclame eliminate"</string>
+    <string name="privacy_error">"Nu s-au putut deschide opțiunile de confidențialitate. Reîncearcă."</string>
+    <string name="monthly_offer">"Abonament lunar · %1$s/lună (reînnoire automată)"</string>
+    <string name="one_time_offer">"Achiziție unică · %1$s"</string>
+    <string name="manage_subscription">"Gestionează abonamentul în Google Play"</string>
+    <string name="restore_purchases">"Restabilește achizițiile"</string>
+    <string name="purchases_unavailable">"Achizițiile sunt momentan indisponibile"</string>
+    <string name="monthly_subscription">"Abonament lunar"</string>
+    <string name="one_time_purchase">"Achiziție unică"</string>
+    <string name="monthly_terms">"%1$s pe lună, reînnoire automată."</string>
+    <string name="one_time_terms">"%1$s printr-o singură plată."</string>
+    <string name="verify_payment">"Deschide Google Play pentru a verifica și confirma plata."</string>
+    <string name="close">"Închide"</string>
+    <string name="continue_play">"Continuă în Google Play"</string>
+    <string name="open_play_manage">"Deschide Google Play pentru a gestiona abonamentul."</string>
+    <string name="purchase_restored">"Achiziție restabilită. Reclame eliminate."</string>
+    <string name="payment_pending">"Google Play așteaptă confirmarea plății."</string>
+    <string name="no_purchases">"Nicio achiziție activă pentru acest cont Google Play."</string>
+    <string name="billing_unavailable">"Achizițiile Google Play nu sunt disponibile. Reîncearcă mai târziu."</string>
+    <string name="random_fart">"Pârț la întâmplare"</string>
+    <string name="stop_farting">"Nu te mai pârțâi"</string>
+    <string name="stop_reply">"Hehe, ai vrea tu…"</string>
+    <string name="exit">"Ieși"</string>
+    <string name="exit_question">"Gata cu pârțurile?"</string>
+    <string name="tap_hint">"Atinge un nume și ascultă pârțul"</string>
+    <string name="privacy_policy">"Politica de confidențialitate"</string>
+</resources>

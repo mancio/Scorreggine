@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Dil"</string>
+    <string name="system_language">"Sistem dili"</string>
+    <string name="cancel">"Ləğv et"</string>
+    <string name="remove_ads">"Reklamları sil"</string>
+    <string name="ad_privacy">"Reklam məxfiliyi"</string>
+    <string name="ads_removed">"Reklamlar silindi"</string>
+    <string name="privacy_error">"Məxfilik seçimləri açılmadı. Yenidən cəhd edin."</string>
+    <string name="monthly_offer">"Aylıq abunə · %1$s/ay (avtomatik yenilənmə)"</string>
+    <string name="one_time_offer">"Birdəfəlik alış · %1$s"</string>
+    <string name="manage_subscription">"Google Play-də abunəni idarə et"</string>
+    <string name="restore_purchases">"Alışları bərpa et"</string>
+    <string name="purchases_unavailable">"Alışlar hazırda əlçatan deyil"</string>
+    <string name="monthly_subscription">"Aylıq abunə"</string>
+    <string name="one_time_purchase">"Birdəfəlik alış"</string>
+    <string name="monthly_terms">"Ayda %1$s, avtomatik yenilənir."</string>
+    <string name="one_time_terms">"Bir ödənişlə %1$s."</string>
+    <string name="verify_payment">"Ödənişi yoxlamaq və təsdiqləmək üçün Google Play-i açın."</string>
+    <string name="close">"Bağla"</string>
+    <string name="continue_play">"Google Play-də davam et"</string>
+    <string name="open_play_manage">"Abunəni idarə etmək üçün Google Play-i açın."</string>
+    <string name="purchase_restored">"Alış bərpa edildi. Reklamlar silindi."</string>
+    <string name="payment_pending">"Google Play ödəniş təsdiqini gözləyir."</string>
+    <string name="no_purchases">"Bu Google Play hesabında aktiv alış yoxdur."</string>
+    <string name="billing_unavailable">"Google Play alışları əlçatan deyil. Sonra yenidən cəhd edin."</string>
+    <string name="random_fart">"Təsadüfi osuruq"</string>
+    <string name="stop_farting">"Osurmağı dayandır"</string>
+    <string name="stop_reply">"Hehe, arzula…"</string>
+    <string name="exit">"Çıxış"</string>
+    <string name="exit_question">"Daha osuruq yoxdur?"</string>
+    <string name="tap_hint">"Ada toxun və osuruğu dinlə"</string>
+    <string name="privacy_policy">"Məxfilik siyasəti"</string>
+</resources>

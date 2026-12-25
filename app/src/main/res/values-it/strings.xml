@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Lingua"</string>
+    <string name="system_language">"Lingua di sistema"</string>
+    <string name="cancel">"Annulla"</string>
+    <string name="remove_ads">"Rimuovi pubblicità"</string>
+    <string name="ad_privacy">"Privacy annunci"</string>
+    <string name="ads_removed">"Pubblicità rimossa"</string>
+    <string name="privacy_error">"Impossibile aprire le opzioni privacy. Riprova."</string>
+    <string name="monthly_offer">"Abbonamento mensile · %1$s al mese (rinnovo automatico)"</string>
+    <string name="one_time_offer">"Acquisto una tantum · %1$s"</string>
+    <string name="manage_subscription">"Gestisci abbonamento su Google Play"</string>
+    <string name="restore_purchases">"Ripristina acquisti già effettuati"</string>
+    <string name="purchases_unavailable">"Acquisti al momento non disponibili"</string>
+    <string name="monthly_subscription">"Abbonamento mensile"</string>
+    <string name="one_time_purchase">"Acquisto una tantum"</string>
+    <string name="monthly_terms">"%1$s al mese, con rinnovo automatico."</string>
+    <string name="one_time_terms">"%1$s in un unico pagamento."</string>
+    <string name="verify_payment">"Apri Google Play per verificare e confermare il pagamento."</string>
+    <string name="close">"Chiudi"</string>
+    <string name="continue_play">"Continua su Google Play"</string>
+    <string name="open_play_manage">"Apri Google Play per gestire l’abbonamento."</string>
+    <string name="purchase_restored">"Acquisto ripristinato. Pubblicità rimossa."</string>
+    <string name="payment_pending">"Google Play è in attesa di confermare il pagamento."</string>
+    <string name="no_purchases">"Nessun acquisto attivo per questo account Google Play."</string>
+    <string name="billing_unavailable">"Acquisti Google Play non disponibili. Riprova più tardi."</string>
+    <string name="random_fart">"Scorreggia a caso"</string>
+    <string name="stop_farting">"Smetti di scorreggiare"</string>
+    <string name="stop_reply">"Eheh, ti piacerebbe…"</string>
+    <string name="exit">"Esci"</string>
+    <string name="exit_question">"Basta scorregge?"</string>
+    <string name="tap_hint">"Tocca un nome e ascolta la scorreggia"</string>
+    <string name="privacy_policy">"Informativa sulla privacy"</string>
+</resources>

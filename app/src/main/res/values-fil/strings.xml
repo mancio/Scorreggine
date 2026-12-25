@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Wika"</string>
+    <string name="system_language">"Wika ng system"</string>
+    <string name="cancel">"Kanselahin"</string>
+    <string name="remove_ads">"Alisin ang mga ad"</string>
+    <string name="ad_privacy">"Privacy ng ad"</string>
+    <string name="ads_removed">"Naalis ang mga ad"</string>
+    <string name="privacy_error">"Hindi mabuksan ang mga opsyon sa privacy. Subukan muli."</string>
+    <string name="monthly_offer">"Buwanang subscription · %1$s/buwan (awtomatikong renewal)"</string>
+    <string name="one_time_offer">"Isang beses na pagbili · %1$s"</string>
+    <string name="manage_subscription">"Pamahalaan ang subscription sa Google Play"</string>
+    <string name="restore_purchases">"I-restore ang mga binili"</string>
+    <string name="purchases_unavailable">"Hindi available ang mga pagbili ngayon"</string>
+    <string name="monthly_subscription">"Buwanang subscription"</string>
+    <string name="one_time_purchase">"Isang beses na pagbili"</string>
+    <string name="monthly_terms">"%1$s bawat buwan, awtomatikong nire-renew."</string>
+    <string name="one_time_terms">"%1$s sa isang bayad."</string>
+    <string name="verify_payment">"Buksan ang Google Play upang suriin at kumpirmahin ang bayad."</string>
+    <string name="close">"Isara"</string>
+    <string name="continue_play">"Magpatuloy sa Google Play"</string>
+    <string name="open_play_manage">"Buksan ang Google Play upang pamahalaan ang subscription."</string>
+    <string name="purchase_restored">"Na-restore ang pagbili. Naalis ang mga ad."</string>
+    <string name="payment_pending">"Hinihintay ng Google Play ang pagkumpirma ng bayad."</string>
+    <string name="no_purchases">"Walang aktibong pagbili sa Google Play account na ito."</string>
+    <string name="billing_unavailable">"Hindi available ang pagbili sa Google Play. Subukan mamaya."</string>
+    <string name="random_fart">"Kahit anong utot"</string>
+    <string name="stop_farting">"Itigil ang pag-utot"</string>
+    <string name="stop_reply">"Hehe, asa ka pa…"</string>
+    <string name="exit">"Lumabas"</string>
+    <string name="exit_question">"Wala nang utot?"</string>
+    <string name="tap_hint">"Mag-tap ng pangalan at pakinggan ang utot"</string>
+    <string name="privacy_policy">"Patakaran sa privacy"</string>
+</resources>

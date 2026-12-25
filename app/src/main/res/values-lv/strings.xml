@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Valoda"</string>
+    <string name="system_language">"Sistēmas valoda"</string>
+    <string name="cancel">"Atcelt"</string>
+    <string name="remove_ads">"Noņemt reklāmas"</string>
+    <string name="ad_privacy">"Reklāmu konfidencialitāte"</string>
+    <string name="ads_removed">"Reklāmas noņemtas"</string>
+    <string name="privacy_error">"Neizdevās atvērt konfidencialitātes opcijas. Mēģini vēlreiz."</string>
+    <string name="monthly_offer">"Mēneša abonements · %1$s/mēn. (automātiska atjaunošana)"</string>
+    <string name="one_time_offer">"Vienreizējs pirkums · %1$s"</string>
+    <string name="manage_subscription">"Pārvaldīt abonementu Google Play"</string>
+    <string name="restore_purchases">"Atjaunot pirkumus"</string>
+    <string name="purchases_unavailable">"Pirkumi pašlaik nav pieejami"</string>
+    <string name="monthly_subscription">"Mēneša abonements"</string>
+    <string name="one_time_purchase">"Vienreizējs pirkums"</string>
+    <string name="monthly_terms">"%1$s mēnesī, automātiska atjaunošana."</string>
+    <string name="one_time_terms">"%1$s vienā maksājumā."</string>
+    <string name="verify_payment">"Atver Google Play, lai pārbaudītu un apstiprinātu maksājumu."</string>
+    <string name="close">"Aizvērt"</string>
+    <string name="continue_play">"Turpināt Google Play"</string>
+    <string name="open_play_manage">"Atver Google Play abonementa pārvaldīšanai."</string>
+    <string name="purchase_restored">"Pirkums atjaunots. Reklāmas noņemtas."</string>
+    <string name="payment_pending">"Google Play gaida maksājuma apstiprinājumu."</string>
+    <string name="no_purchases">"Šajā Google Play kontā nav aktīvu pirkumu."</string>
+    <string name="billing_unavailable">"Google Play pirkumi nav pieejami. Mēģini vēlāk."</string>
+    <string name="random_fart">"Nejaušs pirdiens"</string>
+    <string name="stop_farting">"Beigt pirst"</string>
+    <string name="stop_reply">"Hehe, sapņo vien…"</string>
+    <string name="exit">"Iziet"</string>
+    <string name="exit_question">"Vairs nekādu pirdienu?"</string>
+    <string name="tap_hint">"Pieskaries vārdam un klausies pirdienu"</string>
+    <string name="privacy_policy">"Privātuma politika"</string>
+</resources>

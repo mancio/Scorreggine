@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Լեզու"</string>
+    <string name="system_language">"Համակարգի լեզու"</string>
+    <string name="cancel">"Չեղարկել"</string>
+    <string name="remove_ads">"Հեռացնել գովազդը"</string>
+    <string name="ad_privacy">"Գովազդի գաղտնիություն"</string>
+    <string name="ads_removed">"Գովազդը հեռացված է"</string>
+    <string name="privacy_error">"Չհաջողվեց բացել գաղտնիության ընտրանքները։ Կրկին փորձեք։"</string>
+    <string name="monthly_offer">"Ամսական բաժանորդագրություն · %1$s/ամիս (ավտոմատ թարմացում)"</string>
+    <string name="one_time_offer">"Միանվագ գնում · %1$s"</string>
+    <string name="manage_subscription">"Կառավարել բաժանորդագրությունը Google Play-ում"</string>
+    <string name="restore_purchases">"Վերականգնել գնումները"</string>
+    <string name="purchases_unavailable">"Գնումները ժամանակավորապես անհասանելի են"</string>
+    <string name="monthly_subscription">"Ամսական բաժանորդագրություն"</string>
+    <string name="one_time_purchase">"Միանվագ գնում"</string>
+    <string name="monthly_terms">"%1$s ամսական, ավտոմատ թարմացմամբ։"</string>
+    <string name="one_time_terms">"%1$s մեկ վճարմամբ։"</string>
+    <string name="verify_payment">"Բացեք Google Play՝ վճարումը ստուգելու ու հաստատելու համար։"</string>
+    <string name="close">"Փակել"</string>
+    <string name="continue_play">"Շարունակել Google Play-ում"</string>
+    <string name="open_play_manage">"Բացեք Google Play՝ բաժանորդագրությունը կառավարելու համար։"</string>
+    <string name="purchase_restored">"Գնումը վերականգնվել է։ Գովազդը հեռացված է։"</string>
+    <string name="payment_pending">"Google Play-ը սպասում է վճարման հաստատմանը։"</string>
+    <string name="no_purchases">"Այս Google Play հաշվում ակտիվ գնում չկա։"</string>
+    <string name="billing_unavailable">"Google Play գնումները հասանելի չեն։ Փորձեք ավելի ուշ։"</string>
+    <string name="random_fart">"Պատահական փուք"</string>
+    <string name="stop_farting">"Դադարեցնել փչոցները"</string>
+    <string name="stop_reply">"Հեհե, երազի՛ր…"</string>
+    <string name="exit">"Ելք"</string>
+    <string name="exit_question">"Էլ փուք չկա՞"</string>
+    <string name="tap_hint">"Հպեք անվանն ու լսեք փուքը"</string>
+    <string name="privacy_policy">"Գաղտնիության քաղաքականություն"</string>
+</resources>

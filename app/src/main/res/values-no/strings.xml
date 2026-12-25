@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Språk"</string>
+    <string name="system_language">"Systemspråk"</string>
+    <string name="cancel">"Avbryt"</string>
+    <string name="remove_ads">"Fjern annonser"</string>
+    <string name="ad_privacy">"Annonsepersonvern"</string>
+    <string name="ads_removed">"Annonser fjernet"</string>
+    <string name="privacy_error">"Kunne ikke åpne personverninnstillingene. Prøv igjen."</string>
+    <string name="monthly_offer">"Månedsabonnement · %1$s/mnd. (automatisk fornyelse)"</string>
+    <string name="one_time_offer">"Engangskjøp · %1$s"</string>
+    <string name="manage_subscription">"Administrer abonnement i Google Play"</string>
+    <string name="restore_purchases">"Gjenopprett kjøp"</string>
+    <string name="purchases_unavailable">"Kjøp er ikke tilgjengelige nå"</string>
+    <string name="monthly_subscription">"Månedsabonnement"</string>
+    <string name="one_time_purchase">"Engangskjøp"</string>
+    <string name="monthly_terms">"%1$s per måned, fornyes automatisk."</string>
+    <string name="one_time_terms">"%1$s i én betaling."</string>
+    <string name="verify_payment">"Åpne Google Play for å kontrollere og bekrefte betalingen."</string>
+    <string name="close">"Lukk"</string>
+    <string name="continue_play">"Fortsett i Google Play"</string>
+    <string name="open_play_manage">"Åpne Google Play for å administrere abonnementet."</string>
+    <string name="purchase_restored">"Kjøp gjenopprettet. Annonser fjernet."</string>
+    <string name="payment_pending">"Google Play venter på bekreftelse av betaling."</string>
+    <string name="no_purchases">"Ingen aktive kjøp på denne Google Play-kontoen."</string>
+    <string name="billing_unavailable">"Google Play-kjøp er utilgjengelige. Prøv igjen senere."</string>
+    <string name="random_fart">"Tilfeldig promp"</string>
+    <string name="stop_farting">"Slutt å prompe"</string>
+    <string name="stop_reply">"Hehe, det skulle du likt…"</string>
+    <string name="exit">"Avslutt"</string>
+    <string name="exit_question">"Ingen flere promper?"</string>
+    <string name="tap_hint">"Trykk på et navn og hør prompen"</string>
+    <string name="privacy_policy">"Personvernerklæring"</string>
+</resources>

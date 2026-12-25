@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Gjuha"</string>
+    <string name="system_language">"Gjuha e sistemit"</string>
+    <string name="cancel">"Anulo"</string>
+    <string name="remove_ads">"Hiq reklamat"</string>
+    <string name="ad_privacy">"Privatësia e reklamave"</string>
+    <string name="ads_removed">"Reklamat u hoqën"</string>
+    <string name="privacy_error">"Nuk u hapën opsionet e privatësisë. Provo përsëri."</string>
+    <string name="monthly_offer">"Abonim mujor · %1$s/muaj (rinovim automatik)"</string>
+    <string name="one_time_offer">"Blerje një herë · %1$s"</string>
+    <string name="manage_subscription">"Menaxho abonimin në Google Play"</string>
+    <string name="restore_purchases">"Rikthe blerjet"</string>
+    <string name="purchases_unavailable">"Blerjet nuk janë të disponueshme tani"</string>
+    <string name="monthly_subscription">"Abonim mujor"</string>
+    <string name="one_time_purchase">"Blerje një herë"</string>
+    <string name="monthly_terms">"%1$s në muaj, rinovim automatik."</string>
+    <string name="one_time_terms">"%1$s me një pagesë."</string>
+    <string name="verify_payment">"Hap Google Play për të kontrolluar dhe konfirmuar pagesën."</string>
+    <string name="close">"Mbyll"</string>
+    <string name="continue_play">"Vazhdo në Google Play"</string>
+    <string name="open_play_manage">"Hap Google Play për të menaxhuar abonimin."</string>
+    <string name="purchase_restored">"Blerja u rikthye. Reklamat u hoqën."</string>
+    <string name="payment_pending">"Google Play pret konfirmimin e pagesës."</string>
+    <string name="no_purchases">"Nuk ka blerje aktive për këtë llogari Google Play."</string>
+    <string name="billing_unavailable">"Blerjet në Google Play nuk janë të disponueshme. Provo më vonë."</string>
+    <string name="random_fart">"Pordhë e rastësishme"</string>
+    <string name="stop_farting">"Mos pordh më"</string>
+    <string name="stop_reply">"Hehe, do të doje ti…"</string>
+    <string name="exit">"Dil"</string>
+    <string name="exit_question">"S’ka më pordhë?"</string>
+    <string name="tap_hint">"Prek një emër dhe dëgjo pordhën"</string>
+    <string name="privacy_policy">"Politika e privatësisë"</string>
+</resources>

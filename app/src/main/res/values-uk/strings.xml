@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Мова"</string>
+    <string name="system_language">"Мова системи"</string>
+    <string name="cancel">"Скасувати"</string>
+    <string name="remove_ads">"Видалити рекламу"</string>
+    <string name="ad_privacy">"Конфіденційність реклами"</string>
+    <string name="ads_removed">"Рекламу видалено"</string>
+    <string name="privacy_error">"Не вдалося відкрити параметри конфіденційності. Повторіть."</string>
+    <string name="monthly_offer">"Місячна підписка · %1$s/міс. (автопоновлення)"</string>
+    <string name="one_time_offer">"Разова покупка · %1$s"</string>
+    <string name="manage_subscription">"Керувати підпискою в Google Play"</string>
+    <string name="restore_purchases">"Відновити покупки"</string>
+    <string name="purchases_unavailable">"Покупки наразі недоступні"</string>
+    <string name="monthly_subscription">"Місячна підписка"</string>
+    <string name="one_time_purchase">"Разова покупка"</string>
+    <string name="monthly_terms">"%1$s на місяць, автоматичне поновлення."</string>
+    <string name="one_time_terms">"%1$s одним платежем."</string>
+    <string name="verify_payment">"Відкрийте Google Play для перевірки й підтвердження оплати."</string>
+    <string name="close">"Закрити"</string>
+    <string name="continue_play">"Продовжити в Google Play"</string>
+    <string name="open_play_manage">"Відкрийте Google Play для керування підпискою."</string>
+    <string name="purchase_restored">"Покупку відновлено. Рекламу видалено."</string>
+    <string name="payment_pending">"Google Play очікує підтвердження оплати."</string>
+    <string name="no_purchases">"Немає активних покупок для цього облікового запису Google Play."</string>
+    <string name="billing_unavailable">"Покупки Google Play недоступні. Повторіть пізніше."</string>
+    <string name="random_fart">"Випадковий пук"</string>
+    <string name="stop_farting">"Досить пукати"</string>
+    <string name="stop_reply">"Хе-хе, розмріялися…"</string>
+    <string name="exit">"Вийти"</string>
+    <string name="exit_question">"Більше ніяких пуків?"</string>
+    <string name="tap_hint">"Натисніть на ім’я та послухайте пук"</string>
+    <string name="privacy_policy">"Політика конфіденційності"</string>
+</resources>

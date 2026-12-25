@@ -1,4 +1,34 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Scorreggine</string>
+    <string name="app_name" translatable="false">Scorreggine</string>
+    <string name="language">"Language"</string>
+    <string name="system_language">"System language"</string>
+    <string name="cancel">"Cancel"</string>
+    <string name="remove_ads">"Remove ads"</string>
+    <string name="ad_privacy">"Ad privacy"</string>
+    <string name="ads_removed">"Ads removed"</string>
+    <string name="privacy_error">"Could not open privacy options. Try again."</string>
+    <string name="monthly_offer">"Monthly subscription · %1$s/month (auto-renewal)"</string>
+    <string name="one_time_offer">"One-time purchase · %1$s"</string>
+    <string name="manage_subscription">"Manage subscription on Google Play"</string>
+    <string name="restore_purchases">"Restore purchases"</string>
+    <string name="purchases_unavailable">"Purchases currently unavailable"</string>
+    <string name="monthly_subscription">"Monthly subscription"</string>
+    <string name="one_time_purchase">"One-time purchase"</string>
+    <string name="monthly_terms">"%1$s per month, automatically renewed."</string>
+    <string name="one_time_terms">"%1$s in a single payment."</string>
+    <string name="verify_payment">"Open Google Play to review and confirm payment."</string>
+    <string name="close">"Close"</string>
+    <string name="continue_play">"Continue on Google Play"</string>
+    <string name="open_play_manage">"Open Google Play to manage your subscription."</string>
+    <string name="purchase_restored">"Purchase restored. Ads removed."</string>
+    <string name="payment_pending">"Google Play is waiting to confirm payment."</string>
+    <string name="no_purchases">"No active purchases for this Google Play account."</string>
+    <string name="billing_unavailable">"Google Play purchases unavailable. Try again later."</string>
+    <string name="random_fart">"Random fart"</string>
+    <string name="stop_farting">"Stop farting"</string>
+    <string name="stop_reply">"Hehe, you wish…"</string>
+    <string name="exit">"Exit"</string>
+    <string name="exit_question">"No more farts?"</string>
+    <string name="tap_hint">"Tap a name and hear the fart"</string>
+    <string name="privacy_policy">"Privacy policy"</string>
 </resources>

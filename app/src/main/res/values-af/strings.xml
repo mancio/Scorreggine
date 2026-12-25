@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Taal"</string>
+    <string name="system_language">"Stelseltaal"</string>
+    <string name="cancel">"Kanselleer"</string>
+    <string name="remove_ads">"Verwyder advertensies"</string>
+    <string name="ad_privacy">"Advertensieprivaatheid"</string>
+    <string name="ads_removed">"Advertensies verwyder"</string>
+    <string name="privacy_error">"Kon nie privaatheidsopsies oopmaak nie. Probeer weer."</string>
+    <string name="monthly_offer">"Maandelikse intekening · %1$s/maand (outomatiese hernuwing)"</string>
+    <string name="one_time_offer">"Eenmalige aankoop · %1$s"</string>
+    <string name="manage_subscription">"Bestuur intekening in Google Play"</string>
+    <string name="restore_purchases">"Herstel aankope"</string>
+    <string name="purchases_unavailable">"Aankope tans nie beskikbaar nie"</string>
+    <string name="monthly_subscription">"Maandelikse intekening"</string>
+    <string name="one_time_purchase">"Eenmalige aankoop"</string>
+    <string name="monthly_terms">"%1$s per maand, word outomaties hernu."</string>
+    <string name="one_time_terms">"%1$s in een betaling."</string>
+    <string name="verify_payment">"Maak Google Play oop om betaling na te gaan en te bevestig."</string>
+    <string name="close">"Sluit"</string>
+    <string name="continue_play">"Gaan voort in Google Play"</string>
+    <string name="open_play_manage">"Maak Google Play oop om jou intekening te bestuur."</string>
+    <string name="purchase_restored">"Aankoop herstel. Advertensies verwyder."</string>
+    <string name="payment_pending">"Google Play wag vir betalingsbevestiging."</string>
+    <string name="no_purchases">"Geen aktiewe aankope vir hierdie Google Play-rekening nie."</string>
+    <string name="billing_unavailable">"Google Play-aankope nie beskikbaar nie. Probeer later weer."</string>
+    <string name="random_fart">"Lukrake poep"</string>
+    <string name="stop_farting">"Hou op poep"</string>
+    <string name="stop_reply">"Hehe, jy wens…"</string>
+    <string name="exit">"Verlaat"</string>
+    <string name="exit_question">"Geen poepe meer nie?"</string>
+    <string name="tap_hint">"Tik op ’n naam en luister na die poep"</string>
+    <string name="privacy_policy">"Privaatheidsbeleid"</string>
+</resources>

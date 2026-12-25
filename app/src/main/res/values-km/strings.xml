@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ភាសា"</string>
+    <string name="system_language">"ភាសាប្រព័ន្ធ"</string>
+    <string name="cancel">"បោះបង់"</string>
+    <string name="remove_ads">"លុបការផ្សាយពាណិជ្ជកម្ម"</string>
+    <string name="ad_privacy">"ឯកជនភាពការផ្សាយពាណិជ្ជកម្ម"</string>
+    <string name="ads_removed">"បានលុបការផ្សាយពាណិជ្ជកម្ម"</string>
+    <string name="privacy_error">"មិនអាចបើកជម្រើសឯកជនភាពបានទេ។ ព្យាយាមម្តងទៀត។"</string>
+    <string name="monthly_offer">"ការជាវប្រចាំខែ · %1$s/ខែ (បន្តដោយស្វ័យប្រវត្តិ)"</string>
+    <string name="one_time_offer">"ទិញម្តង · %1$s"</string>
+    <string name="manage_subscription">"គ្រប់គ្រងការជាវនៅ Google Play"</string>
+    <string name="restore_purchases">"ស្ដារការទិញ"</string>
+    <string name="purchases_unavailable">"មិនអាចទិញបាននៅពេលនេះ"</string>
+    <string name="monthly_subscription">"ការជាវប្រចាំខែ"</string>
+    <string name="one_time_purchase">"ទិញម្តង"</string>
+    <string name="monthly_terms">"%1$s ក្នុងមួយខែ បន្តដោយស្វ័យប្រវត្តិ។"</string>
+    <string name="one_time_terms">"%1$s ក្នុងការទូទាត់ម្តង។"</string>
+    <string name="verify_payment">"បើក Google Play ដើម្បីពិនិត្យ និងបញ្ជាក់ការទូទាត់។"</string>
+    <string name="close">"បិទ"</string>
+    <string name="continue_play">"បន្តក្នុង Google Play"</string>
+    <string name="open_play_manage">"បើក Google Play ដើម្បីគ្រប់គ្រងការជាវ។"</string>
+    <string name="purchase_restored">"បានស្ដារការទិញ និងលុបការផ្សាយពាណិជ្ជកម្ម។"</string>
+    <string name="payment_pending">"Google Play កំពុងរង់ចាំការបញ្ជាក់ការទូទាត់។"</string>
+    <string name="no_purchases">"គ្មានការទិញសកម្មក្នុងគណនី Google Play នេះទេ។"</string>
+    <string name="billing_unavailable">"មិនអាចទិញតាម Google Play បានទេ។ ព្យាយាមពេលក្រោយ។"</string>
+    <string name="random_fart">"ផោមចៃដន្យ"</string>
+    <string name="stop_farting">"ឈប់ផោម"</string>
+    <string name="stop_reply">"ហេហេ សុបិនទៅ…"</string>
+    <string name="exit">"ចាកចេញ"</string>
+    <string name="exit_question">"លែងផោមហើយឬ?"</string>
+    <string name="tap_hint">"ចុចលើឈ្មោះ ហើយស្ដាប់សំឡេងផោម"</string>
+    <string name="privacy_policy">"គោលការណ៍ឯកជនភាព"</string>
+</resources>

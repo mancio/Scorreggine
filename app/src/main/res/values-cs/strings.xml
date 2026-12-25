@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Jazyk"</string>
+    <string name="system_language">"Jazyk systému"</string>
+    <string name="cancel">"Zrušit"</string>
+    <string name="remove_ads">"Odstranit reklamy"</string>
+    <string name="ad_privacy">"Soukromí reklam"</string>
+    <string name="ads_removed">"Reklamy odstraněny"</string>
+    <string name="privacy_error">"Nelze otevřít možnosti soukromí. Zkuste znovu."</string>
+    <string name="monthly_offer">"Měsíční předplatné · %1$s/měsíc (automatické obnovení)"</string>
+    <string name="one_time_offer">"Jednorázový nákup · %1$s"</string>
+    <string name="manage_subscription">"Spravovat předplatné v Google Play"</string>
+    <string name="restore_purchases">"Obnovit nákupy"</string>
+    <string name="purchases_unavailable">"Nákupy momentálně nedostupné"</string>
+    <string name="monthly_subscription">"Měsíční předplatné"</string>
+    <string name="one_time_purchase">"Jednorázový nákup"</string>
+    <string name="monthly_terms">"%1$s za měsíc, automatické obnovení."</string>
+    <string name="one_time_terms">"%1$s jednou platbou."</string>
+    <string name="verify_payment">"Otevřete Google Play pro kontrolu a potvrzení platby."</string>
+    <string name="close">"Zavřít"</string>
+    <string name="continue_play">"Pokračovat v Google Play"</string>
+    <string name="open_play_manage">"Otevřete Google Play pro správu předplatného."</string>
+    <string name="purchase_restored">"Nákup obnoven. Reklamy odstraněny."</string>
+    <string name="payment_pending">"Google Play čeká na potvrzení platby."</string>
+    <string name="no_purchases">"Žádné aktivní nákupy pro tento účet Google Play."</string>
+    <string name="billing_unavailable">"Nákupy Google Play nedostupné. Zkuste později."</string>
+    <string name="random_fart">"Náhodný prd"</string>
+    <string name="stop_farting">"Přestat prdět"</string>
+    <string name="stop_reply">"Hehe, to by se ti líbilo…"</string>
+    <string name="exit">"Ukončit"</string>
+    <string name="exit_question">"Už žádné prdy?"</string>
+    <string name="tap_hint">"Klepni na jméno a poslechni si prd"</string>
+    <string name="privacy_policy">"Zásady ochrany soukromí"</string>
+</resources>

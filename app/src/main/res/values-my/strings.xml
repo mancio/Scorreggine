@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ဘာသာစကား"</string>
+    <string name="system_language">"စနစ်၏ဘာသာစကား"</string>
+    <string name="cancel">"ပယ်ဖျက်ရန်"</string>
+    <string name="remove_ads">"ကြော်ငြာဖယ်ရှားရန်"</string>
+    <string name="ad_privacy">"ကြော်ငြာကိုယ်ရေးလုံခြုံမှု"</string>
+    <string name="ads_removed">"ကြော်ငြာဖယ်ရှားပြီး"</string>
+    <string name="privacy_error">"ကိုယ်ရေးလုံခြုံမှုရွေးချယ်စရာများ ဖွင့်မရပါ။ ထပ်ကြိုးစားပါ။"</string>
+    <string name="monthly_offer">"လစဉ်စာရင်းသွင်းမှု · %1$s/လ (အလိုအလျောက်သက်တမ်းတိုး)"</string>
+    <string name="one_time_offer">"တစ်ကြိမ်ဝယ်ယူမှု · %1$s"</string>
+    <string name="manage_subscription">"Google Play တွင် စာရင်းသွင်းမှုစီမံရန်"</string>
+    <string name="restore_purchases">"ဝယ်ယူမှုများပြန်ယူရန်"</string>
+    <string name="purchases_unavailable">"ယခုဝယ်ယူ၍မရနိုင်ပါ"</string>
+    <string name="monthly_subscription">"လစဉ်စာရင်းသွင်းမှု"</string>
+    <string name="one_time_purchase">"တစ်ကြိမ်ဝယ်ယူမှု"</string>
+    <string name="monthly_terms">"လစဉ် %1$s၊ အလိုအလျောက်သက်တမ်းတိုးမည်။"</string>
+    <string name="one_time_terms">"တစ်ကြိမ်ငွေပေးချေမှု %1$s။"</string>
+    <string name="verify_payment">"ငွေပေးချေမှု စစ်ဆေးအတည်ပြုရန် Google Play ကိုဖွင့်ပါ။"</string>
+    <string name="close">"ပိတ်ရန်"</string>
+    <string name="continue_play">"Google Play တွင် ဆက်လက်လုပ်ဆောင်ရန်"</string>
+    <string name="open_play_manage">"စာရင်းသွင်းမှုစီမံရန် Google Play ကိုဖွင့်ပါ။"</string>
+    <string name="purchase_restored">"ဝယ်ယူမှုပြန်ယူပြီး ကြော်ငြာဖယ်ရှားပြီးပါပြီ။"</string>
+    <string name="payment_pending">"Google Play သည် ငွေပေးချေမှုအတည်ပြုချက်ကို စောင့်နေသည်။"</string>
+    <string name="no_purchases">"ဤ Google Play အကောင့်တွင် သက်ဝင်သောဝယ်ယူမှုမရှိပါ။"</string>
+    <string name="billing_unavailable">"Google Play ဝယ်ယူမှုမရနိုင်ပါ။ နောက်မှထပ်ကြိုးစားပါ။"</string>
+    <string name="random_fart">"ကျပန်း အီးပေါက်သံ"</string>
+    <string name="stop_farting">"အီးပေါက်တာ ရပ်ပါ"</string>
+    <string name="stop_reply">"ဟဲဟဲ၊ စိတ်ကူးယဉ်နေလိုက်…"</string>
+    <string name="exit">"ထွက်ရန်"</string>
+    <string name="exit_question">"အီးမပေါက်တော့ဘူးလား။"</string>
+    <string name="tap_hint">"နာမည်တစ်ခုကို နှိပ်ပြီး အီးပေါက်သံ နားထောင်ပါ"</string>
+    <string name="privacy_policy">"ကိုယ်ရေးအချက်အလက်မူဝါဒ"</string>
+</resources>

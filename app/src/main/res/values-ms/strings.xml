@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Bahasa"</string>
+    <string name="system_language">"Bahasa sistem"</string>
+    <string name="cancel">"Batal"</string>
+    <string name="remove_ads">"Buang iklan"</string>
+    <string name="ad_privacy">"Privasi iklan"</string>
+    <string name="ads_removed">"Iklan dibuang"</string>
+    <string name="privacy_error">"Tidak dapat membuka pilihan privasi. Cuba lagi."</string>
+    <string name="monthly_offer">"Langganan bulanan · %1$s/bulan (pembaharuan automatik)"</string>
+    <string name="one_time_offer">"Pembelian sekali · %1$s"</string>
+    <string name="manage_subscription">"Urus langganan di Google Play"</string>
+    <string name="restore_purchases">"Pulihkan pembelian"</string>
+    <string name="purchases_unavailable">"Pembelian tidak tersedia buat masa ini"</string>
+    <string name="monthly_subscription">"Langganan bulanan"</string>
+    <string name="one_time_purchase">"Pembelian sekali"</string>
+    <string name="monthly_terms">"%1$s sebulan, diperbaharui secara automatik."</string>
+    <string name="one_time_terms">"%1$s dalam satu bayaran."</string>
+    <string name="verify_payment">"Buka Google Play untuk menyemak dan mengesahkan bayaran."</string>
+    <string name="close">"Tutup"</string>
+    <string name="continue_play">"Teruskan di Google Play"</string>
+    <string name="open_play_manage">"Buka Google Play untuk mengurus langganan."</string>
+    <string name="purchase_restored">"Pembelian dipulihkan. Iklan dibuang."</string>
+    <string name="payment_pending">"Google Play menunggu pengesahan bayaran."</string>
+    <string name="no_purchases">"Tiada pembelian aktif dalam akaun Google Play ini."</string>
+    <string name="billing_unavailable">"Pembelian Google Play tidak tersedia. Cuba lagi kemudian."</string>
+    <string name="random_fart">"Kentut rawak"</string>
+    <string name="stop_farting">"Berhenti kentut"</string>
+    <string name="stop_reply">"Hehe, berangan sahaja…"</string>
+    <string name="exit">"Keluar"</string>
+    <string name="exit_question">"Tiada kentut lagi?"</string>
+    <string name="tap_hint">"Ketik nama dan dengar kentutnya"</string>
+    <string name="privacy_policy">"Dasar privasi"</string>
+</resources>

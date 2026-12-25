@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Idioma"</string>
+    <string name="system_language">"Idioma do sistema"</string>
+    <string name="cancel">"Cancelar"</string>
+    <string name="remove_ads">"Remover anúncios"</string>
+    <string name="ad_privacy">"Privacidade de anúncios"</string>
+    <string name="ads_removed">"Anúncios removidos"</string>
+    <string name="privacy_error">"Não foi possível abrir as opções de privacidade. Tente novamente."</string>
+    <string name="monthly_offer">"Subscrição mensal · %1$s/mês (renovação automática)"</string>
+    <string name="one_time_offer">"Compra única · %1$s"</string>
+    <string name="manage_subscription">"Gerir subscrição no Google Play"</string>
+    <string name="restore_purchases">"Restaurar compras"</string>
+    <string name="purchases_unavailable">"Compras indisponíveis de momento"</string>
+    <string name="monthly_subscription">"Subscrição mensal"</string>
+    <string name="one_time_purchase">"Compra única"</string>
+    <string name="monthly_terms">"%1$s por mês, com renovação automática."</string>
+    <string name="one_time_terms">"%1$s num único pagamento."</string>
+    <string name="verify_payment">"Abra o Google Play para rever e confirmar o pagamento."</string>
+    <string name="close">"Fechar"</string>
+    <string name="continue_play">"Continuar no Google Play"</string>
+    <string name="open_play_manage">"Abra o Google Play para gerir a subscrição."</string>
+    <string name="purchase_restored">"Compra restaurada. Anúncios removidos."</string>
+    <string name="payment_pending">"O Google Play aguarda a confirmação do pagamento."</string>
+    <string name="no_purchases">"Nenhuma compra ativa nesta conta do Google Play."</string>
+    <string name="billing_unavailable">"Compras no Google Play indisponíveis. Tente mais tarde."</string>
+    <string name="random_fart">"Pum aleatório"</string>
+    <string name="stop_farting">"Parar de dar puns"</string>
+    <string name="stop_reply">"Hehe, isso querias tu…"</string>
+    <string name="exit">"Sair"</string>
+    <string name="exit_question">"Acabaram-se os puns?"</string>
+    <string name="tap_hint">"Toque num nome e ouça o pum"</string>
+    <string name="privacy_policy">"Política de privacidade"</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Taal"</string>
+    <string name="system_language">"Systeemtaal"</string>
+    <string name="cancel">"Annuleren"</string>
+    <string name="remove_ads">"Advertenties verwijderen"</string>
+    <string name="ad_privacy">"Advertentieprivacy"</string>
+    <string name="ads_removed">"Advertenties verwijderd"</string>
+    <string name="privacy_error">"Privacyopties konden niet worden geopend. Probeer opnieuw."</string>
+    <string name="monthly_offer">"Maandabonnement · %1$s/maand (automatische verlenging)"</string>
+    <string name="one_time_offer">"Eenmalige aankoop · %1$s"</string>
+    <string name="manage_subscription">"Abonnement beheren in Google Play"</string>
+    <string name="restore_purchases">"Aankopen herstellen"</string>
+    <string name="purchases_unavailable">"Aankopen momenteel niet beschikbaar"</string>
+    <string name="monthly_subscription">"Maandabonnement"</string>
+    <string name="one_time_purchase">"Eenmalige aankoop"</string>
+    <string name="monthly_terms">"%1$s per maand, automatisch verlengd."</string>
+    <string name="one_time_terms">"%1$s in één betaling."</string>
+    <string name="verify_payment">"Open Google Play om de betaling te controleren en bevestigen."</string>
+    <string name="close">"Sluiten"</string>
+    <string name="continue_play">"Doorgaan naar Google Play"</string>
+    <string name="open_play_manage">"Open Google Play om je abonnement te beheren."</string>
+    <string name="purchase_restored">"Aankoop hersteld. Advertenties verwijderd."</string>
+    <string name="payment_pending">"Google Play wacht op bevestiging van betaling."</string>
+    <string name="no_purchases">"Geen actieve aankopen voor dit Google Play-account."</string>
+    <string name="billing_unavailable">"Google Play-aankopen niet beschikbaar. Probeer later opnieuw."</string>
+    <string name="random_fart">"Willekeurige scheet"</string>
+    <string name="stop_farting">"Stop met scheten laten"</string>
+    <string name="stop_reply">"Hehe, dat had je gedacht…"</string>
+    <string name="exit">"Afsluiten"</string>
+    <string name="exit_question">"Geen scheten meer?"</string>
+    <string name="tap_hint">"Tik op een naam en luister naar de scheet"</string>
+    <string name="privacy_policy">"Privacybeleid"</string>
+</resources>

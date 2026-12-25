@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Jazyk"</string>
+    <string name="system_language">"Jazyk systému"</string>
+    <string name="cancel">"Zrušiť"</string>
+    <string name="remove_ads">"Odstrániť reklamy"</string>
+    <string name="ad_privacy">"Ochrana súkromia reklám"</string>
+    <string name="ads_removed">"Reklamy odstránené"</string>
+    <string name="privacy_error">"Nemožno otvoriť možnosti súkromia. Skúste znova."</string>
+    <string name="monthly_offer">"Mesačné predplatné · %1$s/mesiac (automatické obnovenie)"</string>
+    <string name="one_time_offer">"Jednorazový nákup · %1$s"</string>
+    <string name="manage_subscription">"Spravovať predplatné v Google Play"</string>
+    <string name="restore_purchases">"Obnoviť nákupy"</string>
+    <string name="purchases_unavailable">"Nákupy momentálne nedostupné"</string>
+    <string name="monthly_subscription">"Mesačné predplatné"</string>
+    <string name="one_time_purchase">"Jednorazový nákup"</string>
+    <string name="monthly_terms">"%1$s za mesiac, automatické obnovenie."</string>
+    <string name="one_time_terms">"%1$s jednou platbou."</string>
+    <string name="verify_payment">"Otvorte Google Play na kontrolu a potvrdenie platby."</string>
+    <string name="close">"Zavrieť"</string>
+    <string name="continue_play">"Pokračovať v Google Play"</string>
+    <string name="open_play_manage">"Otvorte Google Play na správu predplatného."</string>
+    <string name="purchase_restored">"Nákup obnovený. Reklamy odstránené."</string>
+    <string name="payment_pending">"Google Play čaká na potvrdenie platby."</string>
+    <string name="no_purchases">"Žiadne aktívne nákupy pre tento účet Google Play."</string>
+    <string name="billing_unavailable">"Nákupy Google Play nedostupné. Skúste neskôr."</string>
+    <string name="random_fart">"Náhodný prd"</string>
+    <string name="stop_farting">"Prestať prdieť"</string>
+    <string name="stop_reply">"Hehe, to by sa ti páčilo…"</string>
+    <string name="exit">"Ukončiť"</string>
+    <string name="exit_question">"Už žiadne prdy?"</string>
+    <string name="tap_hint">"Ťukni na meno a vypočuj si prd"</string>
+    <string name="privacy_policy">"Zásady ochrany súkromia"</string>
+</resources>

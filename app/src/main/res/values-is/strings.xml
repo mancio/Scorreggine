@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Tungumál"</string>
+    <string name="system_language">"Tungumál kerfis"</string>
+    <string name="cancel">"Hætta við"</string>
+    <string name="remove_ads">"Fjarlægja auglýsingar"</string>
+    <string name="ad_privacy">"Persónuvernd auglýsinga"</string>
+    <string name="ads_removed">"Auglýsingar fjarlægðar"</string>
+    <string name="privacy_error">"Ekki tókst að opna persónuverndarval. Reyndu aftur."</string>
+    <string name="monthly_offer">"Mánaðaráskrift · %1$s/mánuði (sjálfvirk endurnýjun)"</string>
+    <string name="one_time_offer">"Einskiptiskaup · %1$s"</string>
+    <string name="manage_subscription">"Stjórna áskrift á Google Play"</string>
+    <string name="restore_purchases">"Endurheimta kaup"</string>
+    <string name="purchases_unavailable">"Kaup eru ekki í boði núna"</string>
+    <string name="monthly_subscription">"Mánaðaráskrift"</string>
+    <string name="one_time_purchase">"Einskiptiskaup"</string>
+    <string name="monthly_terms">"%1$s á mánuði, endurnýjast sjálfkrafa."</string>
+    <string name="one_time_terms">"%1$s í einni greiðslu."</string>
+    <string name="verify_payment">"Opnaðu Google Play til að skoða og staðfesta greiðslu."</string>
+    <string name="close">"Loka"</string>
+    <string name="continue_play">"Halda áfram á Google Play"</string>
+    <string name="open_play_manage">"Opnaðu Google Play til að stjórna áskrift."</string>
+    <string name="purchase_restored">"Kaup endurheimt. Auglýsingar fjarlægðar."</string>
+    <string name="payment_pending">"Google Play bíður staðfestingar greiðslu."</string>
+    <string name="no_purchases">"Engin virk kaup á þessum Google Play reikningi."</string>
+    <string name="billing_unavailable">"Google Play kaup eru ekki tiltæk. Reyndu aftur síðar."</string>
+    <string name="random_fart">"Handahófskennt prump"</string>
+    <string name="stop_farting">"Hætta að prumpa"</string>
+    <string name="stop_reply">"Hehe, þig dreymir…"</string>
+    <string name="exit">"Hætta"</string>
+    <string name="exit_question">"Ekki fleiri prump?"</string>
+    <string name="tap_hint">"Ýttu á nafn og hlustaðu á prumpið"</string>
+    <string name="privacy_policy">"Persónuverndarstefna"</string>
+</resources>

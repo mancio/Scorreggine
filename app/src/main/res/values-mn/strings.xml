@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Хэл"</string>
+    <string name="system_language">"Системийн хэл"</string>
+    <string name="cancel">"Цуцлах"</string>
+    <string name="remove_ads">"Зар устгах"</string>
+    <string name="ad_privacy">"Зарын нууцлал"</string>
+    <string name="ads_removed">"Зар устгагдсан"</string>
+    <string name="privacy_error">"Нууцлалын сонголтыг нээж чадсангүй. Дахин оролдоно уу."</string>
+    <string name="monthly_offer">"Сарын захиалга · %1$s/сар (автомат сунгалт)"</string>
+    <string name="one_time_offer">"Нэг удаагийн худалдан авалт · %1$s"</string>
+    <string name="manage_subscription">"Google Play-д захиалгаа удирдах"</string>
+    <string name="restore_purchases">"Худалдан авалтыг сэргээх"</string>
+    <string name="purchases_unavailable">"Худалдан авалт одоогоор боломжгүй"</string>
+    <string name="monthly_subscription">"Сарын захиалга"</string>
+    <string name="one_time_purchase">"Нэг удаагийн худалдан авалт"</string>
+    <string name="monthly_terms">"Сар бүр %1$s, автоматаар сунгагдана."</string>
+    <string name="one_time_terms">"Нэг удаагийн төлбөр %1$s."</string>
+    <string name="verify_payment">"Төлбөрийг шалгаж баталгаажуулахын тулд Google Play-г нээнэ үү."</string>
+    <string name="close">"Хаах"</string>
+    <string name="continue_play">"Google Play-д үргэлжлүүлэх"</string>
+    <string name="open_play_manage">"Захиалгаа удирдахын тулд Google Play-г нээнэ үү."</string>
+    <string name="purchase_restored">"Худалдан авалт сэргээгдлээ. Зар устгагдлаа."</string>
+    <string name="payment_pending">"Google Play төлбөрийн баталгаажуулалтыг хүлээж байна."</string>
+    <string name="no_purchases">"Энэ Google Play бүртгэлд идэвхтэй худалдан авалт байхгүй."</string>
+    <string name="billing_unavailable">"Google Play худалдан авалт боломжгүй. Дараа дахин оролдоно уу."</string>
+    <string name="random_fart">"Санамсаргүй унгас"</string>
+    <string name="stop_farting">"Унгахаа боль"</string>
+    <string name="stop_reply">"Хэ хэ, мөрөөдөж бай…"</string>
+    <string name="exit">"Гарах"</string>
+    <string name="exit_question">"Унгас дууссан уу?"</string>
+    <string name="tap_hint">"Нэр дээр дарж унгасыг сонсоорой"</string>
+    <string name="privacy_policy">"Нууцлалын бодлого"</string>
+</resources>

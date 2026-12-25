@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Kalba"</string>
+    <string name="system_language">"Sistemos kalba"</string>
+    <string name="cancel">"Atšaukti"</string>
+    <string name="remove_ads">"Pašalinti skelbimus"</string>
+    <string name="ad_privacy">"Skelbimų privatumas"</string>
+    <string name="ads_removed">"Skelbimai pašalinti"</string>
+    <string name="privacy_error">"Nepavyko atidaryti privatumo parinkčių. Bandyk dar kartą."</string>
+    <string name="monthly_offer">"Mėnesio prenumerata · %1$s/mėn. (automatinis pratęsimas)"</string>
+    <string name="one_time_offer">"Vienkartinis pirkimas · %1$s"</string>
+    <string name="manage_subscription">"Tvarkyti prenumeratą „Google Play“"</string>
+    <string name="restore_purchases">"Atkurti pirkinius"</string>
+    <string name="purchases_unavailable">"Pirkimai šiuo metu nepasiekiami"</string>
+    <string name="monthly_subscription">"Mėnesio prenumerata"</string>
+    <string name="one_time_purchase">"Vienkartinis pirkimas"</string>
+    <string name="monthly_terms">"%1$s per mėnesį, automatinis pratęsimas."</string>
+    <string name="one_time_terms">"%1$s vienu mokėjimu."</string>
+    <string name="verify_payment">"Atidaryk „Google Play“, kad patikrintum ir patvirtintum mokėjimą."</string>
+    <string name="close">"Uždaryti"</string>
+    <string name="continue_play">"Tęsti „Google Play“"</string>
+    <string name="open_play_manage">"Atidaryk „Google Play“ prenumeratai tvarkyti."</string>
+    <string name="purchase_restored">"Pirkinys atkurtas. Skelbimai pašalinti."</string>
+    <string name="payment_pending">"„Google Play“ laukia mokėjimo patvirtinimo."</string>
+    <string name="no_purchases">"Šioje „Google Play“ paskyroje nėra aktyvių pirkinių."</string>
+    <string name="billing_unavailable">"„Google Play“ pirkimai nepasiekiami. Bandyk vėliau."</string>
+    <string name="random_fart">"Atsitiktinis bezdalas"</string>
+    <string name="stop_farting">"Liautis bezdėti"</string>
+    <string name="stop_reply">"Cha cha, svajok…"</string>
+    <string name="exit">"Išeiti"</string>
+    <string name="exit_question">"Daugiau jokių bezdalų?"</string>
+    <string name="tap_hint">"Bakstelėkite vardą ir klausykite bezdalo"</string>
+    <string name="privacy_policy">"Privatumo politika"</string>
+</resources>

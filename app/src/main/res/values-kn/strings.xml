@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ಭಾಷೆ"</string>
+    <string name="system_language">"ಸಿಸ್ಟಂ ಭಾಷೆ"</string>
+    <string name="cancel">"ರದ್ದು"</string>
+    <string name="remove_ads">"ಜಾಹೀರಾತು ತೆಗೆದುಹಾಕಿ"</string>
+    <string name="ad_privacy">"ಜಾಹೀರಾತು ಗೌಪ್ಯತೆ"</string>
+    <string name="ads_removed">"ಜಾಹೀರಾತು ತೆಗೆದುಹಾಕಲಾಗಿದೆ"</string>
+    <string name="privacy_error">"ಗೌಪ್ಯತೆ ಆಯ್ಕೆಗಳನ್ನು ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="monthly_offer">"ಮಾಸಿಕ ಚಂದಾ · %1$s/ತಿಂಗಳು (ಸ್ವಯಂಚಾಲಿತ ನವೀಕರಣ)"</string>
+    <string name="one_time_offer">"ಒಂದು ಬಾರಿ ಖರೀದಿ · %1$s"</string>
+    <string name="manage_subscription">"Google Play ನಲ್ಲಿ ಚಂದಾ ನಿರ್ವಹಿಸಿ"</string>
+    <string name="restore_purchases">"ಖರೀದಿಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ"</string>
+    <string name="purchases_unavailable">"ಪ್ರಸ್ತುತ ಖರೀದಿ ಲಭ್ಯವಿಲ್ಲ"</string>
+    <string name="monthly_subscription">"ಮಾಸಿಕ ಚಂದಾ"</string>
+    <string name="one_time_purchase">"ಒಂದು ಬಾರಿ ಖರೀದಿ"</string>
+    <string name="monthly_terms">"ತಿಂಗಳಿಗೆ %1$s, ಸ್ವಯಂಚಾಲಿತ ನವೀಕರಣ."</string>
+    <string name="one_time_terms">"ಒಂದೇ ಪಾವತಿಯಲ್ಲಿ %1$s."</string>
+    <string name="verify_payment">"ಪಾವತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ದೃಢೀಕರಿಸಲು Google Play ತೆರೆಯಿರಿ."</string>
+    <string name="close">"ಮುಚ್ಚಿ"</string>
+    <string name="continue_play">"Google Play ನಲ್ಲಿ ಮುಂದುವರಿಸಿ"</string>
+    <string name="open_play_manage">"ಚಂದಾ ನಿರ್ವಹಿಸಲು Google Play ತೆರೆಯಿರಿ."</string>
+    <string name="purchase_restored">"ಖರೀದಿ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ. ಜಾಹೀರಾತು ತೆಗೆದುಹಾಕಲಾಗಿದೆ."</string>
+    <string name="payment_pending">"Google Play ಪಾವತಿಯ ದೃಢೀಕರಣಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದೆ."</string>
+    <string name="no_purchases">"ಈ Google Play ಖಾತೆಯಲ್ಲಿ ಸಕ್ರಿಯ ಖರೀದಿಗಳಿಲ್ಲ."</string>
+    <string name="billing_unavailable">"Google Play ಖರೀದಿ ಲಭ್ಯವಿಲ್ಲ. ನಂತರ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="random_fart">"ಯಾದೃಚ್ಛಿಕ ಹೂಸು"</string>
+    <string name="stop_farting">"ಹೂಸು ಬಿಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ"</string>
+    <string name="stop_reply">"ಹೆಹೆ, ಕನಸು ಕಾಣಿ…"</string>
+    <string name="exit">"ನಿರ್ಗಮಿಸಿ"</string>
+    <string name="exit_question">"ಇನ್ನು ಹೂಸು ಬೇಡವೇ?"</string>
+    <string name="tap_hint">"ಹೆಸರನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ ಹೂಸು ಕೇಳಿ"</string>
+    <string name="privacy_policy">"ಗೌಪ್ಯತಾ ನೀತಿ"</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Lugha"</string>
+    <string name="system_language">"Lugha ya mfumo"</string>
+    <string name="cancel">"Ghairi"</string>
+    <string name="remove_ads">"Ondoa matangazo"</string>
+    <string name="ad_privacy">"Faragha ya matangazo"</string>
+    <string name="ads_removed">"Matangazo yameondolewa"</string>
+    <string name="privacy_error">"Chaguo za faragha hazikufunguka. Jaribu tena."</string>
+    <string name="monthly_offer">"Usajili wa mwezi · %1$s/mwezi (usasishaji kiotomatiki)"</string>
+    <string name="one_time_offer">"Ununuzi wa mara moja · %1$s"</string>
+    <string name="manage_subscription">"Dhibiti usajili kwenye Google Play"</string>
+    <string name="restore_purchases">"Rejesha ununuzi"</string>
+    <string name="purchases_unavailable">"Ununuzi haupatikani kwa sasa"</string>
+    <string name="monthly_subscription">"Usajili wa mwezi"</string>
+    <string name="one_time_purchase">"Ununuzi wa mara moja"</string>
+    <string name="monthly_terms">"%1$s kwa mwezi, unasasishwa kiotomatiki."</string>
+    <string name="one_time_terms">"%1$s kwa malipo moja."</string>
+    <string name="verify_payment">"Fungua Google Play kukagua na kuthibitisha malipo."</string>
+    <string name="close">"Funga"</string>
+    <string name="continue_play">"Endelea kwenye Google Play"</string>
+    <string name="open_play_manage">"Fungua Google Play kudhibiti usajili."</string>
+    <string name="purchase_restored">"Ununuzi umerejeshwa. Matangazo yameondolewa."</string>
+    <string name="payment_pending">"Google Play inasubiri uthibitisho wa malipo."</string>
+    <string name="no_purchases">"Hakuna ununuzi unaotumika katika akaunti hii ya Google Play."</string>
+    <string name="billing_unavailable">"Ununuzi wa Google Play haupatikani. Jaribu tena baadaye."</string>
+    <string name="random_fart">"Ushuzi wowote"</string>
+    <string name="stop_farting">"Acha kujamba"</string>
+    <string name="stop_reply">"Hehe, endelea kuota…"</string>
+    <string name="exit">"Ondoka"</string>
+    <string name="exit_question">"Hakuna ushuzi tena?"</string>
+    <string name="tap_hint">"Gusa jina usikie ushuzi"</string>
+    <string name="privacy_policy">"Sera ya faragha"</string>
+</resources>

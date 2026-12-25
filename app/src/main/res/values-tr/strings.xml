@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Dil"</string>
+    <string name="system_language">"Sistem dili"</string>
+    <string name="cancel">"İptal"</string>
+    <string name="remove_ads">"Reklamları kaldır"</string>
+    <string name="ad_privacy">"Reklam gizliliği"</string>
+    <string name="ads_removed">"Reklamlar kaldırıldı"</string>
+    <string name="privacy_error">"Gizlilik seçenekleri açılamadı. Tekrar dene."</string>
+    <string name="monthly_offer">"Aylık abonelik · %1$s/ay (otomatik yenileme)"</string>
+    <string name="one_time_offer">"Tek seferlik satın alma · %1$s"</string>
+    <string name="manage_subscription">"Google Play aboneliğini yönet"</string>
+    <string name="restore_purchases">"Satın alımları geri yükle"</string>
+    <string name="purchases_unavailable">"Satın alma şu anda kullanılamıyor"</string>
+    <string name="monthly_subscription">"Aylık abonelik"</string>
+    <string name="one_time_purchase">"Tek seferlik satın alma"</string>
+    <string name="monthly_terms">"Ayda %1$s, otomatik yenilenir."</string>
+    <string name="one_time_terms">"Tek ödemede %1$s."</string>
+    <string name="verify_payment">"Ödemeyi incelemek ve onaylamak için Google Play’i aç."</string>
+    <string name="close">"Kapat"</string>
+    <string name="continue_play">"Google Play’de devam et"</string>
+    <string name="open_play_manage">"Aboneliği yönetmek için Google Play’i aç."</string>
+    <string name="purchase_restored">"Satın alma geri yüklendi. Reklamlar kaldırıldı."</string>
+    <string name="payment_pending">"Google Play ödeme onayını bekliyor."</string>
+    <string name="no_purchases">"Bu Google Play hesabında etkin satın alma yok."</string>
+    <string name="billing_unavailable">"Google Play satın alımları kullanılamıyor. Daha sonra tekrar dene."</string>
+    <string name="random_fart">"Rastgele osuruk"</string>
+    <string name="stop_farting">"Osurmayı durdur"</string>
+    <string name="stop_reply">"Hehe, çok beklersin…"</string>
+    <string name="exit">"Çıkış"</string>
+    <string name="exit_question">"Osuruk bitti mi?"</string>
+    <string name="tap_hint">"Bir isme dokun ve osuruğu dinle"</string>
+    <string name="privacy_policy">"Gizlilik politikası"</string>
+</resources>

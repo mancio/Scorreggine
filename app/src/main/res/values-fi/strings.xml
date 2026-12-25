@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Kieli"</string>
+    <string name="system_language">"Järjestelmän kieli"</string>
+    <string name="cancel">"Peruuta"</string>
+    <string name="remove_ads">"Poista mainokset"</string>
+    <string name="ad_privacy">"Mainosten tietosuoja"</string>
+    <string name="ads_removed">"Mainokset poistettu"</string>
+    <string name="privacy_error">"Tietosuoja-asetuksia ei voitu avata. Yritä uudelleen."</string>
+    <string name="monthly_offer">"Kuukausitilaus · %1$s/kk (automaattinen uusinta)"</string>
+    <string name="one_time_offer">"Kertaostos · %1$s"</string>
+    <string name="manage_subscription">"Hallitse tilausta Google Playssa"</string>
+    <string name="restore_purchases">"Palauta ostokset"</string>
+    <string name="purchases_unavailable">"Ostokset eivät ole nyt saatavilla"</string>
+    <string name="monthly_subscription">"Kuukausitilaus"</string>
+    <string name="one_time_purchase">"Kertaostos"</string>
+    <string name="monthly_terms">"%1$s kuukaudessa, uusiutuu automaattisesti."</string>
+    <string name="one_time_terms">"%1$s yhdellä maksulla."</string>
+    <string name="verify_payment">"Avaa Google Play tarkistaaksesi ja vahvistaaksesi maksun."</string>
+    <string name="close">"Sulje"</string>
+    <string name="continue_play">"Jatka Google Playssa"</string>
+    <string name="open_play_manage">"Hallitse tilausta Google Playssa."</string>
+    <string name="purchase_restored">"Ostos palautettu. Mainokset poistettu."</string>
+    <string name="payment_pending">"Google Play odottaa maksun vahvistusta."</string>
+    <string name="no_purchases">"Tällä Google Play -tilillä ei ole aktiivisia ostoksia."</string>
+    <string name="billing_unavailable">"Google Play -ostokset eivät ole saatavilla. Yritä myöhemmin."</string>
+    <string name="random_fart">"Satunnainen pieru"</string>
+    <string name="stop_farting">"Lopeta piereskely"</string>
+    <string name="stop_reply">"Hehe, niinhän sinä luulet…"</string>
+    <string name="exit">"Poistu"</string>
+    <string name="exit_question">"Eikö enää pieruja?"</string>
+    <string name="tap_hint">"Napauta nimeä ja kuuntele pieru"</string>
+    <string name="privacy_policy">"Tietosuojakäytäntö"</string>
+</resources>

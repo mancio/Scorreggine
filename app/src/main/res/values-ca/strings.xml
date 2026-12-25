@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Idioma"</string>
+    <string name="system_language">"Idioma del sistema"</string>
+    <string name="cancel">"Cancel·la"</string>
+    <string name="remove_ads">"Treu els anuncis"</string>
+    <string name="ad_privacy">"Privadesa dels anuncis"</string>
+    <string name="ads_removed">"Anuncis eliminats"</string>
+    <string name="privacy_error">"No s’han pogut obrir les opcions de privadesa. Torna-ho a provar."</string>
+    <string name="monthly_offer">"Subscripció mensual · %1$s/mes (renovació automàtica)"</string>
+    <string name="one_time_offer">"Compra única · %1$s"</string>
+    <string name="manage_subscription">"Gestiona la subscripció a Google Play"</string>
+    <string name="restore_purchases">"Restaura les compres"</string>
+    <string name="purchases_unavailable">"Compres no disponibles ara"</string>
+    <string name="monthly_subscription">"Subscripció mensual"</string>
+    <string name="one_time_purchase">"Compra única"</string>
+    <string name="monthly_terms">"%1$s al mes, amb renovació automàtica."</string>
+    <string name="one_time_terms">"%1$s en un únic pagament."</string>
+    <string name="verify_payment">"Obre Google Play per revisar i confirmar el pagament."</string>
+    <string name="close">"Tanca"</string>
+    <string name="continue_play">"Continua a Google Play"</string>
+    <string name="open_play_manage">"Obre Google Play per gestionar la subscripció."</string>
+    <string name="purchase_restored">"Compra restaurada. Anuncis eliminats."</string>
+    <string name="payment_pending">"Google Play espera la confirmació del pagament."</string>
+    <string name="no_purchases">"No hi ha compres actives per a aquest compte de Google Play."</string>
+    <string name="billing_unavailable">"Compres de Google Play no disponibles. Torna-ho a provar més tard."</string>
+    <string name="random_fart">"Pet aleatori"</string>
+    <string name="stop_farting">"Prou pets"</string>
+    <string name="stop_reply">"Hehe, ja t’agradaria…"</string>
+    <string name="exit">"Surt"</string>
+    <string name="exit_question">"S’han acabat els pets?"</string>
+    <string name="tap_hint">"Toca un nom i escolta el pet"</string>
+    <string name="privacy_policy">"Política de privadesa"</string>
+</resources>

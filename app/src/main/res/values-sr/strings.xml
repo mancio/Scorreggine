@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Језик"</string>
+    <string name="system_language">"Језик система"</string>
+    <string name="cancel">"Откажи"</string>
+    <string name="remove_ads">"Уклони огласе"</string>
+    <string name="ad_privacy">"Приватност огласа"</string>
+    <string name="ads_removed">"Огласи уклоњени"</string>
+    <string name="privacy_error">"Није могуће отворити опције приватности. Покушајте поново."</string>
+    <string name="monthly_offer">"Месечна претплата · %1$s/месец (аутоматска обнова)"</string>
+    <string name="one_time_offer">"Једнократна куповина · %1$s"</string>
+    <string name="manage_subscription">"Управљај претплатом на Google Play-у"</string>
+    <string name="restore_purchases">"Врати куповине"</string>
+    <string name="purchases_unavailable">"Куповине тренутно нису доступне"</string>
+    <string name="monthly_subscription">"Месечна претплата"</string>
+    <string name="one_time_purchase">"Једнократна куповина"</string>
+    <string name="monthly_terms">"%1$s месечно, аутоматска обнова."</string>
+    <string name="one_time_terms">"%1$s једним плаћањем."</string>
+    <string name="verify_payment">"Отворите Google Play за преглед и потврду плаћања."</string>
+    <string name="close">"Затвори"</string>
+    <string name="continue_play">"Настави на Google Play-у"</string>
+    <string name="open_play_manage">"Отворите Google Play за управљање претплатом."</string>
+    <string name="purchase_restored">"Куповина враћена. Огласи уклоњени."</string>
+    <string name="payment_pending">"Google Play чека потврду плаћања."</string>
+    <string name="no_purchases">"Нема активних куповина за овај Google Play налог."</string>
+    <string name="billing_unavailable">"Куповине на Google Play-у нису доступне. Покушајте касније."</string>
+    <string name="random_fart">"Насумични прдеж"</string>
+    <string name="stop_farting">"Престани да прдиш"</string>
+    <string name="stop_reply">"Хехе, сањај…"</string>
+    <string name="exit">"Изађи"</string>
+    <string name="exit_question">"Нема више прдежа?"</string>
+    <string name="tap_hint">"Додирните име и чујте прдеж"</string>
+    <string name="privacy_policy">"Политика приватности"</string>
+</resources>
