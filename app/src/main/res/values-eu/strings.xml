@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Hizkuntza"</string>
+    <string name="system_language">"Sistemaren hizkuntza"</string>
+    <string name="cancel">"Utzi"</string>
+    <string name="remove_ads">"Kendu iragarkiak"</string>
+    <string name="ad_privacy">"Iragarkien pribatutasuna"</string>
+    <string name="ads_removed">"Iragarkiak kenduta"</string>
+    <string name="privacy_error">"Ezin izan dira pribatutasun-aukerak ireki. Saiatu berriro."</string>
+    <string name="monthly_offer">"Hileko harpidetza · %1$s/hil (berritze automatikoa)"</string>
+    <string name="one_time_offer">"Erosketa bakarra · %1$s"</string>
+    <string name="manage_subscription">"Kudeatu harpidetza Google Play-n"</string>
+    <string name="restore_purchases">"Berrezarri erosketak"</string>
+    <string name="purchases_unavailable">"Erosketak ez daude erabilgarri une honetan"</string>
+    <string name="monthly_subscription">"Hileko harpidetza"</string>
+    <string name="one_time_purchase">"Erosketa bakarra"</string>
+    <string name="monthly_terms">"%1$s hilean, automatikoki berritua."</string>
+    <string name="one_time_terms">"%1$s ordainketa bakarrean."</string>
+    <string name="verify_payment">"Ireki Google Play ordainketa berrikusi eta berresteko."</string>
+    <string name="close">"Itxi"</string>
+    <string name="continue_play">"Jarraitu Google Play-n"</string>
+    <string name="open_play_manage">"Ireki Google Play harpidetza kudeatzeko."</string>
+    <string name="purchase_restored">"Erosketa berrezarri da. Iragarkiak kendu dira."</string>
+    <string name="payment_pending">"Google Play ordainketaren berrespenaren zain dago."</string>
+    <string name="no_purchases">"Ez dago erosketa aktiborik Google Play kontu honetan."</string>
+    <string name="billing_unavailable">"Google Play-ko erosketak ez daude erabilgarri. Saiatu geroago."</string>
+    <string name="random_fart">"Ausazko puzkerra"</string>
+    <string name="stop_farting">"Utzi puzkerrak botatzeari"</string>
+    <string name="stop_reply">"Hehe, bai zera…"</string>
+    <string name="exit">"Irten"</string>
+    <string name="exit_question">"Puzker gehiagorik ez?"</string>
+    <string name="tap_hint">"Sakatu izen bat eta entzun puzkerra"</string>
+    <string name="privacy_policy">"Pribatutasun-politika"</string>
+</resources>

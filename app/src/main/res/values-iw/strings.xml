@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"שפה"</string>
+    <string name="system_language">"שפת המערכת"</string>
+    <string name="cancel">"ביטול"</string>
+    <string name="remove_ads">"הסרת פרסומות"</string>
+    <string name="ad_privacy">"פרטיות פרסומות"</string>
+    <string name="ads_removed">"הפרסומות הוסרו"</string>
+    <string name="privacy_error">"לא ניתן לפתוח אפשרויות פרטיות. נסו שוב."</string>
+    <string name="monthly_offer">"מינוי חודשי · %1$s לחודש (חידוש אוטומטי)"</string>
+    <string name="one_time_offer">"רכישה חד-פעמית · %1$s"</string>
+    <string name="manage_subscription">"ניהול מינוי ב-Google Play"</string>
+    <string name="restore_purchases">"שחזור רכישות"</string>
+    <string name="purchases_unavailable">"רכישות אינן זמינות כרגע"</string>
+    <string name="monthly_subscription">"מינוי חודשי"</string>
+    <string name="one_time_purchase">"רכישה חד-פעמית"</string>
+    <string name="monthly_terms">"%1$s לחודש, בחידוש אוטומטי."</string>
+    <string name="one_time_terms">"%1$s בתשלום יחיד."</string>
+    <string name="verify_payment">"פתחו את Google Play לבדיקה ואישור התשלום."</string>
+    <string name="close">"סגירה"</string>
+    <string name="continue_play">"המשך ב-Google Play"</string>
+    <string name="open_play_manage">"פתחו את Google Play לניהול המינוי."</string>
+    <string name="purchase_restored">"הרכישה שוחזרה. הפרסומות הוסרו."</string>
+    <string name="payment_pending">"Google Play ממתין לאישור התשלום."</string>
+    <string name="no_purchases">"אין רכישות פעילות בחשבון Google Play זה."</string>
+    <string name="billing_unavailable">"רכישות Google Play אינן זמינות. נסו מאוחר יותר."</string>
+    <string name="random_fart">"פלוץ אקראי"</string>
+    <string name="stop_farting">"להפסיק להפליץ"</string>
+    <string name="stop_reply">"חחח, בחלומות שלך…"</string>
+    <string name="exit">"יציאה"</string>
+    <string name="exit_question">"אין יותר פלוצים?"</string>
+    <string name="tap_hint">"הקישו על שם והקשיבו לפלוץ"</string>
+    <string name="privacy_policy">"מדיניות הפרטיות"</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ენა"</string>
+    <string name="system_language">"სისტემის ენა"</string>
+    <string name="cancel">"გაუქმება"</string>
+    <string name="remove_ads">"რეკლამების წაშლა"</string>
+    <string name="ad_privacy">"რეკლამის კონფიდენციალურობა"</string>
+    <string name="ads_removed">"რეკლამები წაიშალა"</string>
+    <string name="privacy_error">"კონფიდენციალურობის პარამეტრები ვერ გაიხსნა. სცადეთ ხელახლა."</string>
+    <string name="monthly_offer">"თვიური გამოწერა · %1$s/თვე (ავტომატური განახლება)"</string>
+    <string name="one_time_offer">"ერთჯერადი შეძენა · %1$s"</string>
+    <string name="manage_subscription">"გამოწერის მართვა Google Play-ში"</string>
+    <string name="restore_purchases">"შესყიდვების აღდგენა"</string>
+    <string name="purchases_unavailable">"შესყიდვები ამჟამად მიუწვდომელია"</string>
+    <string name="monthly_subscription">"თვიური გამოწერა"</string>
+    <string name="one_time_purchase">"ერთჯერადი შეძენა"</string>
+    <string name="monthly_terms">"%1$s თვეში, ავტომატური განახლებით."</string>
+    <string name="one_time_terms">"%1$s ერთჯერადი გადახდით."</string>
+    <string name="verify_payment">"გახსენით Google Play გადახდის შესამოწმებლად და დასადასტურებლად."</string>
+    <string name="close">"დახურვა"</string>
+    <string name="continue_play">"გაგრძელება Google Play-ში"</string>
+    <string name="open_play_manage">"გახსენით Google Play გამოწერის სამართავად."</string>
+    <string name="purchase_restored">"შესყიდვა აღდგა. რეკლამები წაიშალა."</string>
+    <string name="payment_pending">"Google Play ელოდება გადახდის დადასტურებას."</string>
+    <string name="no_purchases">"ამ Google Play ანგარიშზე აქტიური შესყიდვა არ არის."</string>
+    <string name="billing_unavailable">"Google Play შესყიდვები მიუწვდომელია. სცადეთ მოგვიანებით."</string>
+    <string name="random_fart">"შემთხვევითი კუილი"</string>
+    <string name="stop_farting">"კუილის შეწყვეტა"</string>
+    <string name="stop_reply">"ჰეჰე, ინატრე…"</string>
+    <string name="exit">"გასვლა"</string>
+    <string name="exit_question">"აღარ გინდა კუილი?"</string>
+    <string name="tap_hint">"შეეხე სახელს და მოუსმინე კუილს"</string>
+    <string name="privacy_policy">"კონფიდენციალურობის პოლიტიკა"</string>
+</resources>

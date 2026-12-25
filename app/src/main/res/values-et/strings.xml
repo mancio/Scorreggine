@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Keel"</string>
+    <string name="system_language">"Süsteemi keel"</string>
+    <string name="cancel">"Loobu"</string>
+    <string name="remove_ads">"Eemalda reklaamid"</string>
+    <string name="ad_privacy">"Reklaamide privaatsus"</string>
+    <string name="ads_removed">"Reklaamid eemaldatud"</string>
+    <string name="privacy_error">"Privaatsusvalikuid ei õnnestunud avada. Proovi uuesti."</string>
+    <string name="monthly_offer">"Kuutellimus · %1$s/kuu (automaatne uuendamine)"</string>
+    <string name="one_time_offer">"Ühekordne ost · %1$s"</string>
+    <string name="manage_subscription">"Halda tellimust Google Plays"</string>
+    <string name="restore_purchases">"Taasta ostud"</string>
+    <string name="purchases_unavailable">"Ostud pole praegu saadaval"</string>
+    <string name="monthly_subscription">"Kuutellimus"</string>
+    <string name="one_time_purchase">"Ühekordne ost"</string>
+    <string name="monthly_terms">"%1$s kuus, automaatne uuendamine."</string>
+    <string name="one_time_terms">"%1$s ühe maksena."</string>
+    <string name="verify_payment">"Ava Google Play makse kontrollimiseks ja kinnitamiseks."</string>
+    <string name="close">"Sulge"</string>
+    <string name="continue_play">"Jätka Google Plays"</string>
+    <string name="open_play_manage">"Ava Google Play tellimuse haldamiseks."</string>
+    <string name="purchase_restored">"Ost taastatud. Reklaamid eemaldatud."</string>
+    <string name="payment_pending">"Google Play ootab makse kinnitamist."</string>
+    <string name="no_purchases">"Sellel Google Play kontol pole aktiivseid oste."</string>
+    <string name="billing_unavailable">"Google Play ostud pole saadaval. Proovi hiljem uuesti."</string>
+    <string name="random_fart">"Juhuslik peer"</string>
+    <string name="stop_farting">"Lõpeta peeretamine"</string>
+    <string name="stop_reply">"Hehe, unista edasi…"</string>
+    <string name="exit">"Välju"</string>
+    <string name="exit_question">"Kas rohkem peere ei tule?"</string>
+    <string name="tap_hint">"Puuduta nime ja kuula peeru"</string>
+    <string name="privacy_policy">"Privaatsuspoliitika"</string>
+</resources>

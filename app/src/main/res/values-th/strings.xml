@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ภาษา"</string>
+    <string name="system_language">"ภาษาของระบบ"</string>
+    <string name="cancel">"ยกเลิก"</string>
+    <string name="remove_ads">"ลบโฆษณา"</string>
+    <string name="ad_privacy">"ความเป็นส่วนตัวของโฆษณา"</string>
+    <string name="ads_removed">"ลบโฆษณาแล้ว"</string>
+    <string name="privacy_error">"เปิดตัวเลือกความเป็นส่วนตัวไม่ได้ โปรดลองใหม่"</string>
+    <string name="monthly_offer">"สมัครสมาชิกรายเดือน · %1$s/เดือน (ต่ออายุอัตโนมัติ)"</string>
+    <string name="one_time_offer">"ซื้อครั้งเดียว · %1$s"</string>
+    <string name="manage_subscription">"จัดการการสมัครสมาชิกใน Google Play"</string>
+    <string name="restore_purchases">"คืนค่าการซื้อ"</string>
+    <string name="purchases_unavailable">"ไม่สามารถซื้อได้ในขณะนี้"</string>
+    <string name="monthly_subscription">"สมัครสมาชิกรายเดือน"</string>
+    <string name="one_time_purchase">"ซื้อครั้งเดียว"</string>
+    <string name="monthly_terms">"%1$s ต่อเดือน ต่ออายุอัตโนมัติ"</string>
+    <string name="one_time_terms">"ชำระครั้งเดียว %1$s"</string>
+    <string name="verify_payment">"เปิด Google Play เพื่อตรวจสอบและยืนยันการชำระเงิน"</string>
+    <string name="close">"ปิด"</string>
+    <string name="continue_play">"ดำเนินการต่อใน Google Play"</string>
+    <string name="open_play_manage">"เปิด Google Play เพื่อจัดการการสมัครสมาชิก"</string>
+    <string name="purchase_restored">"คืนค่าการซื้อแล้ว ลบโฆษณาแล้ว"</string>
+    <string name="payment_pending">"Google Play กำลังรอยืนยันการชำระเงิน"</string>
+    <string name="no_purchases">"ไม่มีการซื้อที่ใช้งานอยู่ในบัญชี Google Play นี้"</string>
+    <string name="billing_unavailable">"ไม่สามารถซื้อใน Google Play ได้ โปรดลองภายหลัง"</string>
+    <string name="random_fart">"ตดแบบสุ่ม"</string>
+    <string name="stop_farting">"หยุดตด"</string>
+    <string name="stop_reply">"เหอะๆ ฝันไปเถอะ…"</string>
+    <string name="exit">"ออก"</string>
+    <string name="exit_question">"ไม่ตดแล้วเหรอ?"</string>
+    <string name="tap_hint">"แตะชื่อแล้วฟังเสียงตด"</string>
+    <string name="privacy_policy">"นโยบายความเป็นส่วนตัว"</string>
+</resources>

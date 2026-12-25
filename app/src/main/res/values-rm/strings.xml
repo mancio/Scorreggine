@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Lingua"</string>
+    <string name="system_language">"Lingua dal sistem"</string>
+    <string name="cancel">"Interrumper"</string>
+    <string name="remove_ads">"Allontanar reclamas"</string>
+    <string name="ad_privacy">"Sfera privata da reclamas"</string>
+    <string name="ads_removed">"Reclamas allontanadas"</string>
+    <string name="privacy_error">"Impossibel d’avrir las opziuns da la sfera privata. Emprova anc ina giada."</string>
+    <string name="monthly_offer">"Abunament mensil · %1$s/mais (renovaziun automatica)"</string>
+    <string name="one_time_offer">"Cumpra unica · %1$s"</string>
+    <string name="manage_subscription">"Administrar l’abunament en Google Play"</string>
+    <string name="restore_purchases">"Restabilir cumpras"</string>
+    <string name="purchases_unavailable">"Cumpras actualmain betg disponiblas"</string>
+    <string name="monthly_subscription">"Abunament mensil"</string>
+    <string name="one_time_purchase">"Cumpra unica"</string>
+    <string name="monthly_terms">"%1$s per mais, renovà automaticamain."</string>
+    <string name="one_time_terms">"%1$s cun in singul pajament."</string>
+    <string name="verify_payment">"Avra Google Play per controllar e confermar il pajament."</string>
+    <string name="close">"Serrar"</string>
+    <string name="continue_play">"Cuntinuar en Google Play"</string>
+    <string name="open_play_manage">"Avra Google Play per administrar l’abunament."</string>
+    <string name="purchase_restored">"Cumpra restabilida. Reclamas allontanadas."</string>
+    <string name="payment_pending">"Google Play spetga la conferma dal pajament."</string>
+    <string name="no_purchases">"Naginas cumpras activas per quest conto Google Play."</string>
+    <string name="billing_unavailable">"Cumpras Google Play betg disponiblas. Emprova pli tard."</string>
+    <string name="random_fart">"Tof casual"</string>
+    <string name="stop_farting">"Chala da tofar"</string>
+    <string name="stop_reply">"Hehe, quai avessas gugent…"</string>
+    <string name="exit">"Sortir"</string>
+    <string name="exit_question">"Nagins tofs pli?"</string>
+    <string name="tap_hint">"Tutga in num e taidla il tof"</string>
+    <string name="privacy_policy">"Directivas da protecziun da datas"</string>
+</resources>

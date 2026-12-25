@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Språk"</string>
+    <string name="system_language">"Systemspråk"</string>
+    <string name="cancel">"Avbryt"</string>
+    <string name="remove_ads">"Ta bort annonser"</string>
+    <string name="ad_privacy">"Annonsintegritet"</string>
+    <string name="ads_removed">"Annonser borttagna"</string>
+    <string name="privacy_error">"Kunde inte öppna integritetsalternativ. Försök igen."</string>
+    <string name="monthly_offer">"Månadsabonnemang · %1$s/mån (automatisk förnyelse)"</string>
+    <string name="one_time_offer">"Engångsköp · %1$s"</string>
+    <string name="manage_subscription">"Hantera abonnemang i Google Play"</string>
+    <string name="restore_purchases">"Återställ köp"</string>
+    <string name="purchases_unavailable">"Köp ej tillgängliga just nu"</string>
+    <string name="monthly_subscription">"Månadsabonnemang"</string>
+    <string name="one_time_purchase">"Engångsköp"</string>
+    <string name="monthly_terms">"%1$s per månad, förnyas automatiskt."</string>
+    <string name="one_time_terms">"%1$s som engångsbetalning."</string>
+    <string name="verify_payment">"Öppna Google Play för att granska och bekräfta betalningen."</string>
+    <string name="close">"Stäng"</string>
+    <string name="continue_play">"Fortsätt i Google Play"</string>
+    <string name="open_play_manage">"Öppna Google Play för att hantera abonnemanget."</string>
+    <string name="purchase_restored">"Köp återställt. Annonser borttagna."</string>
+    <string name="payment_pending">"Google Play väntar på betalningsbekräftelse."</string>
+    <string name="no_purchases">"Inga aktiva köp för detta Google Play-konto."</string>
+    <string name="billing_unavailable">"Google Play-köp är inte tillgängliga. Försök senare."</string>
+    <string name="random_fart">"Slumpmässig fis"</string>
+    <string name="stop_farting">"Sluta fisa"</string>
+    <string name="stop_reply">"Hehe, det skulle du allt vilja…"</string>
+    <string name="exit">"Avsluta"</string>
+    <string name="exit_question">"Inga fler fisar?"</string>
+    <string name="tap_hint">"Tryck på ett namn och lyssna på fisen"</string>
+    <string name="privacy_policy">"Integritetspolicy"</string>
+</resources>

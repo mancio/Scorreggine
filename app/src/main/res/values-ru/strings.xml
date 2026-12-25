@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Язык"</string>
+    <string name="system_language">"Язык системы"</string>
+    <string name="cancel">"Отмена"</string>
+    <string name="remove_ads">"Убрать рекламу"</string>
+    <string name="ad_privacy">"Конфиденциальность рекламы"</string>
+    <string name="ads_removed">"Реклама удалена"</string>
+    <string name="privacy_error">"Не удалось открыть настройки конфиденциальности. Повторите попытку."</string>
+    <string name="monthly_offer">"Месячная подписка · %1$s/мес. (автопродление)"</string>
+    <string name="one_time_offer">"Разовая покупка · %1$s"</string>
+    <string name="manage_subscription">"Управлять подпиской в Google Play"</string>
+    <string name="restore_purchases">"Восстановить покупки"</string>
+    <string name="purchases_unavailable">"Покупки пока недоступны"</string>
+    <string name="monthly_subscription">"Месячная подписка"</string>
+    <string name="one_time_purchase">"Разовая покупка"</string>
+    <string name="monthly_terms">"%1$s в месяц с автопродлением."</string>
+    <string name="one_time_terms">"%1$s одним платежом."</string>
+    <string name="verify_payment">"Откройте Google Play, чтобы проверить и подтвердить оплату."</string>
+    <string name="close">"Закрыть"</string>
+    <string name="continue_play">"Продолжить в Google Play"</string>
+    <string name="open_play_manage">"Откройте Google Play для управления подпиской."</string>
+    <string name="purchase_restored">"Покупка восстановлена. Реклама удалена."</string>
+    <string name="payment_pending">"Google Play ожидает подтверждения оплаты."</string>
+    <string name="no_purchases">"Нет активных покупок для этого аккаунта Google Play."</string>
+    <string name="billing_unavailable">"Покупки Google Play недоступны. Повторите позже."</string>
+    <string name="random_fart">"Случайный пук"</string>
+    <string name="stop_farting">"Хватит пукать"</string>
+    <string name="stop_reply">"Хе-хе, размечтались…"</string>
+    <string name="exit">"Выйти"</string>
+    <string name="exit_question">"Больше никаких пуков?"</string>
+    <string name="tap_hint">"Нажмите на имя и послушайте пук"</string>
+    <string name="privacy_policy">"Политика конфиденциальности"</string>
+</resources>

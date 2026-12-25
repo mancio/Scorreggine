@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"భాష"</string>
+    <string name="system_language">"సిస్టమ్ భాష"</string>
+    <string name="cancel">"రద్దు"</string>
+    <string name="remove_ads">"ప్రకటనలు తొలగించండి"</string>
+    <string name="ad_privacy">"ప్రకటనల గోప్యత"</string>
+    <string name="ads_removed">"ప్రకటనలు తొలగించబడ్డాయి"</string>
+    <string name="privacy_error">"గోప్యత ఎంపికలు తెరవలేకపోయాం. మళ్లీ ప్రయత్నించండి."</string>
+    <string name="monthly_offer">"నెలవారీ సభ్యత్వం · %1$s/నెల (స్వయంచాలక పునరుద్ధరణ)"</string>
+    <string name="one_time_offer">"ఒకసారి కొనుగోలు · %1$s"</string>
+    <string name="manage_subscription">"Google Play లో సభ్యత్వం నిర్వహించండి"</string>
+    <string name="restore_purchases">"కొనుగోళ్లను పునరుద్ధరించండి"</string>
+    <string name="purchases_unavailable">"ప్రస్తుతం కొనుగోళ్లు అందుబాటులో లేవు"</string>
+    <string name="monthly_subscription">"నెలవారీ సభ్యత్వం"</string>
+    <string name="one_time_purchase">"ఒకసారి కొనుగోలు"</string>
+    <string name="monthly_terms">"నెలకు %1$s, స్వయంచాలక పునరుద్ధరణ."</string>
+    <string name="one_time_terms">"ఒకే చెల్లింపులో %1$s."</string>
+    <string name="verify_payment">"చెల్లింపును పరిశీలించి నిర్ధారించడానికి Google Play తెరవండి."</string>
+    <string name="close">"మూసివేయండి"</string>
+    <string name="continue_play">"Google Play లో కొనసాగించండి"</string>
+    <string name="open_play_manage">"సభ్యత్వం నిర్వహించడానికి Google Play తెరవండి."</string>
+    <string name="purchase_restored">"కొనుగోలు పునరుద్ధరించబడింది. ప్రకటనలు తొలగించబడ్డాయి."</string>
+    <string name="payment_pending">"Google Play చెల్లింపు నిర్ధారణ కోసం వేచి ఉంది."</string>
+    <string name="no_purchases">"ఈ Google Play ఖాతాలో క్రియాశీల కొనుగోళ్లు లేవు."</string>
+    <string name="billing_unavailable">"Google Play కొనుగోళ్లు అందుబాటులో లేవు. తర్వాత ప్రయత్నించండి."</string>
+    <string name="random_fart">"ఏదో ఒక పిత్తు"</string>
+    <string name="stop_farting">"పిత్తడం ఆపండి"</string>
+    <string name="stop_reply">"హెహె, కలలు కనండి…"</string>
+    <string name="exit">"నిష్క్రమించు"</string>
+    <string name="exit_question">"ఇక పిత్తులు వద్దా?"</string>
+    <string name="tap_hint">"పేరును నొక్కి పిత్తు వినండి"</string>
+    <string name="privacy_policy">"గోప్యతా విధానం"</string>
+</resources>

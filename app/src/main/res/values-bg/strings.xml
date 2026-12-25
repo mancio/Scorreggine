@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Език"</string>
+    <string name="system_language">"Език на системата"</string>
+    <string name="cancel">"Отказ"</string>
+    <string name="remove_ads">"Премахни рекламите"</string>
+    <string name="ad_privacy">"Поверителност на рекламите"</string>
+    <string name="ads_removed">"Рекламите са премахнати"</string>
+    <string name="privacy_error">"Опциите за поверителност не се отвориха. Опитайте пак."</string>
+    <string name="monthly_offer">"Месечен абонамент · %1$s/месец (автоматично подновяване)"</string>
+    <string name="one_time_offer">"Еднократна покупка · %1$s"</string>
+    <string name="manage_subscription">"Управлявай абонамента в Google Play"</string>
+    <string name="restore_purchases">"Възстанови покупки"</string>
+    <string name="purchases_unavailable">"Покупките временно не са налични"</string>
+    <string name="monthly_subscription">"Месечен абонамент"</string>
+    <string name="one_time_purchase">"Еднократна покупка"</string>
+    <string name="monthly_terms">"%1$s на месец, автоматично подновяване."</string>
+    <string name="one_time_terms">"%1$s с едно плащане."</string>
+    <string name="verify_payment">"Отворете Google Play за проверка и потвърждение на плащането."</string>
+    <string name="close">"Затвори"</string>
+    <string name="continue_play">"Продължи в Google Play"</string>
+    <string name="open_play_manage">"Отворете Google Play за управление на абонамента."</string>
+    <string name="purchase_restored">"Покупката е възстановена. Рекламите са премахнати."</string>
+    <string name="payment_pending">"Google Play очаква потвърждение на плащането."</string>
+    <string name="no_purchases">"Няма активни покупки за този профил в Google Play."</string>
+    <string name="billing_unavailable">"Покупките от Google Play не са налични. Опитайте по-късно."</string>
+    <string name="random_fart">"Случайна пръдня"</string>
+    <string name="stop_farting">"Спри да пърдиш"</string>
+    <string name="stop_reply">"Хехе, ще ти се…"</string>
+    <string name="exit">"Изход"</string>
+    <string name="exit_question">"Край на пръдните?"</string>
+    <string name="tap_hint">"Докоснете име и чуйте пръднята"</string>
+    <string name="privacy_policy">"Политика за поверителност"</string>
+</resources>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ਭਾਸ਼ਾ"</string>
+    <string name="system_language">"ਸਿਸਟਮ ਦੀ ਭਾਸ਼ਾ"</string>
+    <string name="cancel">"ਰੱਦ ਕਰੋ"</string>
+    <string name="remove_ads">"ਇਸ਼ਤਿਹਾਰ ਹਟਾਓ"</string>
+    <string name="ad_privacy">"ਇਸ਼ਤਿਹਾਰ ਪਰਦੇਦਾਰੀ"</string>
+    <string name="ads_removed">"ਇਸ਼ਤਿਹਾਰ ਹਟ ਗਏ"</string>
+    <string name="privacy_error">"ਪਰਦੇਦਾਰੀ ਚੋਣਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹੀਆਂ। ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
+    <string name="monthly_offer">"ਮਹੀਨਾਵਾਰ ਗਾਹਕੀ · %1$s/ਮਹੀਨਾ (ਆਟੋਮੈਟਿਕ ਨਵੀਨੀਕਰਨ)"</string>
+    <string name="one_time_offer">"ਇੱਕ ਵਾਰ ਦੀ ਖਰੀਦ · %1$s"</string>
+    <string name="manage_subscription">"Google Play ਵਿੱਚ ਗਾਹਕੀ ਸੰਭਾਲੋ"</string>
+    <string name="restore_purchases">"ਖਰੀਦਾਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ"</string>
+    <string name="purchases_unavailable">"ਹੁਣ ਖਰੀਦ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"</string>
+    <string name="monthly_subscription">"ਮਹੀਨਾਵਾਰ ਗਾਹਕੀ"</string>
+    <string name="one_time_purchase">"ਇੱਕ ਵਾਰ ਦੀ ਖਰੀਦ"</string>
+    <string name="monthly_terms">"ਹਰ ਮਹੀਨੇ %1$s, ਆਟੋਮੈਟਿਕ ਨਵੀਨੀਕਰਨ।"</string>
+    <string name="one_time_terms">"ਇੱਕ ਭੁਗਤਾਨ ਵਿੱਚ %1$s।"</string>
+    <string name="verify_payment">"ਭੁਗਤਾਨ ਜਾਂਚਣ ਅਤੇ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ Google Play ਖੋਲ੍ਹੋ।"</string>
+    <string name="close">"ਬੰਦ ਕਰੋ"</string>
+    <string name="continue_play">"Google Play ਉੱਤੇ ਜਾਰੀ ਰੱਖੋ"</string>
+    <string name="open_play_manage">"ਗਾਹਕੀ ਸੰਭਾਲਣ ਲਈ Google Play ਖੋਲ੍ਹੋ।"</string>
+    <string name="purchase_restored">"ਖਰੀਦ ਮੁੜ ਮਿਲੀ। ਇਸ਼ਤਿਹਾਰ ਹਟ ਗਏ।"</string>
+    <string name="payment_pending">"Google Play ਭੁਗਤਾਨ ਪੁਸ਼ਟੀ ਦੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੈ।"</string>
+    <string name="no_purchases">"ਇਸ Google Play ਖਾਤੇ ਵਿੱਚ ਕੋਈ ਸਰਗਰਮ ਖਰੀਦ ਨਹੀਂ।"</string>
+    <string name="billing_unavailable">"Google Play ਖਰੀਦ ਉਪਲਬਧ ਨਹੀਂ। ਬਾਅਦ ਵਿੱਚ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"</string>
+    <string name="random_fart">"ਕੋਈ ਵੀ ਪੱਦ"</string>
+    <string name="stop_farting">"ਪੱਦਣਾ ਬੰਦ ਕਰੋ"</string>
+    <string name="stop_reply">"ਹੇਹੇ, ਸੁਪਨੇ ਦੇਖੋ…"</string>
+    <string name="exit">"ਬਾਹਰ ਜਾਓ"</string>
+    <string name="exit_question">"ਹੁਣ ਹੋਰ ਪੱਦ ਨਹੀਂ?"</string>
+    <string name="tap_hint">"ਕਿਸੇ ਨਾਮ ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਪੱਦ ਸੁਣੋ"</string>
+    <string name="privacy_policy">"ਪਰਦੇਦਾਰੀ ਨੀਤੀ"</string>
+</resources>

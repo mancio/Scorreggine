@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Ngôn ngữ"</string>
+    <string name="system_language">"Ngôn ngữ hệ thống"</string>
+    <string name="cancel">"Hủy"</string>
+    <string name="remove_ads">"Xóa quảng cáo"</string>
+    <string name="ad_privacy">"Quyền riêng tư quảng cáo"</string>
+    <string name="ads_removed">"Đã xóa quảng cáo"</string>
+    <string name="privacy_error">"Không thể mở tùy chọn riêng tư. Hãy thử lại."</string>
+    <string name="monthly_offer">"Gói tháng · %1$s/tháng (tự động gia hạn)"</string>
+    <string name="one_time_offer">"Mua một lần · %1$s"</string>
+    <string name="manage_subscription">"Quản lý gói đăng ký trên Google Play"</string>
+    <string name="restore_purchases">"Khôi phục giao dịch"</string>
+    <string name="purchases_unavailable">"Hiện không thể mua hàng"</string>
+    <string name="monthly_subscription">"Gói tháng"</string>
+    <string name="one_time_purchase">"Mua một lần"</string>
+    <string name="monthly_terms">"%1$s mỗi tháng, tự động gia hạn."</string>
+    <string name="one_time_terms">"Thanh toán một lần %1$s."</string>
+    <string name="verify_payment">"Mở Google Play để xem và xác nhận thanh toán."</string>
+    <string name="close">"Đóng"</string>
+    <string name="continue_play">"Tiếp tục trên Google Play"</string>
+    <string name="open_play_manage">"Mở Google Play để quản lý gói đăng ký."</string>
+    <string name="purchase_restored">"Đã khôi phục giao dịch và xóa quảng cáo."</string>
+    <string name="payment_pending">"Google Play đang chờ xác nhận thanh toán."</string>
+    <string name="no_purchases">"Tài khoản Google Play này không có giao dịch đang hoạt động."</string>
+    <string name="billing_unavailable">"Không thể mua trên Google Play. Thử lại sau."</string>
+    <string name="random_fart">"Đánh rắm ngẫu nhiên"</string>
+    <string name="stop_farting">"Ngừng đánh rắm"</string>
+    <string name="stop_reply">"Hehe, mơ đi nhé…"</string>
+    <string name="exit">"Thoát"</string>
+    <string name="exit_question">"Không đánh rắm nữa à?"</string>
+    <string name="tap_hint">"Chạm vào một cái tên và nghe tiếng rắm"</string>
+    <string name="privacy_policy">"Chính sách quyền riêng tư"</string>
+</resources>

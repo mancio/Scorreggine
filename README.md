@@ -1,41 +1,22 @@
 # Scorreggine
 
-An Android port of the "Fart for fun" page from [mancioweb2](https://github.com/mancio/mancioweb2),
-built with Kotlin and Jetpack Compose.
+App Android con 14 scorregge che portano nomi di persona, una a caso e **Il nonno**: 50 scorregge di fila. **Esci** le zittisce tutte all'istante e chiude l'app. **Smetti di scorreggiare**, invece, non smette.
 
-## Download
+- 86 opzioni linguistiche. I nomi delle scorregge non si traducono.
+- Suoni originali, generati da [scripts/make_sounds.py](scripts/make_sounds.py) senza registrazioni di terzi. Funzionano offline.
+- Banner AdMob con consenso, rimovibile con acquisto permanente o abbonamento mensile.
+- [Informativa sulla privacy](https://manciotech.net/apps/scorreggine/privacy)
 
-**[Download the latest APK](https://github.com/mancio/Scorreggine/releases/latest/download/Scorreggine.apk)**
+## Sviluppo
 
-All releases are on the [releases page](https://github.com/mancio/Scorreggine/releases).
-
-### Install on your phone
-
-1. Download `Scorreggine.apk` on the device.
-2. Open it and allow installation from unknown sources when prompted.
-
-Note: the APK is signed with a debug key, so Play Protect may show a warning.
-
-## Features
-
-- 14 named farts, each on its own button
-- Random Fart
-- Armageddon: 50 random farts, half a second apart
-- Stop farting (spoiler: it does not stop anything)
-- Every button has its own colour and picks a new one each time you press it
-- EXIT button with a confirmation dialog
-
-## Build from source
-
-Requirements: JDK 17 and the Android SDK (platform 34, build-tools 34.0.0).
+Servono JDK 17, Android SDK 36 e Build Tools 35.0.0.
 
 ```bash
-./gradlew assembleDebug      # debug APK
-./gradlew assembleRelease    # release APK -> app/build/outputs/apk/release/
-./gradlew installDebug       # install on a connected device or emulator
+./gradlew assembleDebug             # APK con annunci di prova
+./gradlew connectedDebugAndroidTest # prova su emulatore
+python3 scripts/make_sounds.py      # rigenera i suoni (numpy, scipy, ffmpeg)
 ```
 
-## Credits
+Per compilare una release in locale aggiungi a `~/.gradle/gradle.properties`: `scorreggineAdmobAppId`, `scorreggineAdmobBannerId` e `scorregginePlayPublicKey`.
 
-Fart sounds and the poop artwork come from the original
-[mancioweb2](https://github.com/mancio/mancioweb2) project.
+I rilasci partono dai tag: vedi [docs/play-release.md](docs/play-release.md).

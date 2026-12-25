@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Γλώσσα"</string>
+    <string name="system_language">"Γλώσσα συστήματος"</string>
+    <string name="cancel">"Ακύρωση"</string>
+    <string name="remove_ads">"Κατάργηση διαφημίσεων"</string>
+    <string name="ad_privacy">"Απόρρητο διαφημίσεων"</string>
+    <string name="ads_removed">"Οι διαφημίσεις καταργήθηκαν"</string>
+    <string name="privacy_error">"Δεν άνοιξαν οι επιλογές απορρήτου. Δοκίμασε ξανά."</string>
+    <string name="monthly_offer">"Μηνιαία συνδρομή · %1$s/μήνα (αυτόματη ανανέωση)"</string>
+    <string name="one_time_offer">"Εφάπαξ αγορά · %1$s"</string>
+    <string name="manage_subscription">"Διαχείριση συνδρομής στο Google Play"</string>
+    <string name="restore_purchases">"Επαναφορά αγορών"</string>
+    <string name="purchases_unavailable">"Οι αγορές δεν είναι διαθέσιμες τώρα"</string>
+    <string name="monthly_subscription">"Μηνιαία συνδρομή"</string>
+    <string name="one_time_purchase">"Εφάπαξ αγορά"</string>
+    <string name="monthly_terms">"%1$s ανά μήνα, με αυτόματη ανανέωση."</string>
+    <string name="one_time_terms">"%1$s σε μία πληρωμή."</string>
+    <string name="verify_payment">"Άνοιξε το Google Play για έλεγχο και επιβεβαίωση πληρωμής."</string>
+    <string name="close">"Κλείσιμο"</string>
+    <string name="continue_play">"Συνέχεια στο Google Play"</string>
+    <string name="open_play_manage">"Άνοιξε το Google Play για διαχείριση συνδρομής."</string>
+    <string name="purchase_restored">"Η αγορά επανήλθε. Οι διαφημίσεις καταργήθηκαν."</string>
+    <string name="payment_pending">"Το Google Play περιμένει επιβεβαίωση πληρωμής."</string>
+    <string name="no_purchases">"Δεν υπάρχουν ενεργές αγορές σε αυτόν τον λογαριασμό Google Play."</string>
+    <string name="billing_unavailable">"Οι αγορές Google Play δεν είναι διαθέσιμες. Δοκίμασε αργότερα."</string>
+    <string name="random_fart">"Τυχαία πορδή"</string>
+    <string name="stop_farting">"Σταμάτα τις πορδές"</string>
+    <string name="stop_reply">"Χεχε, θα ήθελες…"</string>
+    <string name="exit">"Έξοδος"</string>
+    <string name="exit_question">"Τέλος οι πορδές;"</string>
+    <string name="tap_hint">"Πάτησε ένα όνομα και άκουσε την πορδή"</string>
+    <string name="privacy_policy">"Πολιτική απορρήτου"</string>
+</resources>

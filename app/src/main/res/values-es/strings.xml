@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Idioma"</string>
+    <string name="system_language">"Idioma del sistema"</string>
+    <string name="cancel">"Cancelar"</string>
+    <string name="remove_ads">"Quitar anuncios"</string>
+    <string name="ad_privacy">"Privacidad de anuncios"</string>
+    <string name="ads_removed">"Anuncios eliminados"</string>
+    <string name="privacy_error">"No se pudieron abrir las opciones de privacidad. Reintenta."</string>
+    <string name="monthly_offer">"Suscripción mensual · %1$s/mes (renovación automática)"</string>
+    <string name="one_time_offer">"Compra única · %1$s"</string>
+    <string name="manage_subscription">"Gestionar suscripción en Google Play"</string>
+    <string name="restore_purchases">"Restaurar compras"</string>
+    <string name="purchases_unavailable">"Compras no disponibles"</string>
+    <string name="monthly_subscription">"Suscripción mensual"</string>
+    <string name="one_time_purchase">"Compra única"</string>
+    <string name="monthly_terms">"%1$s al mes, con renovación automática."</string>
+    <string name="one_time_terms">"%1$s en un único pago."</string>
+    <string name="verify_payment">"Abre Google Play para revisar y confirmar el pago."</string>
+    <string name="close">"Cerrar"</string>
+    <string name="continue_play">"Continuar en Google Play"</string>
+    <string name="open_play_manage">"Abre Google Play para gestionar tu suscripción."</string>
+    <string name="purchase_restored">"Compra restaurada. Anuncios eliminados."</string>
+    <string name="payment_pending">"Google Play está esperando confirmar el pago."</string>
+    <string name="no_purchases">"No hay compras activas para esta cuenta de Google Play."</string>
+    <string name="billing_unavailable">"Compras de Google Play no disponibles. Reintenta más tarde."</string>
+    <string name="random_fart">"Pedo aleatorio"</string>
+    <string name="stop_farting">"Dejar de tirarse pedos"</string>
+    <string name="stop_reply">"Jeje, ya te gustaría…"</string>
+    <string name="exit">"Salir"</string>
+    <string name="exit_question">"¿No más pedos?"</string>
+    <string name="tap_hint">"Toca un nombre y escucha el pedo"</string>
+    <string name="privacy_policy">"Política de privacidad"</string>
+</resources>

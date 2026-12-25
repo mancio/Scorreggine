@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"भाषा"</string>
+    <string name="system_language">"सिस्टम की भाषा"</string>
+    <string name="cancel">"रद्द करें"</string>
+    <string name="remove_ads">"विज्ञापन हटाएँ"</string>
+    <string name="ad_privacy">"विज्ञापन गोपनीयता"</string>
+    <string name="ads_removed">"विज्ञापन हटाए गए"</string>
+    <string name="privacy_error">"गोपनीयता विकल्प नहीं खुल सके। फिर कोशिश करें।"</string>
+    <string name="monthly_offer">"मासिक सदस्यता · %1$s/माह (स्वतः नवीनीकरण)"</string>
+    <string name="one_time_offer">"एक बार की खरीद · %1$s"</string>
+    <string name="manage_subscription">"Google Play में सदस्यता प्रबंधित करें"</string>
+    <string name="restore_purchases">"खरीद पुनर्स्थापित करें"</string>
+    <string name="purchases_unavailable">"अभी खरीद उपलब्ध नहीं है"</string>
+    <string name="monthly_subscription">"मासिक सदस्यता"</string>
+    <string name="one_time_purchase">"एक बार की खरीद"</string>
+    <string name="monthly_terms">"प्रति माह %1$s, स्वतः नवीनीकरण।"</string>
+    <string name="one_time_terms">"एक भुगतान में %1$s।"</string>
+    <string name="verify_payment">"भुगतान जाँचने और पुष्ट करने के लिए Google Play खोलें।"</string>
+    <string name="close">"बंद करें"</string>
+    <string name="continue_play">"Google Play पर जारी रखें"</string>
+    <string name="open_play_manage">"सदस्यता प्रबंधित करने के लिए Google Play खोलें।"</string>
+    <string name="purchase_restored">"खरीद बहाल हुई। विज्ञापन हट गए।"</string>
+    <string name="payment_pending">"Google Play भुगतान की पुष्टि की प्रतीक्षा कर रहा है।"</string>
+    <string name="no_purchases">"इस Google Play खाते के लिए कोई सक्रिय खरीद नहीं है।"</string>
+    <string name="billing_unavailable">"Google Play खरीद उपलब्ध नहीं है। बाद में फिर प्रयास करें।"</string>
+    <string name="random_fart">"कोई भी पाद"</string>
+    <string name="stop_farting">"पादना बंद करो"</string>
+    <string name="stop_reply">"हेहे, सपने देखो…"</string>
+    <string name="exit">"बाहर निकलें"</string>
+    <string name="exit_question">"अब और पाद नहीं?"</string>
+    <string name="tap_hint">"किसी नाम पर टैप करें और पाद सुनें"</string>
+    <string name="privacy_policy">"निजता नीति"</string>
+</resources>

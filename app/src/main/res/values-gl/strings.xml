@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Idioma"</string>
+    <string name="system_language">"Idioma do sistema"</string>
+    <string name="cancel">"Cancelar"</string>
+    <string name="remove_ads">"Quitar anuncios"</string>
+    <string name="ad_privacy">"Privacidade de anuncios"</string>
+    <string name="ads_removed">"Anuncios eliminados"</string>
+    <string name="privacy_error">"Non se puideron abrir as opcións de privacidade. Tenta de novo."</string>
+    <string name="monthly_offer">"Subscrición mensual · %1$s/mes (renovación automática)"</string>
+    <string name="one_time_offer">"Compra única · %1$s"</string>
+    <string name="manage_subscription">"Xestionar a subscrición en Google Play"</string>
+    <string name="restore_purchases">"Restaurar compras"</string>
+    <string name="purchases_unavailable">"Compras non dispoñibles agora"</string>
+    <string name="monthly_subscription">"Subscrición mensual"</string>
+    <string name="one_time_purchase">"Compra única"</string>
+    <string name="monthly_terms">"%1$s ao mes, renovación automática."</string>
+    <string name="one_time_terms">"%1$s nun único pagamento."</string>
+    <string name="verify_payment">"Abre Google Play para revisar e confirmar o pagamento."</string>
+    <string name="close">"Pechar"</string>
+    <string name="continue_play">"Continuar en Google Play"</string>
+    <string name="open_play_manage">"Abre Google Play para xestionar a subscrición."</string>
+    <string name="purchase_restored">"Compra restaurada. Anuncios eliminados."</string>
+    <string name="payment_pending">"Google Play agarda pola confirmación do pagamento."</string>
+    <string name="no_purchases">"Non hai compras activas nesta conta de Google Play."</string>
+    <string name="billing_unavailable">"Compras de Google Play non dispoñibles. Tenta máis tarde."</string>
+    <string name="random_fart">"Peido ao chou"</string>
+    <string name="stop_farting">"Deixar de peidarse"</string>
+    <string name="stop_reply">"Hehe, xa che gustaría…"</string>
+    <string name="exit">"Saír"</string>
+    <string name="exit_question">"Non máis peidos?"</string>
+    <string name="tap_hint">"Toca un nome e escoita o peido"</string>
+    <string name="privacy_policy">"Política de privacidade"</string>
+</resources>

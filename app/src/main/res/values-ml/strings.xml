@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ഭാഷ"</string>
+    <string name="system_language">"സിസ്റ്റം ഭാഷ"</string>
+    <string name="cancel">"റദ്ദാക്കുക"</string>
+    <string name="remove_ads">"പരസ്യങ്ങൾ നീക്കുക"</string>
+    <string name="ad_privacy">"പരസ്യ സ്വകാര്യത"</string>
+    <string name="ads_removed">"പരസ്യങ്ങൾ നീക്കി"</string>
+    <string name="privacy_error">"സ്വകാര്യതാ ഓപ്ഷനുകൾ തുറക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക."</string>
+    <string name="monthly_offer">"മാസ സബ്സ്ക്രിപ്ഷൻ · %1$s/മാസം (സ്വയമേവ പുതുക്കൽ)"</string>
+    <string name="one_time_offer">"ഒറ്റത്തവണ വാങ്ങൽ · %1$s"</string>
+    <string name="manage_subscription">"Google Play-യിൽ സബ്സ്ക്രിപ്ഷൻ നിയന്ത്രിക്കുക"</string>
+    <string name="restore_purchases">"വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കുക"</string>
+    <string name="purchases_unavailable">"വാങ്ങലുകൾ ഇപ്പോൾ ലഭ്യമല്ല"</string>
+    <string name="monthly_subscription">"മാസ സബ്സ്ക്രിപ്ഷൻ"</string>
+    <string name="one_time_purchase">"ഒറ്റത്തവണ വാങ്ങൽ"</string>
+    <string name="monthly_terms">"മാസം %1$s, സ്വയമേവ പുതുക്കും."</string>
+    <string name="one_time_terms">"ഒറ്റ പണമടയ്ക്കലിൽ %1$s."</string>
+    <string name="verify_payment">"പണമടയ്ക്കൽ പരിശോധിച്ച് സ്ഥിരീകരിക്കാൻ Google Play തുറക്കുക."</string>
+    <string name="close">"അടയ്ക്കുക"</string>
+    <string name="continue_play">"Google Play-യിൽ തുടരുക"</string>
+    <string name="open_play_manage">"സബ്സ്ക്രിപ്ഷൻ നിയന്ത്രിക്കാൻ Google Play തുറക്കുക."</string>
+    <string name="purchase_restored">"വാങ്ങൽ പുനഃസ്ഥാപിച്ചു. പരസ്യങ്ങൾ നീക്കി."</string>
+    <string name="payment_pending">"Google Play പണമടയ്ക്കൽ സ്ഥിരീകരണത്തിനായി കാത്തിരിക്കുന്നു."</string>
+    <string name="no_purchases">"ഈ Google Play അക്കൗണ്ടിൽ സജീവ വാങ്ങൽ ഇല്ല."</string>
+    <string name="billing_unavailable">"Google Play വാങ്ങലുകൾ ലഭ്യമല്ല. പിന്നീട് ശ്രമിക്കുക."</string>
+    <string name="random_fart">"ഏതെങ്കിലും വളി"</string>
+    <string name="stop_farting">"വളിവിടൽ നിർത്തൂ"</string>
+    <string name="stop_reply">"ഹെഹെ, സ്വപ്നം കണ്ടോളൂ…"</string>
+    <string name="exit">"പുറത്തുകടക്കുക"</string>
+    <string name="exit_question">"ഇനി വളി വേണ്ടേ?"</string>
+    <string name="tap_hint">"ഒരു പേരിൽ ടാപ്പ് ചെയ്ത് വളി കേൾക്കൂ"</string>
+    <string name="privacy_policy">"സ്വകാര്യതാ നയം"</string>
+</resources>

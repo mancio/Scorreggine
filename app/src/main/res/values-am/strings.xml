@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ቋንቋ"</string>
+    <string name="system_language">"የስርዓት ቋንቋ"</string>
+    <string name="cancel">"ሰርዝ"</string>
+    <string name="remove_ads">"ማስታወቂያ አስወግድ"</string>
+    <string name="ad_privacy">"የማስታወቂያ ግላዊነት"</string>
+    <string name="ads_removed">"ማስታወቂያዎች ተወግደዋል"</string>
+    <string name="privacy_error">"የግላዊነት አማራጮች አልተከፈቱም። ደግመው ይሞክሩ።"</string>
+    <string name="monthly_offer">"ወርሃዊ ምዝገባ · %1$s/ወር (ራስ-ሰር እድሳት)"</string>
+    <string name="one_time_offer">"የአንድ ጊዜ ግዢ · %1$s"</string>
+    <string name="manage_subscription">"ምዝገባን በGoogle Play አስተዳድር"</string>
+    <string name="restore_purchases">"ግዢዎችን መልስ"</string>
+    <string name="purchases_unavailable">"ግዢዎች በአሁኑ ጊዜ አይገኙም"</string>
+    <string name="monthly_subscription">"ወርሃዊ ምዝገባ"</string>
+    <string name="one_time_purchase">"የአንድ ጊዜ ግዢ"</string>
+    <string name="monthly_terms">"%1$s በወር፣ ራስ-ሰር ይታደሳል።"</string>
+    <string name="one_time_terms">"%1$s በአንድ ክፍያ።"</string>
+    <string name="verify_payment">"ክፍያውን ለማየትና ለማረጋገጥ Google Play ይክፈቱ።"</string>
+    <string name="close">"ዝጋ"</string>
+    <string name="continue_play">"በGoogle Play ቀጥል"</string>
+    <string name="open_play_manage">"ምዝገባን ለማስተዳደር Google Play ይክፈቱ።"</string>
+    <string name="purchase_restored">"ግዢ ተመልሷል። ማስታወቂያዎች ተወግደዋል።"</string>
+    <string name="payment_pending">"Google Play የክፍያ ማረጋገጫን እየጠበቀ ነው።"</string>
+    <string name="no_purchases">"በዚህ Google Play መለያ ንቁ ግዢ የለም።"</string>
+    <string name="billing_unavailable">"የGoogle Play ግዢዎች አይገኙም። በኋላ ይሞክሩ።"</string>
+    <string name="random_fart">"የዘፈቀደ ፈስ"</string>
+    <string name="stop_farting">"መፍሳት አቁም"</string>
+    <string name="stop_reply">"ሄሄ፣ ተመኝ…"</string>
+    <string name="exit">"ውጣ"</string>
+    <string name="exit_question">"ከዚህ በኋላ ፈስ የለም?"</string>
+    <string name="tap_hint">"ስም ነክተው ፈሱን ያዳምጡ"</string>
+    <string name="privacy_policy">"የግላዊነት መመሪያ"</string>
+</resources>

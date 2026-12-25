@@ -1,0 +1,8 @@
+<resources>
+    <item name="random_fart" type="id" />
+    <item name="grandpa" type="id" />
+    <item name="stop_farting" type="id" />
+    <item name="exit" type="id" />
+    <item name="language" type="id" />
+    <item name="privacy_policy" type="id" />
+</resources>

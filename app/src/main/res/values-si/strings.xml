@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"භාෂාව"</string>
+    <string name="system_language">"පද්ධති භාෂාව"</string>
+    <string name="cancel">"අවලංගු කරන්න"</string>
+    <string name="remove_ads">"දැන්වීම් ඉවත් කරන්න"</string>
+    <string name="ad_privacy">"දැන්වීම් පෞද්ගලිකත්වය"</string>
+    <string name="ads_removed">"දැන්වීම් ඉවත් කළා"</string>
+    <string name="privacy_error">"පෞද්ගලිකත්ව විකල්ප විවෘත කළ නොහැක. නැවත උත්සාහ කරන්න."</string>
+    <string name="monthly_offer">"මාසික දායකත්වය · %1$s/මාසය (ස්වයංක්‍රීය අලුත් කිරීම)"</string>
+    <string name="one_time_offer">"එක්වර මිලදී ගැනීම · %1$s"</string>
+    <string name="manage_subscription">"Google Play හි දායකත්වය කළමනාකරණය කරන්න"</string>
+    <string name="restore_purchases">"මිලදී ගැනීම් නැවත ලබාගන්න"</string>
+    <string name="purchases_unavailable">"දැනට මිලදී ගත නොහැක"</string>
+    <string name="monthly_subscription">"මාසික දායකත්වය"</string>
+    <string name="one_time_purchase">"එක්වර මිලදී ගැනීම"</string>
+    <string name="monthly_terms">"මාසයකට %1$s, ස්වයංක්‍රීයව අලුත් වේ."</string>
+    <string name="one_time_terms">"එක් ගෙවීමකින් %1$s."</string>
+    <string name="verify_payment">"ගෙවීම පරීක්ෂා කර තහවුරු කිරීමට Google Play විවෘත කරන්න."</string>
+    <string name="close">"වසන්න"</string>
+    <string name="continue_play">"Google Play හි ඉදිරියට යන්න"</string>
+    <string name="open_play_manage">"දායකත්වය කළමනාකරණය කිරීමට Google Play විවෘත කරන්න."</string>
+    <string name="purchase_restored">"මිලදී ගැනීම නැවත ලබාගත්තා. දැන්වීම් ඉවත් කළා."</string>
+    <string name="payment_pending">"Google Play ගෙවීම තහවුරු වන තුරු බලා සිටී."</string>
+    <string name="no_purchases">"මෙම Google Play ගිණුමට සක්‍රිය මිලදී ගැනීම් නැත."</string>
+    <string name="billing_unavailable">"Google Play මිලදී ගැනීම් නොමැත. පසුව උත්සාහ කරන්න."</string>
+    <string name="random_fart">"අහඹු පඩයක්"</string>
+    <string name="stop_farting">"පඩ දැමීම නවත්වන්න"</string>
+    <string name="stop_reply">"හෙහෙ, හීන දකින්න…"</string>
+    <string name="exit">"පිටවන්න"</string>
+    <string name="exit_question">"තවත් පඩ නැද්ද?"</string>
+    <string name="tap_hint">"නමක් තට්ටු කර පඩයට සවන් දෙන්න"</string>
+    <string name="privacy_policy">"පෞද්ගලිකත්ව ප්‍රතිපත්තිය"</string>
+</resources>

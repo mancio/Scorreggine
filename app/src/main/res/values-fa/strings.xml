@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"زبان"</string>
+    <string name="system_language">"زبان سیستم"</string>
+    <string name="cancel">"لغو"</string>
+    <string name="remove_ads">"حذف تبلیغات"</string>
+    <string name="ad_privacy">"حریم خصوصی تبلیغات"</string>
+    <string name="ads_removed">"تبلیغات حذف شد"</string>
+    <string name="privacy_error">"باز کردن تنظیمات حریم خصوصی ممکن نبود. دوباره تلاش کنید."</string>
+    <string name="monthly_offer">"اشتراک ماهانه · %1$s در ماه (تمدید خودکار)"</string>
+    <string name="one_time_offer">"خرید یک‌باره · %1$s"</string>
+    <string name="manage_subscription">"مدیریت اشتراک در Google Play"</string>
+    <string name="restore_purchases">"بازیابی خریدها"</string>
+    <string name="purchases_unavailable">"خرید فعلاً در دسترس نیست"</string>
+    <string name="monthly_subscription">"اشتراک ماهانه"</string>
+    <string name="one_time_purchase">"خرید یک‌باره"</string>
+    <string name="monthly_terms">"%1$s در ماه با تمدید خودکار."</string>
+    <string name="one_time_terms">"%1$s در یک پرداخت."</string>
+    <string name="verify_payment">"Google Play را برای بررسی و تأیید پرداخت باز کنید."</string>
+    <string name="close">"بستن"</string>
+    <string name="continue_play">"ادامه در Google Play"</string>
+    <string name="open_play_manage">"برای مدیریت اشتراک Google Play را باز کنید."</string>
+    <string name="purchase_restored">"خرید بازیابی و تبلیغات حذف شد."</string>
+    <string name="payment_pending">"Google Play منتظر تأیید پرداخت است."</string>
+    <string name="no_purchases">"این حساب Google Play خرید فعالی ندارد."</string>
+    <string name="billing_unavailable">"خریدهای Google Play در دسترس نیست. بعداً تلاش کنید."</string>
+    <string name="random_fart">"گوز تصادفی"</string>
+    <string name="stop_farting">"گوزیدن را متوقف کن"</string>
+    <string name="stop_reply">"هه‌هه، خیال کردی…"</string>
+    <string name="exit">"خروج"</string>
+    <string name="exit_question">"دیگر گوز بس است؟"</string>
+    <string name="tap_hint">"روی یک نام بزنید و گوز را بشنوید"</string>
+    <string name="privacy_policy">"سیاست حفظ حریم خصوصی"</string>
+</resources>

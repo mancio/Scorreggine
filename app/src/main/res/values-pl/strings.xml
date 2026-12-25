@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Język"</string>
+    <string name="system_language">"Język systemu"</string>
+    <string name="cancel">"Anuluj"</string>
+    <string name="remove_ads">"Usuń reklamy"</string>
+    <string name="ad_privacy">"Prywatność reklam"</string>
+    <string name="ads_removed">"Reklamy usunięte"</string>
+    <string name="privacy_error">"Nie można otworzyć opcji prywatności. Spróbuj ponownie."</string>
+    <string name="monthly_offer">"Subskrypcja miesięczna · %1$s/mies. (automatyczne odnawianie)"</string>
+    <string name="one_time_offer">"Zakup jednorazowy · %1$s"</string>
+    <string name="manage_subscription">"Zarządzaj subskrypcją w Google Play"</string>
+    <string name="restore_purchases">"Przywróć zakupy"</string>
+    <string name="purchases_unavailable">"Zakupy obecnie niedostępne"</string>
+    <string name="monthly_subscription">"Subskrypcja miesięczna"</string>
+    <string name="one_time_purchase">"Zakup jednorazowy"</string>
+    <string name="monthly_terms">"%1$s miesięcznie, automatyczne odnawianie."</string>
+    <string name="one_time_terms">"%1$s w jednej płatności."</string>
+    <string name="verify_payment">"Otwórz Google Play, aby sprawdzić i potwierdzić płatność."</string>
+    <string name="close">"Zamknij"</string>
+    <string name="continue_play">"Przejdź do Google Play"</string>
+    <string name="open_play_manage">"Otwórz Google Play, aby zarządzać subskrypcją."</string>
+    <string name="purchase_restored">"Przywrócono zakup. Usunięto reklamy."</string>
+    <string name="payment_pending">"Google Play oczekuje na potwierdzenie płatności."</string>
+    <string name="no_purchases">"Brak aktywnych zakupów na tym koncie Google Play."</string>
+    <string name="billing_unavailable">"Zakupy w Google Play niedostępne. Spróbuj później."</string>
+    <string name="random_fart">"Losowy pierd"</string>
+    <string name="stop_farting">"Przestań pierdzieć"</string>
+    <string name="stop_reply">"Hehe, chciałoby się…"</string>
+    <string name="exit">"Wyjdź"</string>
+    <string name="exit_question">"Koniec pierdów?"</string>
+    <string name="tap_hint">"Dotknij imienia i posłuchaj pierda"</string>
+    <string name="privacy_policy">"Polityka prywatności"</string>
+</resources>

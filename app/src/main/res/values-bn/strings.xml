@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"ভাষা"</string>
+    <string name="system_language">"সিস্টেমের ভাষা"</string>
+    <string name="cancel">"বাতিল"</string>
+    <string name="remove_ads">"বিজ্ঞাপন সরান"</string>
+    <string name="ad_privacy">"বিজ্ঞাপন গোপনীয়তা"</string>
+    <string name="ads_removed">"বিজ্ঞাপন সরানো হয়েছে"</string>
+    <string name="privacy_error">"গোপনীয়তার বিকল্প খোলা যায়নি। আবার চেষ্টা করুন।"</string>
+    <string name="monthly_offer">"মাসিক সাবস্ক্রিপশন · %1$s/মাস (স্বয়ংক্রিয় নবায়ন)"</string>
+    <string name="one_time_offer">"এককালীন ক্রয় · %1$s"</string>
+    <string name="manage_subscription">"Google Play-এ সাবস্ক্রিপশন পরিচালনা করুন"</string>
+    <string name="restore_purchases">"ক্রয় পুনরুদ্ধার করুন"</string>
+    <string name="purchases_unavailable">"এখন ক্রয় উপলব্ধ নয়"</string>
+    <string name="monthly_subscription">"মাসিক সাবস্ক্রিপশন"</string>
+    <string name="one_time_purchase">"এককালীন ক্রয়"</string>
+    <string name="monthly_terms">"প্রতি মাসে %1$s, স্বয়ংক্রিয় নবায়ন।"</string>
+    <string name="one_time_terms">"একবারে %1$s পেমেন্ট।"</string>
+    <string name="verify_payment">"পেমেন্ট পরীক্ষা ও নিশ্চিত করতে Google Play খুলুন।"</string>
+    <string name="close">"বন্ধ"</string>
+    <string name="continue_play">"Google Play-এ এগিয়ে যান"</string>
+    <string name="open_play_manage">"সাবস্ক্রিপশন পরিচালনা করতে Google Play খুলুন।"</string>
+    <string name="purchase_restored">"ক্রয় পুনরুদ্ধার হয়েছে। বিজ্ঞাপন সরানো হয়েছে।"</string>
+    <string name="payment_pending">"Google Play পেমেন্ট নিশ্চিতকরণের অপেক্ষায় আছে।"</string>
+    <string name="no_purchases">"এই Google Play অ্যাকাউন্টে সক্রিয় ক্রয় নেই।"</string>
+    <string name="billing_unavailable">"Google Play ক্রয় উপলব্ধ নয়। পরে আবার চেষ্টা করুন।"</string>
+    <string name="random_fart">"এলোমেলো পাদ"</string>
+    <string name="stop_farting">"পাদা বন্ধ করুন"</string>
+    <string name="stop_reply">"হেহে, স্বপ্ন দেখুন…"</string>
+    <string name="exit">"প্রস্থান"</string>
+    <string name="exit_question">"আর পাদ নয়?"</string>
+    <string name="tap_hint">"একটি নামে ট্যাপ করে পাদ শুনুন"</string>
+    <string name="privacy_policy">"গোপনীয়তা নীতি"</string>
+</resources>

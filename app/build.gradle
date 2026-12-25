@@ -1,0 +1,79 @@
+plugins {
+    id 'com.android.application'
+}
+
+def sampleAppId = 'ca-app-pub-3940256099942544~3347511713'
+def sampleBannerId = 'ca-app-pub-3940256099942544/9214589741'
+def admobAppId = providers.gradleProperty('scorreggineAdmobAppId').orElse('').get().trim()
+def admobBannerId = providers.gradleProperty('scorreggineAdmobBannerId').orElse('').get().trim()
+def useTestAds = providers.gradleProperty('scorreggineTestAds').map { it.toBoolean() }.orElse(false).get()
+def playPublicKey = providers.gradleProperty('scorregginePlayPublicKey').orElse('').get().trim()
+
+if (admobAppId.isEmpty() != admobBannerId.isEmpty() ||
+        (!admobAppId.isEmpty() && (!(admobAppId ==~ /ca-app-pub-\d{16}~\d{10}/) ||
+        !(admobBannerId ==~ /ca-app-pub-\d{16}\/\d{10}/)))) {
+    throw new GradleException('Configura insieme un App ID e un banner AdMob validi.')
+}
+if (useTestAds && playPublicKey.isEmpty()) {
+    throw new GradleException('Configura scorregginePlayPublicKey per testare gli acquisti con i banner di prova.')
+}
+if (!playPublicKey.isEmpty()) {
+    try {
+        def encoded = Base64.decoder.decode(playPublicKey)
+        java.security.KeyFactory.getInstance('RSA')
+                .generatePublic(new java.security.spec.X509EncodedKeySpec(encoded))
+    } catch (IllegalArgumentException | java.security.GeneralSecurityException error) {
+        throw new GradleException('Usa la chiave RSA pubblica in Base64 di Google Play.')
+    }
+}
+
+android {
+    namespace 'net.manciotech.scorreggine'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'net.manciotech.scorreggine'
+        minSdk 24
+        targetSdk 36
+        versionCode providers.gradleProperty('releaseVersionCode').map { it.toInteger() }.orElse(1).get()
+        versionName providers.gradleProperty('releaseVersionName').orElse('1.0.0').get()
+        testInstrumentationRunner 'net.manciotech.scorreggine.AppSmokeTest'
+        buildConfigField 'String', 'PLAY_PUBLIC_KEY', '"' + playPublicKey + '"'
+    }
+
+    // The in-app language picker must work offline after Play installation.
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        debug {
+            manifestPlaceholders.admobAppId = sampleAppId
+            buildConfigField 'String', 'ADMOB_APP_ID', '"' + sampleAppId + '"'
+            buildConfigField 'String', 'ADMOB_BANNER_ID', '"' + sampleBannerId + '"'
+        }
+        release {
+            def releaseAppId = useTestAds ? sampleAppId : (admobAppId ?: sampleAppId)
+            manifestPlaceholders.admobAppId = releaseAppId
+            buildConfigField 'String', 'ADMOB_APP_ID', '"' + releaseAppId + '"'
+            buildConfigField 'String', 'ADMOB_BANNER_ID', '"' + (useTestAds ? sampleBannerId : (playPublicKey ? admobBannerId : '')) + '"'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0'
+    implementation 'com.google.android.ump:user-messaging-platform:4.0.0'
+    implementation 'com.android.billingclient:billing:8.3.0'
+}

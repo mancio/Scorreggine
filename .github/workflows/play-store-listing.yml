@@ -1,0 +1,105 @@
+name: Google Play store listing
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'preview: offline artifact; inspect: read existing listing; publish: commit and hold; publish-and-submit: send ALL pending Play changes for review; prices: create or update the two products'
+        type: choice
+        options:
+          - preview
+          - inspect
+          - publish
+          - publish-and-submit
+          - prices
+        default: preview
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install asset preparation dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/store-venv"
+          "$RUNNER_TEMP/store-venv/bin/python" -m pip install Pillow==12.0.0
+          echo "$RUNNER_TEMP/store-venv/bin" >> "$GITHUB_PATH"
+      - name: Validate listings and prepare graphics
+        run: |
+          python -m unittest discover -s scripts -p 'test_store_listing.py'
+          python scripts/store_listing.py preview --assets build/store-listing
+          echo '### Store listing preview' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Download the artifact, extract it and open preview.html to review the screenshots and eight localized descriptions.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: scorreggine-store-preview
+          path: build/store-listing/
+          if-no-files-found: error
+          retention-days: 7
+
+  update:
+    needs: preview
+    if: github.ref == 'refs/heads/main' && inputs.mode != 'preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: scorreggine-google-play-release
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: scorreggine-store-preview
+          path: build/store-listing
+      - name: Check dedicated Workload Identity configuration
+        env:
+          WIF_STORE_PROVIDER: ${{ vars.WIF_STORE_PROVIDER }}
+          PLAY_STORE_SERVICE_ACCOUNT: ${{ vars.PLAY_STORE_SERVICE_ACCOUNT }}
+        run: |
+          set -euo pipefail
+          [[ -n "$WIF_STORE_PROVIDER" && -n "$PLAY_STORE_SERVICE_ACCOUNT" ]] || {
+            echo "Configure WIF_STORE_PROVIDER and PLAY_STORE_SERVICE_ACCOUNT; see docs/play-store-listing.md."
+            exit 1
+          }
+      - name: Authenticate to Google Play with temporary token
+        id: auth
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: ${{ vars.WIF_STORE_PROVIDER }}
+          service_account: ${{ vars.PLAY_STORE_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Inspect or commit listing only
+        env:
+          PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          case "$MODE" in
+            prices) python3 scripts/play_prices.py apply; exit 0 ;;
+            inspect|publish|publish-and-submit) ;;
+            *) exit 1 ;;
+          esac
+          python3 scripts/store_listing.py "$MODE" --assets build/store-listing
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: inputs.mode == 'inspect'
+        with:
+          name: scorreggine-current-listing
+          path: build/store-listing/current-listing.json
+          if-no-files-found: error
+          retention-days: 7

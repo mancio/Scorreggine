@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Langue"</string>
+    <string name="system_language">"Langue du système"</string>
+    <string name="cancel">"Annuler"</string>
+    <string name="remove_ads">"Supprimer les pubs"</string>
+    <string name="ad_privacy">"Confidentialité des pubs"</string>
+    <string name="ads_removed">"Publicités supprimées"</string>
+    <string name="privacy_error">"Impossible d’ouvrir les options de confidentialité. Réessaie."</string>
+    <string name="monthly_offer">"Abonnement mensuel · %1$s/mois (renouvellement automatique)"</string>
+    <string name="one_time_offer">"Achat unique · %1$s"</string>
+    <string name="manage_subscription">"Gérer l’abonnement sur Google Play"</string>
+    <string name="restore_purchases">"Restaurer les achats"</string>
+    <string name="purchases_unavailable">"Achats indisponibles pour le moment"</string>
+    <string name="monthly_subscription">"Abonnement mensuel"</string>
+    <string name="one_time_purchase">"Achat unique"</string>
+    <string name="monthly_terms">"%1$s par mois, renouvelé automatiquement."</string>
+    <string name="one_time_terms">"%1$s en un seul paiement."</string>
+    <string name="verify_payment">"Ouvre Google Play pour vérifier et confirmer le paiement."</string>
+    <string name="close">"Fermer"</string>
+    <string name="continue_play">"Continuer sur Google Play"</string>
+    <string name="open_play_manage">"Ouvre Google Play pour gérer ton abonnement."</string>
+    <string name="purchase_restored">"Achat restauré. Publicités supprimées."</string>
+    <string name="payment_pending">"Google Play attend la confirmation du paiement."</string>
+    <string name="no_purchases">"Aucun achat actif sur ce compte Google Play."</string>
+    <string name="billing_unavailable">"Achats Google Play indisponibles. Réessaie plus tard."</string>
+    <string name="random_fart">"Pet au hasard"</string>
+    <string name="stop_farting">"Arrêter de péter"</string>
+    <string name="stop_reply">"Héhé, tu rêves…"</string>
+    <string name="exit">"Quitter"</string>
+    <string name="exit_question">"Fini les pets ?"</string>
+    <string name="tap_hint">"Touchez un nom et écoutez le pet"</string>
+    <string name="privacy_policy">"Politique de confidentialité"</string>
+</resources>

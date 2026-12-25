@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Тил"</string>
+    <string name="system_language">"Тутум тили"</string>
+    <string name="cancel">"Жокко чыгар"</string>
+    <string name="remove_ads">"Жарнамаларды алып сал"</string>
+    <string name="ad_privacy">"Жарнама купуялыгы"</string>
+    <string name="ads_removed">"Жарнамалар алынды"</string>
+    <string name="privacy_error">"Купуялык параметрлери ачылган жок. Кайра аракет кылыңыз."</string>
+    <string name="monthly_offer">"Айлык жазылуу · %1$s/ай (автоматтык жаңылоо)"</string>
+    <string name="one_time_offer">"Бир жолку сатып алуу · %1$s"</string>
+    <string name="manage_subscription">"Google Play’де жазылууну башкар"</string>
+    <string name="restore_purchases">"Сатып алууларды калыбына келтир"</string>
+    <string name="purchases_unavailable">"Сатып алуу азыр жеткиликтүү эмес"</string>
+    <string name="monthly_subscription">"Айлык жазылуу"</string>
+    <string name="one_time_purchase">"Бир жолку сатып алуу"</string>
+    <string name="monthly_terms">"Айына %1$s, автоматтык жаңыланат."</string>
+    <string name="one_time_terms">"Бир төлөмдө %1$s."</string>
+    <string name="verify_payment">"Төлөмдү текшерүү жана ырастоо үчүн Google Play’ди ачыңыз."</string>
+    <string name="close">"Жап"</string>
+    <string name="continue_play">"Google Play’де улант"</string>
+    <string name="open_play_manage">"Жазылууну башкаруу үчүн Google Play’ди ачыңыз."</string>
+    <string name="purchase_restored">"Сатып алуу калыбына келтирилди. Жарнамалар алынды."</string>
+    <string name="payment_pending">"Google Play төлөмдүн ырасталышын күтүп жатат."</string>
+    <string name="no_purchases">"Бул Google Play аккаунтунда активдүү сатып алуу жок."</string>
+    <string name="billing_unavailable">"Google Play сатып алуулар жеткиликсиз. Кийин кайталаңыз."</string>
+    <string name="random_fart">"Кокус осурук"</string>
+    <string name="stop_farting">"Осурууну токтотуу"</string>
+    <string name="stop_reply">"Хе-хе, кыялдана бер…"</string>
+    <string name="exit">"Чыгуу"</string>
+    <string name="exit_question">"Эми осурук жокпу?"</string>
+    <string name="tap_hint">"Ысымды таптап, осурукту угуңуз"</string>
+    <string name="privacy_policy">"Купуялык саясаты"</string>
+</resources>

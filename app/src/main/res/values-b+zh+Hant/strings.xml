@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"語言"</string>
+    <string name="system_language">"系統語言"</string>
+    <string name="cancel">"取消"</string>
+    <string name="remove_ads">"移除廣告"</string>
+    <string name="ad_privacy">"廣告隱私權"</string>
+    <string name="ads_removed">"廣告已移除"</string>
+    <string name="privacy_error">"無法開啟隱私權選項。請重試。"</string>
+    <string name="monthly_offer">"每月訂閱 · 每月 %1$s（自動續訂）"</string>
+    <string name="one_time_offer">"一次性購買 · %1$s"</string>
+    <string name="manage_subscription">"在 Google Play 管理訂閱"</string>
+    <string name="restore_purchases">"還原購買項目"</string>
+    <string name="purchases_unavailable">"暫時無法購買"</string>
+    <string name="monthly_subscription">"每月訂閱"</string>
+    <string name="one_time_purchase">"一次性購買"</string>
+    <string name="monthly_terms">"每月 %1$s，自動續訂。"</string>
+    <string name="one_time_terms">"一次性支付 %1$s。"</string>
+    <string name="verify_payment">"開啟 Google Play 查看並確認付款。"</string>
+    <string name="close">"關閉"</string>
+    <string name="continue_play">"在 Google Play 繼續"</string>
+    <string name="open_play_manage">"開啟 Google Play 管理訂閱。"</string>
+    <string name="purchase_restored">"已還原購買，廣告已移除。"</string>
+    <string name="payment_pending">"Google Play 正在等待確認付款。"</string>
+    <string name="no_purchases">"此 Google Play 帳戶沒有有效購買項目。"</string>
+    <string name="billing_unavailable">"Google Play 購買功能無法使用。請稍後重試。"</string>
+    <string name="random_fart">"隨機放屁"</string>
+    <string name="stop_farting">"別再放屁了"</string>
+    <string name="stop_reply">"嘿嘿，想得美……"</string>
+    <string name="exit">"離開"</string>
+    <string name="exit_question">"不再放屁了嗎？"</string>
+    <string name="tap_hint">"點一個名字，聽聽屁聲"</string>
+    <string name="privacy_policy">"隱私權政策"</string>
+</resources>

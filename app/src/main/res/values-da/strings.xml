@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Sprog"</string>
+    <string name="system_language">"Systemsprog"</string>
+    <string name="cancel">"Annuller"</string>
+    <string name="remove_ads">"Fjern annoncer"</string>
+    <string name="ad_privacy">"Annonceprivatliv"</string>
+    <string name="ads_removed">"Annoncer fjernet"</string>
+    <string name="privacy_error">"Kunne ikke åbne privatlivsindstillingerne. Prøv igen."</string>
+    <string name="monthly_offer">"Månedsabonnement · %1$s/måned (automatisk fornyelse)"</string>
+    <string name="one_time_offer">"Engangskøb · %1$s"</string>
+    <string name="manage_subscription">"Administrer abonnement i Google Play"</string>
+    <string name="restore_purchases">"Gendan køb"</string>
+    <string name="purchases_unavailable">"Køb er ikke tilgængelige lige nu"</string>
+    <string name="monthly_subscription">"Månedsabonnement"</string>
+    <string name="one_time_purchase">"Engangskøb"</string>
+    <string name="monthly_terms">"%1$s pr. måned, fornyes automatisk."</string>
+    <string name="one_time_terms">"%1$s i én betaling."</string>
+    <string name="verify_payment">"Åbn Google Play for at kontrollere og bekræfte betalingen."</string>
+    <string name="close">"Luk"</string>
+    <string name="continue_play">"Fortsæt i Google Play"</string>
+    <string name="open_play_manage">"Åbn Google Play for at administrere abonnementet."</string>
+    <string name="purchase_restored">"Køb gendannet. Annoncer fjernet."</string>
+    <string name="payment_pending">"Google Play afventer bekræftelse af betaling."</string>
+    <string name="no_purchases">"Ingen aktive køb på denne Google Play-konto."</string>
+    <string name="billing_unavailable">"Google Play-køb er ikke tilgængelige. Prøv igen senere."</string>
+    <string name="random_fart">"Tilfældig prut"</string>
+    <string name="stop_farting">"Stop med at prutte"</string>
+    <string name="stop_reply">"Hehe, det kunne du lide…"</string>
+    <string name="exit">"Afslut"</string>
+    <string name="exit_question">"Ikke flere prutter?"</string>
+    <string name="tap_hint">"Tryk på et navn, og hør prutten"</string>
+    <string name="privacy_policy">"Privatlivspolitik"</string>
+</resources>

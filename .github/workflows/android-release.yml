@@ -1,0 +1,259 @@
+name: Android CI and Play release
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      confirm_production:
+        description: 'Confirm full production rollout (select a stable vX.Y.Z tag)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      deploy: ${{ steps.route.outputs.deploy }}
+      track: ${{ steps.route.outputs.track }}
+      version: ${{ steps.route.outputs.version }}
+      production: ${{ steps.route.outputs.production }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate release tag and choose destination
+        id: route
+        shell: bash
+        env:
+          REF: ${{ github.ref }}
+          EVENT: ${{ github.event_name }}
+          CONFIRM: ${{ inputs.confirm_production }}
+        run: |
+          set -euo pipefail
+          echo "deploy=false" >> "$GITHUB_OUTPUT"
+          if [[ "$REF" != refs/tags/* ]]; then
+            [[ "$EVENT" != workflow_dispatch ]] || { echo "Select a release tag, not a branch."; exit 1; }
+            exit 0
+          fi
+          tag="${REF#refs/tags/}"
+          if [[ ! "$tag" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)(-(alpha|beta|rc)\.[1-9][0-9]*)?$ ]]; then
+            echo "Invalid tag: expected vX.Y.Z[-alpha.N|-beta.N|-rc.N]"
+            exit 1
+          fi
+          version="${BASH_REMATCH[1]}"
+          stage="${BASH_REMATCH[3]}"
+          git merge-base --is-ancestor HEAD origin/main || { echo "Release commit must be in main."; exit 1; }
+          production=false
+          case "$stage" in
+            alpha) track=internal ;;
+            beta) track=closed ;;
+            rc) track=open ;;
+            '')
+              track=production
+              production=true
+              if [[ "$EVENT" != workflow_dispatch || "$CONFIRM" != true ]]; then
+                echo "Stable tag: tests only. To publish, run this workflow manually on the tag and confirm production."
+                exit 0
+              fi ;;
+          esac
+          echo "deploy=true" >> "$GITHUB_OUTPUT"
+          echo "track=$track" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "production=$production" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Test release client without credentials
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Install Android SDK
+        uses: android-actions/setup-android@138b5fb1cf087fdb4c5f3c621466fe304d0cf2e3 # v4.0.3
+        with:
+          packages: "platform-tools platforms;android-36 build-tools;35.0.0"
+      - name: Compile, unit tests and Android lint
+        run: bash ./gradlew --no-daemon --stacktrace assembleDebug testDebugUnitTest lintDebug
+      - name: Free disk space on ephemeral CI runner
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost
+          df -h
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Android instrumentation smoke tests
+        uses: reactivecircus/android-emulator-runner@b530d96654c385303d652368551fb075bc2f0b6b # v2.35.0
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          disk-size: 2G
+          profile: pixel
+          disable-animations: true
+          # The app is uninstalled after connectedAndroidTest, so run the test by hand to keep its screenshots.
+          script: |
+            bash ./gradlew --no-daemon installDebug installDebugAndroidTest
+            adb shell am instrument -w net.manciotech.scorreggine.test/net.manciotech.scorreggine.AppSmokeTest | tee smoke.txt
+            mkdir -p screenshots && adb pull /sdcard/Android/data/net.manciotech.scorreggine/files/screenshots/. screenshots/ || true
+            grep -q 'OK (1 test)' smoke.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: screenshots
+          path: screenshots/
+          if-no-files-found: warn
+          retention-days: 7
+
+  release:
+    needs: test
+    if: needs.test.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency:
+      group: scorreggine-google-play-release
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      VERSION: ${{ needs.test.outputs.version }}
+      CHANNEL: ${{ needs.test.outputs.track }}
+      TAG: ${{ github.ref_name }}
+      VERSION_FLOOR: ${{ vars.PLAY_VERSION_CODE_FLOOR || '0' }}
+      CLOSED_TRACK: ${{ vars.PLAY_CLOSED_TRACK || 'alpha' }}
+      OPEN_TRACK: ${{ vars.PLAY_OPEN_TRACK || 'beta' }}
+      INTERNAL_TRACK: ${{ vars.PLAY_INTERNAL_TRACK || 'internal' }}
+      # true until the very first bundle has been uploaded by hand in Play Console: the job then
+      # signs the bundle and leaves it as a workflow artifact, without contacting Google.
+      FIRST_RELEASE: ${{ vars.PLAY_FIRST_RELEASE || 'false' }}
+      # Play only accepts "draft" from the API while the app itself is still a draft.
+      RELEASE_STATUS: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
+      WIF_PROVIDER: ${{ needs.test.outputs.production == 'true' && vars.WIF_PRODUCTION_PROVIDER || vars.WIF_TEST_PROVIDER }}
+      PLAY_SERVICE_ACCOUNT: ${{ needs.test.outputs.production == 'true' && vars.PLAY_PRODUCTION_SERVICE_ACCOUNT || vars.PLAY_TEST_SERVICE_ACCOUNT }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install Android SDK
+        uses: android-actions/setup-android@138b5fb1cf087fdb4c5f3c621466fe304d0cf2e3 # v4.0.3
+        with:
+          packages: "platform-tools platforms;android-36 build-tools;35.0.0"
+      - name: Check release configuration
+        env:
+          PRODUCTION: ${{ needs.test.outputs.production }}
+          PROD_PROVIDER: ${{ vars.WIF_PRODUCTION_PROVIDER }}
+          PROD_ACCOUNT: ${{ vars.PLAY_PRODUCTION_SERVICE_ACCOUNT }}
+          TEST_PROVIDER: ${{ vars.WIF_TEST_PROVIDER }}
+          TEST_ACCOUNT: ${{ vars.PLAY_TEST_SERVICE_ACCOUNT }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_STATUS" == completed || "$RELEASE_STATUS" == draft ]] || exit 1
+          if [[ "$FIRST_RELEASE" == true ]]; then
+            [[ "$CHANNEL" == internal ]] || { echo "The first release goes to the internal track"; exit 1; }
+            echo "VERSION_CODE=1" >> "$GITHUB_ENV"
+            echo "PLAY_TRACK=internal" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          [[ -n "$WIF_PROVIDER" && -n "$PLAY_SERVICE_ACCOUNT" ]] || { echo "WIF configuration missing"; exit 1; }
+          [[ "$VERSION_FLOOR" =~ ^[0-9]+$ ]] || exit 1
+          if [[ "$PRODUCTION" == true ]]; then
+            [[ -n "$PROD_PROVIDER" && -n "$PROD_ACCOUNT" && "$PROD_PROVIDER" != "$TEST_PROVIDER" && "$PROD_ACCOUNT" != "$TEST_ACCOUNT" ]] || { echo "Production needs separate WIF and service account"; exit 1; }
+          fi
+          case "$CHANNEL" in
+            internal) track="$INTERNAL_TRACK"; [[ "$track" == internal || "$track" == qa ]] ;;
+            closed) track="$CLOSED_TRACK"; [[ -n "$track" && "$track" != production && "$track" != beta && "$track" != internal && "$track" != qa ]] ;;
+            open) track="$OPEN_TRACK"; [[ "$track" == beta ]] ;;
+            production) track=production ;;
+            *) exit 1 ;;
+          esac
+          echo "PLAY_TRACK=$track" >> "$GITHUB_ENV"
+      - name: Authenticate to Google (WIF)
+        if: env.FIRST_RELEASE != 'true'
+        id: auth_version
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: ${{ env.WIF_PROVIDER }}
+          service_account: ${{ env.PLAY_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Calculate next Play versionCode
+        if: env.FIRST_RELEASE != 'true'
+        env:
+          PLAY_ACCESS_TOKEN: ${{ steps.auth_version.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          code=$(python3 scripts/play_release.py next-code --floor "$VERSION_FLOOR")
+          echo "VERSION_CODE=$code" >> "$GITHUB_ENV"
+      - name: Build unsigned release bundle
+        env:
+          ORG_GRADLE_PROJECT_scorreggineAdmobAppId: ${{ vars.ADMOB_APP_ID }}
+          ORG_GRADLE_PROJECT_scorreggineAdmobBannerId: ${{ vars.ADMOB_BANNER_ID }}
+          ORG_GRADLE_PROJECT_scorregginePlayPublicKey: ${{ vars.PLAY_PUBLIC_KEY }}
+        run: |
+          set -euo pipefail
+          [[ -n "$ORG_GRADLE_PROJECT_scorreggineAdmobAppId" && -n "$ORG_GRADLE_PROJECT_scorreggineAdmobBannerId" && -n "$ORG_GRADLE_PROJECT_scorregginePlayPublicKey" ]] || { echo "Missing AdMob/Billing configuration"; exit 1; }
+          bash ./gradlew --no-daemon bundleRelease -PreleaseVersionCode="$VERSION_CODE" -PreleaseVersionName="$VERSION"
+      - name: Sign release with PKCS12
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          [[ -n "$KEYSTORE_BASE64" && -n "$KEYSTORE_PASSWORD" && -n "$KEY_ALIAS" ]] || { echo "Missing signing secrets"; exit 1; }
+          umask 077
+          keystore=$(mktemp "$RUNNER_TEMP/upload-XXXXXX.p12")
+          trap 'rm -f "$keystore"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$keystore"
+          export KEY_PASSWORD="${KEY_PASSWORD:-$KEYSTORE_PASSWORD}"
+          aab=app/build/outputs/bundle/release/app-release.aab
+          signed="$RUNNER_TEMP/scorreggine-release.aab"
+          jarsigner -keystore "$keystore" -storetype PKCS12 -storepass:env KEYSTORE_PASSWORD -keypass:env KEY_PASSWORD -signedjar "$signed" "$aab" "$KEY_ALIAS"
+          jarsigner -verify "$signed"
+      - name: Refresh temporary Google access token
+        if: env.FIRST_RELEASE != 'true'
+        id: auth_upload
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: ${{ env.WIF_PROVIDER }}
+          service_account: ${{ env.PLAY_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Submit signed bundle to Play
+        if: env.FIRST_RELEASE != 'true'
+        env:
+          PLAY_ACCESS_TOKEN: ${{ steps.auth_upload.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          python3 scripts/play_release.py publish --floor "$VERSION_FLOOR" --track "$PLAY_TRACK" --status "$RELEASE_STATUS" --tag "$TAG" --code "$VERSION_CODE" --bundle "$RUNNER_TEMP/scorreggine-release.aab"
+          printf '### Play release submitted\n- Tag: %s\n- Track: %s\n- versionCode: %s\n' "$TAG" "$PLAY_TRACK" "$VERSION_CODE" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the first bundle for the manual upload
+        if: env.FIRST_RELEASE == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: scorreggine-first-release
+          path: ${{ runner.temp }}/scorreggine-release.aab
+          if-no-files-found: error
+          retention-days: 7
+      - name: Remove signed bundle
+        if: always()
+        run: rm -f "$RUNNER_TEMP/scorreggine-release.aab"

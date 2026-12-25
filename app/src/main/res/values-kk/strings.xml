@@ -1,0 +1,33 @@
+<resources>
+    <string name="language">"Тіл"</string>
+    <string name="system_language">"Жүйе тілі"</string>
+    <string name="cancel">"Бас тарту"</string>
+    <string name="remove_ads">"Жарнаманы жою"</string>
+    <string name="ad_privacy">"Жарнама құпиялылығы"</string>
+    <string name="ads_removed">"Жарнама жойылды"</string>
+    <string name="privacy_error">"Құпиялылық параметрлері ашылмады. Қайталап көріңіз."</string>
+    <string name="monthly_offer">"Айлық жазылым · %1$s/ай (автоматты жаңарту)"</string>
+    <string name="one_time_offer">"Бір реттік сатып алу · %1$s"</string>
+    <string name="manage_subscription">"Google Play-де жазылымды басқару"</string>
+    <string name="restore_purchases">"Сатып алуларды қалпына келтіру"</string>
+    <string name="purchases_unavailable">"Сатып алу қазір қолжетімсіз"</string>
+    <string name="monthly_subscription">"Айлық жазылым"</string>
+    <string name="one_time_purchase">"Бір реттік сатып алу"</string>
+    <string name="monthly_terms">"Айына %1$s, автоматты жаңартылады."</string>
+    <string name="one_time_terms">"Бір төлемде %1$s."</string>
+    <string name="verify_payment">"Төлемді тексеру және растау үшін Google Play ашыңыз."</string>
+    <string name="close">"Жабу"</string>
+    <string name="continue_play">"Google Play-де жалғастыру"</string>
+    <string name="open_play_manage">"Жазылымды басқару үшін Google Play ашыңыз."</string>
+    <string name="purchase_restored">"Сатып алу қалпына келтірілді. Жарнама жойылды."</string>
+    <string name="payment_pending">"Google Play төлемнің расталуын күтуде."</string>
+    <string name="no_purchases">"Бұл Google Play есептік жазбасында белсенді сатып алу жоқ."</string>
+    <string name="billing_unavailable">"Google Play сатып алу қолжетімсіз. Кейін қайталап көріңіз."</string>
+    <string name="random_fart">"Кездейсоқ осырақ"</string>
+    <string name="stop_farting">"Осыруды тоқтату"</string>
+    <string name="stop_reply">"Хе-хе, армандай бер…"</string>
+    <string name="exit">"Шығу"</string>
+    <string name="exit_question">"Енді осырақ жоқ па?"</string>
+    <string name="tap_hint">"Есімді түртіп, осырақты тыңдаңыз"</string>
+    <string name="privacy_policy">"Құпиялық саясаты"</string>
+</resources>
