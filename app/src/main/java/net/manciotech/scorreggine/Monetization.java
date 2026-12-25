@@ -35,7 +35,7 @@ import java.util.List;
 
 final class Monetization {
     private static final int BUTTON_BROWN = 0xff5d3a26;
-    private static final int DIALOG_BROWN = 0xff3b2417;
+    private static final int DIALOG_CREAM = 0xfffff6e5;
     private static final int MINT = 0xff7ee8c0;
 
     /** Set by the smoke test so store screenshots contain no ads. */
@@ -331,7 +331,7 @@ final class Monetization {
     }
 
     private void stylePurchaseDialog(AlertDialog dialog) {
-        dialog.getWindow().setBackgroundDrawable(roundedBackground(DIALOG_BROWN, 16));
+        dialog.getWindow().setBackgroundDrawable(roundedBackground(DIALOG_CREAM, 16));
     }
 
     private void manageSubscription() {
@@ -361,7 +361,7 @@ final class Monetization {
         button.setBackgroundTintList(null);
         button.setBackground(new RippleDrawable(ColorStateList.valueOf(0x33ffffff), background, null));
         button.setPadding(dp(12), dp(8), dp(12), dp(8));
-        if (purchase) button.setTextColor(0xfffaf3e0);
+        button.setTextColor(0xfffff6e5);
     }
 
     private GradientDrawable roundedBackground(int color, int radius) {

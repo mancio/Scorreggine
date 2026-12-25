@@ -118,6 +118,7 @@ public final class MainActivity extends Activity {
             title.setTextSize(24);
             title.setTypeface(null, android.graphics.Typeface.BOLD);
             title.setTextColor(INK);
+            title.setGravity(Gravity.CENTER);
             header.addView(title);
         }
         TextView hint = new TextView(this);
