@@ -3,7 +3,9 @@ package net.manciotech.scorreggine;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
+import android.content.Context;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.content.res.ColorStateList;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
@@ -25,8 +27,13 @@ import com.google.android.libraries.ads.mobile.sdk.banner.BannerAd;
 import com.google.android.libraries.ads.mobile.sdk.banner.BannerAdRefreshCallback;
 import com.google.android.libraries.ads.mobile.sdk.banner.BannerAdRequest;
 import com.google.android.libraries.ads.mobile.sdk.common.AdLoadCallback;
+import com.google.android.libraries.ads.mobile.sdk.common.AdRequest;
+import com.google.android.libraries.ads.mobile.sdk.common.FullScreenContentError;
 import com.google.android.libraries.ads.mobile.sdk.common.LoadAdError;
+import com.google.android.libraries.ads.mobile.sdk.common.RequestConfiguration;
 import com.google.android.libraries.ads.mobile.sdk.initialization.InitializationConfig;
+import com.google.android.libraries.ads.mobile.sdk.interstitial.InterstitialAd;
+import com.google.android.libraries.ads.mobile.sdk.interstitial.InterstitialAdEventCallback;
 import com.google.android.ump.ConsentInformation;
 import com.google.android.ump.ConsentRequestParameters;
 import com.google.android.ump.UserMessagingPlatform;
@@ -37,11 +44,17 @@ final class Monetization {
     private static final int BUTTON_BROWN = 0xff5d3a26;
     private static final int DIALOG_CREAM = 0xfffff6e5;
     private static final int MINT = 0xff7ee8c0;
+    private static final int INTERSTITIAL_FARTS = 8;
+    private static final long INTERSTITIAL_INTERVAL_MS = 5 * 60_000;
+    // Loaded interstitials expire after an hour.
+    private static final long INTERSTITIAL_MAX_AGE_MS = 55 * 60_000;
+    private static final String LAST_INTERSTITIAL = "lastInterstitial";
 
     /** Set by the smoke test so store screenshots contain no ads. */
     static volatile boolean adsDisabled;
 
     private final Activity activity;
+    private final SharedPreferences preferences;
     private final PlayBilling billing;
     private final ConsentInformation consent;
     private final LinearLayout toolbar;
@@ -61,9 +74,16 @@ final class Monetization {
     private boolean handlingConsent;
     private boolean resumed;
     private boolean closed;
+    private InterstitialAd interstitial;
+    private boolean interstitialLoading;
+    private boolean interstitialShowing;
+    private long interstitialLoadedAt;
+    private long nextInterstitialRequest;
+    private int fartsHeard;
 
     Monetization(Activity activity) {
         this.activity = activity;
+        preferences = activity.getSharedPreferences("ads", Context.MODE_PRIVATE);
         toolbar = new LinearLayout(activity);
         toolbar.setGravity(Gravity.END | Gravity.CENTER_VERTICAL);
         toolbar.setPadding(dp(8), dp(6), dp(8), dp(6));
@@ -124,6 +144,7 @@ final class Monetization {
     private void updateAds() {
         if (closed) return;
         if (adsDisabled || entitlement != PlayBilling.Entitlement.FREE || BuildConfig.ADMOB_BANNER_ID.isEmpty()) {
+            interstitial = null;
             removeBanner();
             return;
         }
@@ -136,6 +157,7 @@ final class Monetization {
             return;
         }
         if (handlingConsent || !consent.canRequestAds()) {
+            interstitial = null;
             removeBanner();
             return;
         }
@@ -143,6 +165,7 @@ final class Monetization {
             initializeAds();
             return;
         }
+        loadInterstitial();
 
         int width = (int) (toolbar.getWidth() / activity.getResources().getDisplayMetrics().density);
         if (width <= 0) return;
@@ -189,9 +212,13 @@ final class Monetization {
     private void initializeAds() {
         if (initializing) return;
         initializing = true;
+        // The app is rated for everyone, so its ads must be too.
+        RequestConfiguration everyone = new RequestConfiguration.Builder()
+                .setMaxAdContentRating(RequestConfiguration.MaxAdContentRating.MAX_AD_CONTENT_RATING_G)
+                .build();
         new Thread(() -> MobileAds.initialize(
                 activity.getApplicationContext(),
-                new InitializationConfig.Builder(BuildConfig.ADMOB_APP_ID).build(),
+                new InitializationConfig.Builder(BuildConfig.ADMOB_APP_ID).setRequestConfiguration(everyone).build(),
                 status -> activity.runOnUiThread(() -> {
                     if (closed) return;
                     initialized = true;
@@ -256,6 +283,80 @@ final class Monetization {
         banner.removeView(adView);
         adView.destroy();
         adView = null;
+    }
+
+    private boolean interstitialsAllowed() {
+        return !closed && !adsDisabled && initialized && !handlingConsent
+                && entitlement == PlayBilling.Entitlement.FREE
+                && !BuildConfig.ADMOB_INTERSTITIAL_ID.isEmpty() && consent.canRequestAds();
+    }
+
+    private void loadInterstitial() {
+        if (!interstitialsAllowed() || interstitialLoading || interstitialShowing) return;
+        long now = SystemClock.elapsedRealtime();
+        if (interstitial != null && now - interstitialLoadedAt < INTERSTITIAL_MAX_AGE_MS) return;
+        interstitial = null;
+        if (now < nextInterstitialRequest) return;
+        interstitialLoading = true;
+        InterstitialAd.load(new AdRequest.Builder(BuildConfig.ADMOB_INTERSTITIAL_ID).build(),
+                new AdLoadCallback<InterstitialAd>() {
+                    @Override
+                    public void onAdLoaded(InterstitialAd ad) {
+                        activity.runOnUiThread(() -> {
+                            interstitialLoading = false;
+                            if (!interstitialsAllowed()) return;
+                            interstitial = ad;
+                            interstitialLoadedAt = SystemClock.elapsedRealtime();
+                        });
+                    }
+
+                    @Override
+                    public void onAdFailedToLoad(LoadAdError error) {
+                        Log.w("ScorreggineAds", "Interstitial load failed: " + error);
+                        activity.runOnUiThread(() -> {
+                            interstitialLoading = false;
+                            nextInterstitialRequest = SystemClock.elapsedRealtime() + 60_000;
+                        });
+                    }
+                });
+    }
+
+    /** Called when the farts have ended by themselves: the only moment a full-screen ad may appear. */
+    void fartsEnded(int played) {
+        fartsHeard += played;
+        // Without window focus a dialog is open: exit, language, purchases or consent.
+        if (fartsHeard < INTERSTITIAL_FARTS || !resumed || !activity.hasWindowFocus()
+                || interstitialShowing || !interstitialsAllowed()) return;
+        long now = System.currentTimeMillis();
+        long last = preferences.getLong(LAST_INTERSTITIAL, 0);
+        if (last <= now && now - last < INTERSTITIAL_INTERVAL_MS) return;
+        InterstitialAd ad = interstitial;
+        if (ad == null || SystemClock.elapsedRealtime() - interstitialLoadedAt >= INTERSTITIAL_MAX_AGE_MS) {
+            loadInterstitial();
+            return;
+        }
+        interstitial = null;
+        interstitialShowing = true;
+        fartsHeard = 0;
+        preferences.edit().putLong(LAST_INTERSTITIAL, now).apply();
+        ad.setAdEventCallback(new InterstitialAdEventCallback() {
+            @Override
+            public void onAdDismissedFullScreenContent() {
+                activity.runOnUiThread(Monetization.this::interstitialFinished);
+            }
+
+            @Override
+            public void onAdFailedToShowFullScreenContent(FullScreenContentError error) {
+                Log.w("ScorreggineAds", "Interstitial show failed: " + error);
+                activity.runOnUiThread(Monetization.this::interstitialFinished);
+            }
+        });
+        ad.show(activity);
+    }
+
+    private void interstitialFinished() {
+        interstitialShowing = false;
+        updateAds();
     }
 
     private void showPurchaseOptions() {
@@ -381,6 +482,7 @@ final class Monetization {
 
     void close() {
         closed = true;
+        interstitial = null;
         if (purchases != null) purchases.dismiss();
         toolbar.removeCallbacks(retryBanner);
         removeBanner();

@@ -205,10 +205,11 @@ jobs:
           # Public identifiers: they ship inside the app. A repository variable overrides them.
           ORG_GRADLE_PROJECT_scorreggineAdmobAppId: ${{ vars.ADMOB_APP_ID || 'ca-app-pub-7048608813690981~2522175682' }}
           ORG_GRADLE_PROJECT_scorreggineAdmobBannerId: ${{ vars.ADMOB_BANNER_ID || 'ca-app-pub-7048608813690981/9421103444' }}
+          ORG_GRADLE_PROJECT_scorreggineAdmobInterstitialId: ${{ vars.ADMOB_INTERSTITIAL_ID || 'ca-app-pub-7048608813690981/4528024945' }}
           ORG_GRADLE_PROJECT_scorregginePlayPublicKey: ${{ vars.PLAY_PUBLIC_KEY || 'MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4AdGNVIlTcfHGp9EvRNcQrpS+EW8h1jZszSigvWwMfl3UhcOerVLRT5X7qRidW9lRyp1O9cIFfgbqxVLDOgnttvuFQDNBLVhXB4j1J1pdOQ6jTnBbx+YGRscNv9HY7g4ljvczkfcDeCUkyhV07PK7sMVIAP7Ccg6zpIkp8Ytry9SjoGIp/Ax9VqHrivDEv/2YwF+/6seuzx3XY7TkaZPw7JsN7nQ1pmYMTLcao9ydEv3FN02GP2KFIjaX8bL2nCOqearaRZ0+AX7KKGkh7wJSBBlwBO02pQOlrbZPxpPdIdct5LKrlrnQxdOGr5sbViCTbFQSRaK5wlPiH1ZB8UuVwIDAQAB' }}
         run: |
           set -euo pipefail
-          [[ -n "$ORG_GRADLE_PROJECT_scorreggineAdmobAppId" && -n "$ORG_GRADLE_PROJECT_scorreggineAdmobBannerId" && -n "$ORG_GRADLE_PROJECT_scorregginePlayPublicKey" ]] || { echo "Missing AdMob/Billing configuration"; exit 1; }
+          [[ -n "$ORG_GRADLE_PROJECT_scorreggineAdmobAppId" && -n "$ORG_GRADLE_PROJECT_scorreggineAdmobBannerId" && -n "$ORG_GRADLE_PROJECT_scorreggineAdmobInterstitialId" && -n "$ORG_GRADLE_PROJECT_scorregginePlayPublicKey" ]] || { echo "Missing AdMob/Billing configuration"; exit 1; }
           bash ./gradlew --no-daemon bundleRelease -PreleaseVersionCode="$VERSION_CODE" -PreleaseVersionName="$VERSION"
       - name: Sign release with PKCS12
         env:

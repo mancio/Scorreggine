@@ -24,8 +24,8 @@ Il tag deve puntare a un commit di `main`. PR, push e tag eseguono test Python, 
    ```
 
    Crea chiave di caricamento, service account, secret e variabili GitHub. Salva una copia della cartella `~/scorreggine-upload-key`.
-2. In Play Console crea l'app **Scorreggine** (`net.manciotech.scorreggine`). In AdMob crea l'app Android e un'unità banner, poi configura **Privacy e messaggi**.
-3. Gli ID AdMob e la chiave RSA pubblica di Play sono già nel workflow: sono valori pubblici, inclusi nell'app. Per cambiarli senza toccare il codice usa le variabili `ADMOB_APP_ID`, `ADMOB_BANNER_ID` e `PLAY_PUBLIC_KEY`.
+2. In Play Console crea l'app **Scorreggine** (`net.manciotech.scorreggine`). In AdMob crea l'app Android e un'unità banner e una interstitial, poi configura **Privacy e messaggi**.
+3. Gli ID AdMob e la chiave RSA pubblica di Play sono già nel workflow: sono valori pubblici, inclusi nell'app. Per cambiarli senza toccare il codice usa le variabili `ADMOB_APP_ID`, `ADMOB_BANNER_ID`, `ADMOB_INTERSTITIAL_ID` e `PLAY_PUBLIC_KEY`.
 4. Invia il tag `v1.0.0-alpha.1`. Con `PLAY_FIRST_RELEASE=true` il workflow non contatta Google e lascia l'AAB firmato nell'artefatto `scorreggine-first-release`: caricalo a mano nel test interno, perché Play vuole il primo bundle dalla Console.
 5. Elimina `PLAY_FIRST_RELEASE`. Finché l'app è in bozza, imposta `PLAY_RELEASE_STATUS=draft`: i rilasci arrivano come bozza da confermare in Console. Dopo la prima pubblicazione elimina anche questa.
 6. In Utenti e autorizzazioni invita i tre service account, solo per Scorreggine: `test` può pubblicare nelle tracce di test, `production` in produzione, `store` può gestire la presenza nello store.

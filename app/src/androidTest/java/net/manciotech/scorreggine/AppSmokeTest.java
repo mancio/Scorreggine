@@ -84,6 +84,12 @@ public final class AppSmokeTest extends Instrumentation {
             check(fart.name().matches("\\p{L}+"), "Not a first name: " + fart.name());
             check(names.add(fart.name()) && sounds.add(fart.sound()), "Duplicate: " + fart.name());
         }
+        for (var fart : FartPlayer.FARTS) {
+            var sound = android.media.MediaPlayer.create(getTargetContext(), fart.sound());
+            int real = sound.getDuration();
+            sound.release();
+            check(Math.abs(real - fart.millis()) < 100, fart.name() + " lasts " + real + " ms");
+        }
         check(names.size() == 14, "Expected 14 farts, got " + names.size());
     }
 
@@ -137,6 +143,15 @@ public final class AppSmokeTest extends Instrumentation {
         MainActivity withAds = launch();
         SystemClock.sleep(15_000);
         screenshot("with-ads");
+        // Too few farts for a full-screen ad, then enough of them.
+        runOnMainSync(() -> withAds.player.play(0));
+        SystemClock.sleep(3_000);
+        screenshot("after-one-fart");
+        runOnMainSync(() -> {
+            for (int i = 0; i < 8; i++) withAds.player.play(0);
+        });
+        SystemClock.sleep(6_000);
+        screenshot("full-screen-ad");
         runOnMainSync(withAds::finish);
     }
 
